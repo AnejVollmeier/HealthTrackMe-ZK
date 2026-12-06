@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "output":  "/usr/bin/bash\n\n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-05T23:55:12.8405384Z",
+    "ended_utc":  "2026-12-05T23:55:16.1171754Z",
+    "elapsed_s":  3.2763511999999997
+}

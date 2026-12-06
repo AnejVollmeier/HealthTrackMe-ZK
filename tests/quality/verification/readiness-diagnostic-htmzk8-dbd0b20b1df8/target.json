@@ -1,0 +1,22 @@
+{
+    "api":  "c6c9c0c98c2260200e78678152810424b913caedd1f9980e196374817169e4cc",
+    "api_ports":  {
+                      "8080/tcp":  null
+                  },
+    "running":  true,
+    "project":  "htmzk8-dbd0b20b1df8",
+    "kind":  "DIAGNOSTIC_ONLY",
+    "networks":  [
+                     "htmzk8-dbd0b20b1df8_isolated"
+                 ],
+    "measurements_started":  false,
+    "gateway_ports":  {
+                          "8080/tcp":  [
+                                           {
+                                               "HostIp":  "127.0.0.1",
+                                               "HostPort":  "18080"
+                                           }
+                                       ]
+                      },
+    "database":  "824723b5a1a2897c6d68d3f5de9d9a3b489fbd0fc56c2c356d1553a8b1013677"
+}

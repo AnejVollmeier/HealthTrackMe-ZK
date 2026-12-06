@@ -1,0 +1,106 @@
+2026-12-06T00:30:57.728838898Z The files belonging to this database system will be owned by user "postgres".
+2026-12-06T00:30:57.728968042Z This user must also own the server process.
+2026-12-06T00:30:57.728980323Z 
+2026-12-06T00:30:57.732712656Z The database cluster will be initialized with locale "en_US.utf8".
+2026-12-06T00:30:57.732746380Z The default database encoding has accordingly been set to "UTF8".
+2026-12-06T00:30:57.732750496Z The default text search configuration will be set to "english".
+2026-12-06T00:30:57.732753529Z 
+2026-12-06T00:30:57.732756513Z Data page checksums are disabled.
+2026-12-06T00:30:57.732759239Z 
+2026-12-06T00:30:57.732761480Z fixing permissions on existing directory /var/lib/postgresql/data ... ok
+2026-12-06T00:30:57.738934697Z creating subdirectories ... ok
+2026-12-06T00:30:57.738955819Z selecting dynamic shared memory implementation ... posix
+2026-12-06T00:30:57.765463305Z selecting default max_connections ... 100
+2026-12-06T00:30:57.788708828Z selecting default shared_buffers ... 128MB
+2026-12-06T00:30:57.939867457Z selecting default time zone ... UTC
+2026-12-06T00:30:57.942181923Z creating configuration files ... ok
+2026-12-06T00:30:58.110720322Z running bootstrap script ... ok
+2026-12-06T00:30:59.007860908Z performing post-bootstrap initialization ... ok
+2026-12-06T00:30:59.695900907Z syncing data to disk ... ok
+2026-12-06T00:30:59.696039735Z 
+2026-12-06T00:30:59.696042649Z 
+2026-12-06T00:30:59.696044161Z Success. You can now start the database server using:
+2026-12-06T00:30:59.696045636Z 
+2026-12-06T00:30:59.696047029Z     pg_ctl -D /var/lib/postgresql/data -l logfile start
+2026-12-06T00:30:59.696048419Z 
+2026-12-06T00:30:59.753641726Z waiting for server to start....2026-12-06 00:30:59.753 UTC [47] LOG:  starting PostgreSQL 16.15 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-12-06T00:30:59.756932916Z 2026-12-06 00:30:59.756 UTC [47] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-06T00:30:59.769018965Z 2026-12-06 00:30:59.768 UTC [50] LOG:  database system was shut down at 2026-12-06 00:30:59 UTC
+2026-12-06T00:30:59.777087021Z 2026-12-06 00:30:59.776 UTC [47] LOG:  database system is ready to accept connections
+2026-12-06T00:30:59.827359713Z  done
+2026-12-06T00:30:59.827419395Z server started
+2026-12-06T00:30:59.942404890Z CREATE DATABASE
+2026-12-06T00:30:59.943049093Z 
+2026-12-06T00:30:59.943059748Z 
+2026-12-06T00:30:59.943062086Z /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/001-schema.sql
+2026-12-06T00:30:59.990399963Z CREATE TABLE
+2026-12-06T00:31:00.013088609Z CREATE TABLE
+2026-12-06T00:31:00.031896134Z CREATE TABLE
+2026-12-06T00:31:00.056060734Z CREATE TABLE
+2026-12-06T00:31:00.071837304Z CREATE TABLE
+2026-12-06T00:31:00.083640214Z CREATE TABLE
+2026-12-06T00:31:00.096322899Z CREATE TABLE
+2026-12-06T00:31:00.103900837Z CREATE INDEX
+2026-12-06T00:31:00.114209627Z CREATE INDEX
+2026-12-06T00:31:00.121979486Z CREATE INDEX
+2026-12-06T00:31:00.131171819Z CREATE INDEX
+2026-12-06T00:31:00.139986806Z CREATE INDEX
+2026-12-06T00:31:00.147593256Z CREATE INDEX
+2026-12-06T00:31:00.156258738Z CREATE INDEX
+2026-12-06T00:31:00.165325932Z CREATE INDEX
+2026-12-06T00:31:00.174072947Z CREATE INDEX
+2026-12-06T00:31:00.193432303Z CREATE TABLE
+2026-12-06T00:31:00.209115615Z CREATE TABLE
+2026-12-06T00:31:00.215558406Z CREATE INDEX
+2026-12-06T00:31:00.222374116Z CREATE INDEX
+2026-12-06T00:31:00.238158213Z CREATE TABLE
+2026-12-06T00:31:00.245626757Z CREATE INDEX
+2026-12-06T00:31:00.261073569Z CREATE TABLE
+2026-12-06T00:31:00.267607183Z CREATE INDEX
+2026-12-06T00:31:00.272805865Z CREATE INDEX
+2026-12-06T00:31:00.278161427Z CREATE INDEX
+2026-12-06T00:31:00.281424271Z ALTER TABLE
+2026-12-06T00:31:00.283763640Z ALTER TABLE
+2026-12-06T00:31:00.286036078Z ALTER TABLE
+2026-12-06T00:31:00.291321691Z CREATE INDEX
+2026-12-06T00:31:00.292783634Z ALTER TABLE
+2026-12-06T00:31:00.294945432Z ALTER TABLE
+2026-12-06T00:31:00.296622980Z ALTER TABLE
+2026-12-06T00:31:00.300906579Z ALTER TABLE
+2026-12-06T00:31:00.315682594Z CREATE TABLE
+2026-12-06T00:31:00.321863437Z CREATE INDEX
+2026-12-06T00:31:00.328189967Z CREATE INDEX
+2026-12-06T00:31:00.343331944Z CREATE TABLE
+2026-12-06T00:31:00.350988975Z CREATE INDEX
+2026-12-06T00:31:00.356624925Z CREATE INDEX
+2026-12-06T00:31:00.357652707Z 
+2026-12-06T00:31:00.357661905Z 
+2026-12-06T00:31:00.358650805Z waiting for server to shut down....2026-12-06 00:31:00.358 UTC [47] LOG:  received fast shutdown request
+2026-12-06T00:31:00.361765141Z 2026-12-06 00:31:00.361 UTC [47] LOG:  aborting any active transactions
+2026-12-06T00:31:00.366125805Z 2026-12-06 00:31:00.365 UTC [47] LOG:  background worker "logical replication launcher" (PID 53) exited with exit code 1
+2026-12-06T00:31:00.366395365Z 2026-12-06 00:31:00.366 UTC [48] LOG:  shutting down
+2026-12-06T00:31:00.369591927Z 2026-12-06 00:31:00.369 UTC [48] LOG:  checkpoint starting: shutdown immediate
+2026-12-06T00:31:00.730904153Z 2026-12-06 00:31:00.730 UTC [48] LOG:  checkpoint complete: wrote 977 buffers (6.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.024 s, sync=0.328 s, total=0.365 s; sync files=382, longest=0.005 s, average=0.001 s; distance=4737 kB, estimate=4737 kB; lsn=0/1997650, redo lsn=0/1997650
+2026-12-06T00:31:00.738581422Z 2026-12-06 00:31:00.738 UTC [47] LOG:  database system is shut down
+2026-12-06T00:31:00.760802228Z  done
+2026-12-06T00:31:00.760868194Z server stopped
+2026-12-06T00:31:00.763595693Z 
+2026-12-06T00:31:00.763626302Z PostgreSQL init process complete; ready for start up.
+2026-12-06T00:31:00.763632233Z 
+
+2026-12-06T00:30:58.399908974Z sh: locale: not found
+2026-12-06T00:30:58.399929607Z 2026-12-06 00:30:58.399 UTC [35] WARNING:  no usable system locales were found
+2026-12-06T00:30:59.695906541Z initdb: warning: enabling "trust" authentication for local connections
+2026-12-06T00:30:59.696055561Z initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+2026-12-06T00:31:00.796119181Z 2026-12-06 00:31:00.795 UTC [1] LOG:  starting PostgreSQL 16.15 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-12-06T00:31:00.796139234Z 2026-12-06 00:31:00.795 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-06T00:31:00.796142030Z 2026-12-06 00:31:00.795 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-06T00:31:00.802865114Z 2026-12-06 00:31:00.802 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-06T00:31:00.811752298Z 2026-12-06 00:31:00.811 UTC [65] LOG:  database system was shut down at 2026-12-06 00:31:00 UTC
+2026-12-06T00:31:00.820018338Z 2026-12-06 00:31:00.819 UTC [1] LOG:  database system is ready to accept connections
+2026-12-06T00:36:00.873887400Z 2026-12-06 00:36:00.873 UTC [63] LOG:  checkpoint starting: time
+2026-12-06T00:36:12.511373842Z 2026-12-06 00:36:12.510 UTC [63] LOG:  checkpoint complete: wrote 118 buffers (0.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=11.561 s, sync=0.059 s, total=11.638 s; sync files=39, longest=0.010 s, average=0.002 s; distance=441 kB, estimate=441 kB; lsn=0/1A05DC0, redo lsn=0/1A05D88
+2026-12-06T00:41:00.575560138Z 2026-12-06 00:41:00.574 UTC [63] LOG:  checkpoint starting: time
+2026-12-06T00:41:03.543003362Z 2026-12-06 00:41:03.542 UTC [63] LOG:  checkpoint complete: wrote 30 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.918 s, sync=0.034 s, total=2.968 s; sync files=25, longest=0.007 s, average=0.002 s; distance=4 kB, estimate=398 kB; lsn=0/1A07198, redo lsn=0/1A07160
+2026-12-06T00:46:00.607875686Z 2026-12-06 00:46:00.606 UTC [63] LOG:  checkpoint starting: time
+2026-12-06T00:46:03.164005857Z 2026-12-06 00:46:03.163 UTC [63] LOG:  checkpoint complete: wrote 26 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.517 s, sync=0.013 s, total=2.558 s; sync files=22, longest=0.004 s, average=0.001 s; distance=9 kB, estimate=359 kB; lsn=0/1A09718, redo lsn=0/1A096E0

@@ -1,0 +1,75 @@
+{
+    "schema_version":  1,
+    "scope":  "Selected operations and isolated local environment only",
+    "characteristics":  {
+                            "Učinkovitost delovanja":  "Ni mogoče oceniti",
+                            "Zanesljivost":  "Ustrezno",
+                            "Funkcionalna primernost":  "Ni mogoče oceniti",
+                            "Varnost":  "Ni mogoče oceniti"
+                        },
+    "metrics":  {
+                    "M5":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M1":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M3":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M4":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M2":  {
+                               "decision":  "Ustrezno",
+                               "values":  {
+                                              "confirmed_limit_s":  120,
+                                              "scenarios":  [
+                                                                {
+                                                                    "t1_utc":  "2026-12-06T00:21:29.9919551Z",
+                                                                    "comparison":  {
+                                                                                       "duplicates":  0,
+                                                                                       "D_percent":  100,
+                                                                                       "K":  12,
+                                                                                       "exact":  true,
+                                                                                       "N":  12
+                                                                                   },
+                                                                    "clock":  "Stopwatch",
+                                                                    "api_restart_during_db_recovery":  false,
+                                                                    "observed_end_utc":  "2026-12-06T00:21:29.9919551Z",
+                                                                    "t0_utc":  "2026-12-06T00:21:18.3181214Z",
+                                                                    "failure_utc":  "2026-12-06T00:21:16.9782027Z",
+                                                                    "recovered":  true,
+                                                                    "observation_s":  11.665341699999999,
+                                                                    "T_s":  11.665341699999999
+                                                                },
+                                                                {
+                                                                    "t1_utc":  "2026-12-06T00:21:36.5176825Z",
+                                                                    "comparison":  {
+                                                                                       "duplicates":  0,
+                                                                                       "D_percent":  100,
+                                                                                       "K":  12,
+                                                                                       "exact":  true,
+                                                                                       "N":  12
+                                                                                   },
+                                                                    "clock":  "Stopwatch",
+                                                                    "api_restart_during_db_recovery":  false,
+                                                                    "observed_end_utc":  "2026-12-06T00:21:36.5176825Z",
+                                                                    "t0_utc":  "2026-12-06T00:21:34.3368320Z",
+                                                                    "failure_utc":  "2026-12-06T00:21:33.0161468Z",
+                                                                    "recovered":  true,
+                                                                    "observation_s":  2.1755169,
+                                                                    "T_s":  2.1755169
+                                                                }
+                                                            ]
+                                          }
+                           }
+                },
+    "sources":  {
+                    "M2":  "C:\\Anej\\FERI\\3.letnik\\1.semester\\ZK\\HealthTrackMe-ZK\\HealthTrackMe-ZK\\docs-ZK\\naloga-8\\dokazila\\htmzk8-3e46ffab953a\\m2.json"
+                }
+}

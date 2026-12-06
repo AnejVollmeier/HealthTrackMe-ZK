@@ -1,0 +1,9 @@
+{
+    "exit_code":  127,
+    "output":  "OCI runtime exec failed: exec failed: unable to start container process: exec: \"curl\": executable file not found in $PATH\r\n\n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-05T23:55:16.1203291Z",
+    "ended_utc":  "2026-12-05T23:55:19.3846399Z",
+    "elapsed_s":  3.2607401
+}

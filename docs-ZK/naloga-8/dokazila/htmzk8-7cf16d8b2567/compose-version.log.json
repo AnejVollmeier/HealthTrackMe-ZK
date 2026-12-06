@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "output":  "Docker Compose version v5.5.1\n\n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-06T00:03:23.9704666Z",
+    "ended_utc":  "2026-12-06T00:03:24.2066580Z",
+    "elapsed_s":  0.2385291
+}

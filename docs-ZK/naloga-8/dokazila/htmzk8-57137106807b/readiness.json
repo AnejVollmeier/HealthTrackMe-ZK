@@ -1,0 +1,144 @@
+{
+    "ready":  true,
+    "method":  "GET",
+    "elapsed_s":  7.7295545999999993,
+    "expected_status":  401,
+    "url":  "http://127.0.0.1:18080/api/v1/users",
+    "samples":  [
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.070398599999999992,
+                        "utc":  "2026-12-06T00:31:05.5691265Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.005162,
+                        "utc":  "2026-12-06T00:31:06.2631683Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0071271,
+                        "utc":  "2026-12-06T00:31:06.7850025Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0045766,
+                        "utc":  "2026-12-06T00:31:07.3083643Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0043119,
+                        "utc":  "2026-12-06T00:31:07.8259494Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0086495,
+                        "utc":  "2026-12-06T00:31:08.3490958Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0070272,
+                        "utc":  "2026-12-06T00:31:08.8748611Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.008057,
+                        "utc":  "2026-12-06T00:31:09.4006180Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0086509,
+                        "utc":  "2026-12-06T00:31:09.9215957Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.004996,
+                        "utc":  "2026-12-06T00:31:10.4484760Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0051529,
+                        "utc":  "2026-12-06T00:31:10.9698075Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0058352,
+                        "utc":  "2026-12-06T00:31:11.4887274Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0059521,
+                        "utc":  "2026-12-06T00:31:12.0101948Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "HTTP_SERVER_ERROR",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0071940999999999993,
+                        "utc":  "2026-12-06T00:31:12.5304374Z",
+                        "http_status":  502
+                    },
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "READY",
+                        "error_kind":  null,
+                        "elapsed_s":  0.1269746,
+                        "utc":  "2026-12-06T00:31:13.0550470Z",
+                        "http_status":  401
+                    }
+                ]
+}

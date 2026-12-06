@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "output":  "\n Container htmzk8-dbd0b20b1df8-gateway-1 Stopping \n Container htmzk8-dbd0b20b1df8-gateway-1 Stopped \n Container htmzk8-dbd0b20b1df8-api-1 Stopping \n Container htmzk8-dbd0b20b1df8-api-1 Stopped \n Container htmzk8-dbd0b20b1df8-postgres-1 Stopping \n Container htmzk8-dbd0b20b1df8-postgres-1 Stopped \n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-05T23:59:02.8980245Z",
+    "ended_utc":  "2026-12-05T23:59:04.5846178Z",
+    "elapsed_s":  1.6886394999999998
+}

@@ -1,0 +1,85 @@
+{
+    "kind":  "DIAGNOSTIC_ONLY",
+    "samples":  [
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.035132,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.0088623,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.0033301,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.005054,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.0040909,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.0076375,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.0122561,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.0131873,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.0074293,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    },
+                    {
+                        "transport_error":  true,
+                        "error_type":  "System.Threading.Tasks.TaskCanceledException",
+                        "error_kind":  "timeout",
+                        "elapsed_s":  2.0171509999999997,
+                        "status":  null,
+                        "error_message":  "A task was canceled."
+                    }
+                ]
+}

@@ -1,0 +1,40 @@
+{
+    "schema_version":  1,
+    "scope":  "Selected operations and isolated local environment only",
+    "characteristics":  {
+                            "Učinkovitost delovanja":  "Ni mogoče oceniti",
+                            "Zanesljivost":  "Ni mogoče oceniti",
+                            "Funkcionalna primernost":  "Ni mogoče oceniti",
+                            "Varnost":  "Neustrezno"
+                        },
+    "metrics":  {
+                    "M5":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M1":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M3":  {
+                               "decision":  "Neustrezno",
+                               "values":  {
+                                              "disclosures":  6,
+                                              "M3_percent":  62.5,
+                                              "Z":  10,
+                                              "N":  16
+                                          }
+                           },
+                    "M4":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M2":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           }
+                },
+    "sources":  {
+                    "M3":  "C:\\Anej\\FERI\\3.letnik\\1.semester\\ZK\\HealthTrackMe-ZK\\HealthTrackMe-ZK\\docs-ZK\\naloga-8\\dokazila\\htmzk8-3f8f7a0b9378\\m3.json"
+                }
+}

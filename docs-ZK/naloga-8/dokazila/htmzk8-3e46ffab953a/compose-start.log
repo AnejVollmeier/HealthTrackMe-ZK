@@ -1,0 +1,102 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 639B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 346B 0.0s done
+#2 DONE 0.0s
+
+#3 [auth] library/eclipse-temurin:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/eclipse-temurin:25-jdk
+#4 ...
+
+#5 [internal] load metadata for docker.io/library/eclipse-temurin:25-jre
+#5 DONE 1.3s
+
+#4 [internal] load metadata for docker.io/library/eclipse-temurin:25-jdk
+#4 DONE 1.3s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.0s
+
+#7 [stage-1 1/3] FROM docker.io/library/eclipse-temurin:25-jre@sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c
+#7 resolve docker.io/library/eclipse-temurin:25-jre@sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c 0.0s done
+#7 DONE 0.1s
+
+#8 [build 1/7] FROM docker.io/library/eclipse-temurin:25-jdk@sha256:eb239215d8ac266fa3bee3a79b24274dcfb53ce7e762d24d2147685435b1aaec
+#8 resolve docker.io/library/eclipse-temurin:25-jdk@sha256:eb239215d8ac266fa3bee3a79b24274dcfb53ce7e762d24d2147685435b1aaec 0.0s done
+#8 DONE 0.1s
+
+#9 [internal] load build context
+#9 transferring context: 10.16kB 0.0s done
+#9 DONE 0.0s
+
+#10 [stage-1 2/3] WORKDIR /app
+#10 CACHED
+
+#11 [build 4/7] COPY mvnw .
+#11 CACHED
+
+#12 [build 3/7] COPY .mvn .mvn
+#12 CACHED
+
+#13 [build 6/7] COPY src ./src
+#13 CACHED
+
+#14 [build 7/7] RUN chmod +x ./mvnw && ./mvnw package -DskipTests
+#14 CACHED
+
+#15 [build 2/7] WORKDIR /app
+#15 CACHED
+
+#16 [build 5/7] COPY pom.xml .
+#16 CACHED
+
+#17 [stage-1 3/3] COPY --from=build /app/target/*.jar app.jar
+#17 CACHED
+
+#18 exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:ba5d0855f4b1a8ef7aa1c8d40c16b40659373b87c2dfb1f647fb10e0c0bbf543 0.0s done
+#18 exporting config sha256:49a7dd1c8882aef51616901967aa978108e3bbcda8edee63e9b6cfe75fc3f874 0.0s done
+#18 exporting attestation manifest sha256:b4d973aea2b7f75ca7ce9f0cb869abcff82c6dd355cdbad4762339a2ad4e9ac6
+#18 exporting attestation manifest sha256:b4d973aea2b7f75ca7ce9f0cb869abcff82c6dd355cdbad4762339a2ad4e9ac6 0.0s done
+#18 exporting manifest list sha256:ede1ed7227f3479836db4d8267b189b0f7090f16a928d406542ff5070fccbcf0 0.0s done
+#18 naming to docker.io/library/htmzk8-3e46ffab953a-api:latest done
+#18 unpacking to docker.io/library/htmzk8-3e46ffab953a-api:latest 0.0s done
+#18 DONE 0.2s
+
+#19 resolving provenance for metadata file
+#19 DONE 0.0s
+
+ Image htmzk8-3e46ffab953a-api Building 
+ Image htmzk8-3e46ffab953a-api Built 
+ Network htmzk8-3e46ffab953a_host_access Creating 
+ Volume htmzk8-3e46ffab953a_pg_data Creating 
+ Volume htmzk8-3e46ffab953a_pg_data Creating 
+ Network htmzk8-3e46ffab953a_host_access Creating 
+ Network htmzk8-3e46ffab953a_isolated Creating 
+ Network htmzk8-3e46ffab953a_isolated Creating 
+ Volume htmzk8-3e46ffab953a_pg_data Created 
+ Volume htmzk8-3e46ffab953a_pg_data Created 
+ Network htmzk8-3e46ffab953a_isolated Created 
+ Network htmzk8-3e46ffab953a_isolated Created 
+ Container htmzk8-3e46ffab953a-postgres-1 Creating 
+ Network htmzk8-3e46ffab953a_host_access Created 
+ Network htmzk8-3e46ffab953a_host_access Created 
+ Container htmzk8-3e46ffab953a-postgres-1 Created 
+ Container htmzk8-3e46ffab953a-api-1 Creating 
+ Container htmzk8-3e46ffab953a-api-1 Created 
+ Container htmzk8-3e46ffab953a-gateway-1 Creating 
+ Container htmzk8-3e46ffab953a-gateway-1 Created 
+ Container htmzk8-3e46ffab953a-postgres-1 Starting 
+ Container htmzk8-3e46ffab953a-postgres-1 Started 
+ Container htmzk8-3e46ffab953a-postgres-1 Waiting 
+ Container htmzk8-3e46ffab953a-postgres-1 Healthy 
+ Container htmzk8-3e46ffab953a-api-1 Starting 
+ Container htmzk8-3e46ffab953a-api-1 Started 
+ Container htmzk8-3e46ffab953a-gateway-1 Starting 
+ Container htmzk8-3e46ffab953a-gateway-1 Started 

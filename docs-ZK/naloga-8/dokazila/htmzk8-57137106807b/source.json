@@ -1,0 +1,9 @@
+{
+    "logical_processors":  20,
+    "powershell":  "5.1.26100.9818",
+    "working_tree":  " M apps/api/mvnw\n M docs-ZK/naloga-7/README.md\n?? .gitattributes\n?? docs-ZK/naloga-8/\n?? tests/quality/\n\n",
+    "started_utc":  "2026-12-06T00:30:35.9470961Z",
+    "revision":  "23820fdd03dafc11a7dc91063d3641af26824ef8",
+    "timezone":  "Europe/Ljubljana",
+    "os":  "Microsoft Windows NT 10.0.26300.0"
+}

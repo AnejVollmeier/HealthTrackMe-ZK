@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "output":  "  sl  local_address rem_address   st tx_queue rx_queue tr tm-\u003ewhen retrnsmt   uid  timeout inode                                                     \n   0: 0B00007F:A3CF 00000000:0000 0A 00000000:00000000 00:00000000 00000000     0        0 27060 1 000000005d091f7e 100 0 0 10 0                     \n  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm-\u003ewhen retrnsmt   uid  timeout inode\n   0: 00000000000000000000000000000000:1F90 00000000000000000000000000000000:0000 0A 00000000:00000000 00:00000000 00000000     0        0 10960 1 0000000063ab3a76 100 0 0 10 0\n   1: 0000000000000000FFFF0000030016AC:E48E 0000000000000000FFFF0000020016AC:1538 01 00000000:00000000 00:00000000 00000000     0        0 10959 1 00000000de6801f9 20 4 25 10 -1\n   2: 0000000000000000FFFF0000030016AC:E49A 0000000000000000FFFF0000020016AC:1538 01 00000000:00000000 00:00000000 00000000     0        0 22165 1 000000004b27d5b0 20 4 20 10 -1\n\n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-05T23:55:19.3934690Z",
+    "ended_utc":  "2026-12-05T23:55:22.6502792Z",
+    "elapsed_s":  3.2566447999999997
+}

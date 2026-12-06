@@ -1,0 +1,72 @@
+{
+    "run_id":  "htmzk8-3e46ffab953a",
+    "schema_version":  1,
+    "criteria":  {
+                     "duplicates":  0,
+                     "t1":  "First successful authenticated read and exact SQL snapshot comparison after restart",
+                     "confirmation":  "Explicit user instruction for Naloga 8 implementation, 2026-12-05",
+                     "clock":  "Stopwatch monotonic",
+                     "max_recovery_s":  120,
+                     "confirmed_before_measurement":  true,
+                     "t0":  "Immediately before docker start of the failed owned container",
+                     "retained_percent":  100
+                 },
+    "cases":  [
+                  {
+                      "id":  "api",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:21:13.9046077Z",
+                      "ended_utc":  "2026-12-06T00:21:30.0158603Z",
+                      "details":  {
+                                      "t1_utc":  "2026-12-06T00:21:29.9919551Z",
+                                      "comparison":  {
+                                                         "duplicates":  0,
+                                                         "D_percent":  100,
+                                                         "K":  12,
+                                                         "exact":  true,
+                                                         "N":  12
+                                                     },
+                                      "clock":  "Stopwatch",
+                                      "api_restart_during_db_recovery":  false,
+                                      "observed_end_utc":  "2026-12-06T00:21:29.9919551Z",
+                                      "t0_utc":  "2026-12-06T00:21:18.3181214Z",
+                                      "failure_utc":  "2026-12-06T00:21:16.9782027Z",
+                                      "recovered":  true,
+                                      "observation_s":  11.665341699999999,
+                                      "T_s":  11.665341699999999
+                                  }
+                  },
+                  {
+                      "id":  "postgres",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:21:30.0543284Z",
+                      "ended_utc":  "2026-12-06T00:21:36.5349887Z",
+                      "details":  {
+                                      "t1_utc":  "2026-12-06T00:21:36.5176825Z",
+                                      "comparison":  {
+                                                         "duplicates":  0,
+                                                         "D_percent":  100,
+                                                         "K":  12,
+                                                         "exact":  true,
+                                                         "N":  12
+                                                     },
+                                      "clock":  "Stopwatch",
+                                      "api_restart_during_db_recovery":  false,
+                                      "observed_end_utc":  "2026-12-06T00:21:36.5176825Z",
+                                      "t0_utc":  "2026-12-06T00:21:34.3368320Z",
+                                      "failure_utc":  "2026-12-06T00:21:33.0161468Z",
+                                      "recovered":  true,
+                                      "observation_s":  2.1755169,
+                                      "T_s":  2.1755169
+                                  }
+                  }
+              ],
+    "started_utc":  "2026-12-06T00:20:53.4865336Z",
+    "metric":  "M2",
+    "ended_utc":  "2026-12-06T00:21:41.0018894Z",
+    "runtime_verified":  true
+}

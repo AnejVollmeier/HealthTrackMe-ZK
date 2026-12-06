@@ -1,0 +1,24 @@
+{
+    "responses":  [
+                      {
+                          "transport_error":  false,
+                          "expected_status":  401,
+                          "json_parsed":  true,
+                          "actual_status":  401
+                      },
+                      {
+                          "transport_error":  false,
+                          "expected_status":  403,
+                          "json_parsed":  true,
+                          "actual_status":  403
+                      },
+                      {
+                          "transport_error":  false,
+                          "expected_status":  404,
+                          "json_parsed":  true,
+                          "actual_status":  404
+                      }
+                  ],
+    "actual_measurements_run":  false,
+    "kind":  "SYNTHETIC_HTTP_PROTOCOL_CHECK_ONLY"
+}

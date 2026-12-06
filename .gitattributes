@@ -1,0 +1,5 @@
+# Linux entry points must keep LF even when core.autocrlf=true on Windows.
+**/mvnw text eol=lf
+**/gradlew text eol=lf
+*.sh text eol=lf
+*.bash text eol=lf

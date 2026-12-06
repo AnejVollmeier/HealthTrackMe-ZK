@@ -1,0 +1,13 @@
+{
+    "browser":  "MicrosoftEdge",
+    "driver_path":  "C:\\Anej\\FERI\\3.letnik\\1.semester\\ZK\\HealthTrackMe-ZK\\HealthTrackMe-ZK\\tests\\quality\\.tools\\edgedriver\\158.0.4370.61\\msedgedriver.exe",
+    "utc":  "2026-12-06T00:38:59.0219248Z",
+    "observed_edge_processes":  [
+                                    {
+                                        "Name":  "msedge.exe",
+                                        "ExecutablePath":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                                        "ParentProcessId":  14372
+                                    }
+                                ],
+    "kind":  "M1_RUNTIME_BROWSER_IDENTITY"
+}

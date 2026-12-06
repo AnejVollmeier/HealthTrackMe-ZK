@@ -1,0 +1,42 @@
+{
+    "schema_version":  1,
+    "scope":  "Selected operations and isolated local environment only",
+    "characteristics":  {
+                            "Učinkovitost delovanja":  "Ustrezno",
+                            "Zanesljivost":  "Ni mogoče oceniti",
+                            "Funkcionalna primernost":  "Ni mogoče oceniti",
+                            "Varnost":  "Ni mogoče oceniti"
+                        },
+    "metrics":  {
+                    "M5":  {
+                               "decision":  "Ustrezno",
+                               "values":  {
+                                              "checks_rate":  1,
+                                              "p95_ms":  20.43041594999996,
+                                              "http_failed_rate":  0,
+                                              "elapsed_s":  301.2426597,
+                                              "requests":  3240,
+                                              "profile_sha256":  "B27F84C73EFCA8E7BC2A6F6E4AE7E1BFEC3073A0F2576612E35D9A0DA4747C62"
+                                          }
+                           },
+                    "M1":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M3":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M4":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M2":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           }
+                },
+    "sources":  {
+                    "M5":  "C:\\Anej\\FERI\\3.letnik\\1.semester\\ZK\\HealthTrackMe-ZK\\HealthTrackMe-ZK\\docs-ZK\\naloga-8\\dokazila\\htmzk8-dd0682c81f44\\m5.json"
+                }
+}

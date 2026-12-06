@@ -1,0 +1,127 @@
+postgres-1  | The files belonging to this database system will be owned by user "postgres".
+postgres-1  | This user must also own the server process.
+postgres-1  | 
+postgres-1  | The database cluster will be initialized with locale "en_US.utf8".
+postgres-1  | The default database encoding has accordingly been set to "UTF8".
+postgres-1  | The default text search configuration will be set to "english".
+postgres-1  | 
+postgres-1  | Data page checksums are disabled.
+postgres-1  | 
+postgres-1  | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+postgres-1  | creating subdirectories ... ok
+postgres-1  | selecting dynamic shared memory implementation ... posix
+postgres-1  | selecting default max_connections ... 100
+postgres-1  | selecting default shared_buffers ... 128MB
+postgres-1  | selecting default time zone ... UTC
+postgres-1  | creating configuration files ... ok
+postgres-1  | running bootstrap script ... ok
+postgres-1  | sh: locale: not found
+postgres-1  | 2026-12-06 00:03:30.242 UTC [35] WARNING:  no usable system locales were found
+postgres-1  | performing post-bootstrap initialization ... ok
+postgres-1  | syncing data to disk ... ok
+postgres-1  | 
+postgres-1  | 
+postgres-1  | Success. You can now start the database server using:
+postgres-1  | 
+postgres-1  |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+postgres-1  | 
+postgres-1  | initdb: warning: enabling "trust" authentication for local connections
+postgres-1  | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+postgres-1  | waiting for server to start....2026-12-06 00:03:31.639 UTC [47] LOG:  starting PostgreSQL 16.15 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+postgres-1  | 2026-12-06 00:03:31.642 UTC [47] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+postgres-1  | 2026-12-06 00:03:31.648 UTC [50] LOG:  database system was shut down at 2026-12-06 00:03:30 UTC
+postgres-1  | 2026-12-06 00:03:31.655 UTC [47] LOG:  database system is ready to accept connections
+postgres-1  |  done
+postgres-1  | server started
+postgres-1  | CREATE DATABASE
+postgres-1  | 
+postgres-1  | 
+postgres-1  | /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/001-schema.sql
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | ALTER TABLE
+postgres-1  | ALTER TABLE
+postgres-1  | ALTER TABLE
+postgres-1  | CREATE INDEX
+postgres-1  | ALTER TABLE
+postgres-1  | ALTER TABLE
+postgres-1  | ALTER TABLE
+postgres-1  | ALTER TABLE
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE TABLE
+postgres-1  | CREATE INDEX
+postgres-1  | CREATE INDEX
+postgres-1  | 
+postgres-1  | 
+postgres-1  | waiting for server to shut down....2026-12-06 00:03:32.271 UTC [47] LOG:  received fast shutdown request
+postgres-1  | 2026-12-06 00:03:32.274 UTC [47] LOG:  aborting any active transactions
+postgres-1  | 2026-12-06 00:03:32.277 UTC [47] LOG:  background worker "logical replication launcher" (PID 53) exited with exit code 1
+postgres-1  | 2026-12-06 00:03:32.278 UTC [48] LOG:  shutting down
+postgres-1  | 2026-12-06 00:03:32.282 UTC [48] LOG:  checkpoint starting: shutdown immediate
+postgres-1  | 2026-12-06 00:03:32.624 UTC [48] LOG:  checkpoint complete: wrote 977 buffers (6.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.027 s, sync=0.304 s, total=0.346 s; sync files=382, longest=0.004 s, average=0.001 s; distance=4737 kB, estimate=4737 kB; lsn=0/1997650, redo lsn=0/1997650
+postgres-1  | 2026-12-06 00:03:32.633 UTC [47] LOG:  database system is shut down
+postgres-1  |  done
+postgres-1  | server stopped
+postgres-1  | 
+postgres-1  | PostgreSQL init process complete; ready for start up.
+postgres-1  | 
+postgres-1  | 2026-12-06 00:03:32.713 UTC [1] LOG:  starting PostgreSQL 16.15 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+postgres-1  | 2026-12-06 00:03:32.713 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+postgres-1  | 2026-12-06 00:03:32.713 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+postgres-1  | 2026-12-06 00:03:32.721 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+postgres-1  | 2026-12-06 00:03:32.739 UTC [65] LOG:  database system was shut down at 2026-12-06 00:03:32 UTC
+postgres-1  | 2026-12-06 00:03:32.757 UTC [1] LOG:  database system is ready to accept connections
+api-1       | 
+api-1       |   .   ____          _            __ _ _
+api-1       |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+api-1       | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+api-1       |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+api-1       |   '  |____| .__|_| |_|_| |_\__, | / / / /
+api-1       |  =========|_|==============|___/=/_/_/_/
+api-1       | 
+gateway-1   | 2026/12/06 00:03:37 [error] 7#7: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+gateway-1   | 2026/12/06 00:03:37 [error] 7#7: *3 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+gateway-1   | 2026/12/06 00:03:38 [error] 7#7: *5 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+api-1       |  :: Spring Boot ::                (v3.5.0)
+gateway-1   | 2026/12/06 00:03:38 [error] 7#7: *7 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+api-1       | 
+gateway-1   | 2026/12/06 00:03:39 [error] 7#7: *9 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+api-1       | 2026-12-06T01:03:36.387+01:00  INFO 1 --- [           main] c.h.api.HealthTrackMeApiApplicationKt    : Starting HealthTrackMeApiApplicationKt v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+gateway-1   | 2026/12/06 00:03:39 [error] 7#7: *11 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+api-1       | 2026-12-06T01:03:36.391+01:00  INFO 1 --- [           main] c.h.api.HealthTrackMeApiApplicationKt    : The following 1 profile is active: "quality"
+gateway-1   | 2026/12/06 00:03:40 [error] 7#7: *13 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+gateway-1   | 2026/12/06 00:03:41 [error] 7#7: *15 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+gateway-1   | 2026/12/06 00:03:41 [error] 7#7: *17 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+api-1       | 2026-12-06T01:03:44.260+01:00  INFO 1 --- [           main] c.h.api.HealthTrackMeApiApplicationKt    : Started HealthTrackMeApiApplicationKt in 8.89 seconds (process running for 9.946)
+gateway-1   | 2026/12/06 00:03:42 [error] 7#7: *19 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+gateway-1   | 2026/12/06 00:03:42 [error] 7#7: *21 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+gateway-1   | 2026/12/06 00:03:43 [error] 7#7: *23 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+gateway-1   | 2026/12/06 00:03:43 [error] 7#7: *25 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+gateway-1   | 2026/12/06 00:03:44 [error] 7#7: *27 connect() failed (111: Connection refused) while connecting to upstream, client: 172.26.0.1, server: , request: "GET /api/v1/users HTTP/1.1", upstream: "http://172.25.0.3:8080/api/v1/users", host: "127.0.0.1:18080"
+

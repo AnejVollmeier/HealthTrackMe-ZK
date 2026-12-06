@@ -65,8 +65,8 @@ Metoda GQM omogoča, da je vsaka izbrana metrika neposredno povezana s ciljem pr
 
 ### M1 – Funkcionalna pravilnost
 
-**Karakteristika:** Functional suitability  
-**Podkarakteristika:** Functional correctness
+**Karakteristika:** Funkcionalna primernost  
+**Podkarakteristika:** Funkcionalna pravilnost
 
 **Metrika:** Delež uspešno zaključenih funkcionalnih testov.
 
@@ -97,8 +97,8 @@ P pomeni število uspešno zaključenih testov.
 
 ### M2 – Obnovljivost sistema
 
-**Karakteristika:** Reliability  
-**Podkarakteristika:** Recoverability
+**Karakteristika:** Zanesljivost  
+**Podkarakteristika:** Obnovljivost
 
 **Metrika:** Čas obnove sistema in delež ohranjenih podatkov po odpovedi.
 
@@ -126,8 +126,8 @@ K pomeni število pravilno ohranjenih zapisov, N pa število potrjenih zapisov p
 
 ### M3 – Zaupnost podatkov
 
-**Karakteristika:** Security  
-**Podkarakteristika:** Confidentiality
+**Karakteristika:** Varnost  
+**Podkarakteristika:** Zaupnost
 
 **Metrika:** Delež pravilno zavrnjenih nedovoljenih zahtev.
 
@@ -151,8 +151,8 @@ Pri statičnem pregledu kode je bila zaznana **možna pomanjkljivost preverjanja
 
 ### M4 – Pristnost uporabnikov
 
-**Karakteristika:** Security  
-**Podkarakteristika:** Authenticity
+**Karakteristika:** Varnost  
+**Podkarakteristika:** Pristnost
 
 **Metrika:** Delež pravilno sprejetih veljavnih in zavrnjenih neveljavnih prijav oziroma žetonov.
 
@@ -178,8 +178,8 @@ S pomeni pravilno sprejete veljavne primere, V vse veljavne primere, R pravilno 
 
 ### M5 – Časovna odzivnost
 
-**Karakteristika:** Performance efficiency  
-**Podkarakteristika:** Time behaviour
+**Karakteristika:** Učinkovitost delovanja  
+**Podkarakteristika:** Časovna odzivnost
 
 **Metrika:** 95. percentil odzivnega časa API-ja za pridobivanje zdravil.
 
@@ -251,6 +251,22 @@ Pri M5 morajo biti izpolnjeni vsi trije kriteriji, ne samo hitrost odziva.
 - Obremenitveni test meri izbrano API-operacijo, ne celotnega uporabniškega postopka.
 - Projektne mejne vrednosti niso zahteve standarda ISO.
 - Pred prihodnjimi meritvami je treba zabeležiti različice orodij, revizijo kode in testno okolje.
+
+## 8. Povzetek za zagovor
+
+Pri Nalogi 7 smo za HealthTrackMe-ZK pripravili model kakovosti na podlagi ISO/IEC 25010:2023 in pripravljalni del presoje po ISO/IEC 25040.
+
+Izbrali smo štiri karakteristike in pet podkarakteristik, za katere smo določili pet metrik:
+
+- M1: funkcionalna pravilnost,
+- M2: obnovljivost,
+- M3: zaupnost,
+- M4: pristnost,
+- M5: časovna odzivnost.
+
+Za vsako metriko smo določili način merjenja, formulo, mejne vrednosti in njihovo utemeljitev ter preverili veljavnost in izvedljivost.
+
+**Meritev še nismo izvajali.** Pripravili smo specifikacijo, ki bo podlaga za prihodnjo presojo kakovosti programske rešitve.
 
 ## 9. Viri
 

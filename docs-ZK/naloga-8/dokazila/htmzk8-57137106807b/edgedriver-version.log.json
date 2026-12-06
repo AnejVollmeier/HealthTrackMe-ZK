@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "output":  "Microsoft Edge WebDriver 158.0.4370.61 (933a6f1fcbadb6aa7d2048f66b7228145e38e68d)\r\n\n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-06T00:30:37.0383777Z",
+    "ended_utc":  "2026-12-06T00:30:37.1010286Z",
+    "elapsed_s":  0.062847
+}

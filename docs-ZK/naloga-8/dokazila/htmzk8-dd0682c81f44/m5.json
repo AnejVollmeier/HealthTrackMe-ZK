@@ -1,0 +1,39 @@
+{
+    "run_id":  "htmzk8-dd0682c81f44",
+    "schema_version":  1,
+    "criteria":  {
+                     "duration":  "5m",
+                     "http_failed_rate_strictly_less_than":  0.01,
+                     "targets":  [
+                                     5,
+                                     10,
+                                     20,
+                                     20,
+                                     0
+                                 ],
+                     "p95_ms_strictly_less_than":  1000,
+                     "checks_rate_strictly_greater_than":  0.99
+                 },
+    "cases":  [
+                  {
+                      "id":  "k6-five-minute-profile",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:11:36.8319555Z",
+                      "ended_utc":  "2026-12-06T00:16:47.4245301Z",
+                      "details":  {
+                                      "checks_rate":  1,
+                                      "p95_ms":  20.43041594999996,
+                                      "http_failed_rate":  0,
+                                      "elapsed_s":  301.2426597,
+                                      "requests":  3240,
+                                      "profile_sha256":  "B27F84C73EFCA8E7BC2A6F6E4AE7E1BFEC3073A0F2576612E35D9A0DA4747C62"
+                                  }
+                  }
+              ],
+    "started_utc":  "2026-12-06T00:11:12.8731152Z",
+    "metric":  "M5",
+    "ended_utc":  "2026-12-06T00:16:51.5968900Z",
+    "runtime_verified":  true
+}

@@ -1,0 +1,22 @@
+{
+    "cleanup_performed":  false,
+    "bash_syntax":  "PASS",
+    "m4_not_run":  11,
+    "wrapper_after_lf":  343,
+    "measurements_started":  false,
+    "containers_found":  0,
+    "build_retried":  false,
+    "cause":  "CRLF in working-copy Maven Wrapper shebang; core.autocrlf=true",
+    "wrapper_after_crlf":  0,
+    "wrapper_before_crlf":  343,
+    "networks_found":  0,
+    "kind":  "BUILD_INFRASTRUCTURE_FIX_ONLY",
+    "project":  "htmzk8-6d0b4c95fe22",
+    "utc":  "2026-12-05T23:36:47.8499698Z",
+    "static_check":  "PASS",
+    "original_evidence_modified":  false,
+    "m4_runtime_verified":  false,
+    "cleanup_fix":  "Discover exact project label when IDs are missing; no-container case is safe no-op; partial startup remains refused",
+    "cleanup_cause":  "Build failed before API/database IDs were discovered; previous cleanup required both IDs",
+    "volumes_found":  0
+}

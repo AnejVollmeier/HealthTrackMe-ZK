@@ -1,0 +1,14 @@
+2026-12-06T00:03:36.279790059Z 
+2026-12-06T00:03:36.279923389Z   .   ____          _            __ _ _
+2026-12-06T00:03:36.279927247Z  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2026-12-06T00:03:36.279929011Z ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2026-12-06T00:03:36.279931096Z  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2026-12-06T00:03:36.279932762Z   '  |____| .__|_| |_|_| |_\__, | / / / /
+2026-12-06T00:03:36.279934389Z  =========|_|==============|___/=/_/_/_/
+2026-12-06T00:03:36.279935989Z 
+2026-12-06T00:03:36.280409358Z  :: Spring Boot ::                (v3.5.0)
+2026-12-06T00:03:36.280421032Z 
+2026-12-06T00:03:36.391094487Z 2026-12-06T01:03:36.387+01:00  INFO 1 --- [           main] c.h.api.HealthTrackMeApiApplicationKt    : Starting HealthTrackMeApiApplicationKt v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /app)
+2026-12-06T00:03:36.391991866Z 2026-12-06T01:03:36.391+01:00  INFO 1 --- [           main] c.h.api.HealthTrackMeApiApplicationKt    : The following 1 profile is active: "quality"
+2026-12-06T00:03:44.261416632Z 2026-12-06T01:03:44.260+01:00  INFO 1 --- [           main] c.h.api.HealthTrackMeApiApplicationKt    : Started HealthTrackMeApiApplicationKt in 8.89 seconds (process running for 9.946)
+

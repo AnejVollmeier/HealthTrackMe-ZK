@@ -1,0 +1,92 @@
+{
+    "run_id":  "htmzk8-57137106807b",
+    "schema_version":  1,
+    "criteria":  {
+                     "pass_percent":  100,
+                     "denominator":  6
+                 },
+    "cases":  [
+                  {
+                      "id":  "fs_01_tp01",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:31:24.6566986Z",
+                      "ended_utc":  "2026-12-06T00:34:53.0826070Z",
+                      "details":  {
+                                      "elapsed_s":  208.35684379999998,
+                                      "timeout":  false,
+                                      "driver":  "integration_test.dart"
+                                  }
+                  },
+                  {
+                      "id":  "fs_01_tp02",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:34:53.0951029Z",
+                      "ended_utc":  "2026-12-06T00:37:08.2210007Z",
+                      "details":  {
+                                      "elapsed_s":  135.1076751,
+                                      "timeout":  false,
+                                      "driver":  "integration_test.dart"
+                                  }
+                  },
+                  {
+                      "id":  "fs_02_tp01",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:37:08.2452198Z",
+                      "ended_utc":  "2026-12-06T00:39:52.5854391Z",
+                      "details":  {
+                                      "elapsed_s":  164.2976917,
+                                      "timeout":  false,
+                                      "driver":  "reload_integration_test.dart"
+                                  }
+                  },
+                  {
+                      "id":  "fs_02_tp02",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:39:52.5872879Z",
+                      "ended_utc":  "2026-12-06T00:41:53.4622250Z",
+                      "details":  {
+                                      "elapsed_s":  120.8594085,
+                                      "timeout":  false,
+                                      "driver":  "integration_test.dart"
+                                  }
+                  },
+                  {
+                      "id":  "fs_03_tp01",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:41:53.4672834Z",
+                      "ended_utc":  "2026-12-06T00:44:04.6695370Z",
+                      "details":  {
+                                      "elapsed_s":  131.1899417,
+                                      "timeout":  false,
+                                      "driver":  "integration_test.dart"
+                                  }
+                  },
+                  {
+                      "id":  "fs_03_tp02",
+                      "group":  "",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:44:04.6737645Z",
+                      "ended_utc":  "2026-12-06T00:46:02.3396761Z",
+                      "details":  {
+                                      "elapsed_s":  117.6503834,
+                                      "timeout":  false,
+                                      "driver":  "integration_test.dart"
+                                  }
+                  }
+              ],
+    "started_utc":  "2026-12-06T00:30:35.9470961Z",
+    "metric":  "M1",
+    "ended_utc":  "2026-12-06T00:46:06.6921768Z",
+    "runtime_verified":  true
+}

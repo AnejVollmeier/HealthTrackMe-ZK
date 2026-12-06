@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "output":  "k6 v1.0.0 (commit/41b4984b75-dirty, go1.24.2, linux/amd64)\n\n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-06T00:11:44.6331809Z",
+    "ended_utc":  "2026-12-06T00:11:45.1046168Z",
+    "elapsed_s":  0.4716224
+}

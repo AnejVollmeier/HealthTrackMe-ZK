@@ -1,0 +1,2 @@
+# Project-local downloaded tooling; never commit executables or archives.
+.tools/

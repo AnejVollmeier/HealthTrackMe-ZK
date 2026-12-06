@@ -1,0 +1,10 @@
+{
+    "signer":  "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+    "driver":  "C:\\Anej\\FERI\\3.letnik\\1.semester\\ZK\\HealthTrackMe-ZK\\HealthTrackMe-ZK\\tests\\quality\\.tools\\edgedriver\\158.0.4370.61\\msedgedriver.exe",
+    "source":  "https://msedgedriver.microsoft.com/158.0.4370.61/edgedriver_win64.zip",
+    "browser_version":  "158.0.4370.61",
+    "existing_system_driver_replaced":  false,
+    "signature_status":  "Valid",
+    "driver_version":  "158.0.4370.61",
+    "sha256":  "09CD6C6D566746EFBE2B32413D22A499C9811095B687E71010F37A993FBAF60B"
+}

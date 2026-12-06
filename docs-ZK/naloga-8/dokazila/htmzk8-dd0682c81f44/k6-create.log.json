@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "output":  "2d7c81e19bcf19424a3d33d81a7f1ca202038c41528b2c6406899e5deb1a6816\n\nUnable to find image \u0027grafana/k6:1.0.0\u0027 locally\n1.0.0: Pulling from grafana/k6\nf18232174bc9: Pulling fs layer\n4f4fb700ef54: Pulling fs layer\na7b6cd1f4f49: Pulling fs layer\n845bc7624d00: Pulling fs layer\n4f4fb700ef54: Already exists\n4f4fb700ef54: Pull complete\n845bc7624d00: Download complete\nf18232174bc9: Download complete\n930e9a9f29f4: Download complete\n845bc7624d00: Pull complete\nf18232174bc9: Pull complete\na7b6cd1f4f49: Download complete\na7b6cd1f4f49: Pull complete\nDigest: sha256:f21270290d702cbf0a7d6ba5d7ed100b63bcb233b558b885ed787547b3488279\nStatus: Downloaded newer image for grafana/k6:1.0.0\n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-06T00:11:39.4867680Z",
+    "ended_utc":  "2026-12-06T00:11:44.4907335Z",
+    "elapsed_s":  5.0035599999999993
+}

@@ -1,0 +1,9 @@
+{
+    "exit_code":  0,
+    "output":  "Launching integration_test/fs_03_tp02_test.dart on Web Server in debug mode...\nWaiting for connection from debug service on Web Server...         80.2s\nintegration_test/fs_03_tp02_test.dart is being served at http://localhost:52145\nThe web-server device requires the Dart Debug Chrome extension for debugging. Consider using the Chrome or Edge devices for an improved development workflow.\nDebug service listening on ws://127.0.0.1:15847/[REDACTED_DEBUG_TOKEN]/ws\nA Dart VM Service on Web Server is available at: http://127.0.0.1:15847/A5vtXSa5u0o=\nThe Flutter DevTools debugger and profiler on Web Server is available at: http://127.0.0.1:15847/[REDACTED_DEBUG_TOKEN]/devtools/?uri=ws://127.0.0.1:15847/[REDACTED_DEBUG_TOKEN]/ws\nAll tests passed.\nApplication finished.\n\n",
+    "timeout":  false,
+    "output_complete":  true,
+    "started_utc":  "2026-12-06T00:44:04.6826019Z",
+    "ended_utc":  "2026-12-06T00:46:02.3289786Z",
+    "elapsed_s":  117.6503834
+}

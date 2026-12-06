@@ -1,0 +1,454 @@
+[
+    {
+        "sha256":  "4C8B985B3A2FAEAA3923F1C9FE95642FC25C6CAF31A32987BE773D39BFF8E807",
+        "path":  "tests\\quality\\compose.yml"
+    },
+    {
+        "sha256":  "0B25E0AF54A021004401E1740B1D8447E0700C939CC36C8F317838BC8F6248F6",
+        "path":  "tests\\quality\\init-schema.sql"
+    },
+    {
+        "sha256":  "2BBC6954C33CC022D31D6E6E84DF164E80ED765B46660694D668ED18DFCD185F",
+        "path":  "tests\\quality\\metrics.ps1"
+    },
+    {
+        "sha256":  "5CD69756DA8E343C3A71AA401B7DC60678AACAA6DA1910D1C10F1983EDF14A34",
+        "path":  "tests\\quality\\common.ps1"
+    },
+    {
+        "sha256":  "F56701DF02D1DB403988424743941E210C6DCE26D1CF0F058F9BCC873A97EF51",
+        "path":  "docs-ZK\\naloga-7\\README.md"
+    },
+    {
+        "sha256":  "B27F84C73EFCA8E7BC2A6F6E4AE7E1BFEC3073A0F2576612E35D9A0DA4747C62",
+        "path":  "tests\\k6\\medicines-load.js"
+    },
+    {
+        "sha256":  "9581EEAAC1DB72953C79C59D35EA9FB8A6FA79AD41C7266B103F9CD592537555",
+        "path":  "tests\\quality\\gateway.conf"
+    },
+    {
+        "sha256":  "80AD24AA5F1F9A77AF4A0E9B1A8DA6D75390832D0A70D847AE08B05CD8EE9A70",
+        "path":  "tests\\quality\\edge.ps1"
+    },
+    {
+        "sha256":  "18BE1B306276710A54290BAE5544DEEBACA8C0AC26201E824A876EE10C4EBAEA",
+        "path":  "apps\\mobile_flutter\\integration_test\\fs_01_tp01_test.dart"
+    },
+    {
+        "sha256":  "A55998187D70F0F77E8916D515C740D4D92DAA14C21F49952280BADF0B001E37",
+        "path":  "apps\\mobile_flutter\\integration_test\\fs_01_tp02_test.dart"
+    },
+    {
+        "sha256":  "B02B3E737DF16B9D1CA7C3BBB14B9BC72B41D3FD6162F60062B6BFF46D604E5B",
+        "path":  "apps\\mobile_flutter\\integration_test\\fs_02_tp01_test.dart"
+    },
+    {
+        "sha256":  "2F453D9E77465FCF1EA5C3293365CE92F6B0DAEA5FAF0F9F946F1761DD3CCB10",
+        "path":  "apps\\mobile_flutter\\integration_test\\fs_02_tp02_test.dart"
+    },
+    {
+        "sha256":  "70390BCDF812DA11381620B05A4321B95F09D6137D98951D855B40B124058C09",
+        "path":  "apps\\mobile_flutter\\integration_test\\fs_03_tp01_test.dart"
+    },
+    {
+        "sha256":  "DF60202918692D8B50D008ECD12907D25526E1CF1328880D98A2DA19353FC269",
+        "path":  "apps\\mobile_flutter\\integration_test\\fs_03_tp02_test.dart"
+    },
+    {
+        "sha256":  "D952DED3A50FCBBF24C7AD99438A52F218054BD3F9D9F85C0076FDD6730784D0",
+        "path":  "apps\\mobile_flutter\\integration_test\\run_all_edge.ps1"
+    },
+    {
+        "sha256":  "ECB2BF0A05350BC60D9989F20B0079C6F6C5FD4B8CDB128A11B8B228769ABBE3",
+        "path":  "apps\\mobile_flutter\\integration_test\\run_remaining.ps1"
+    },
+    {
+        "sha256":  "7E377C7FB4A78E42074C75138113A1C99DD75B1C90026B816CA5582960BED9F4",
+        "path":  "apps\\mobile_flutter\\integration_test\\run_remaining_edge.ps1"
+    },
+    {
+        "sha256":  "605CDDCB8BF629758700CA6927DF218E70631C4E5CF538996F0C98FCFD74DA56",
+        "path":  "apps\\mobile_flutter\\integration_test\\support\\e2e.dart"
+    },
+    {
+        "sha256":  "C2EEB7E2154E67F52196044B64523360BF955722FE9F163CF5036F2AB753EEFA",
+        "path":  "apps\\mobile_flutter\\test_driver\\integration_test.dart"
+    },
+    {
+        "sha256":  "CAA1144129D600DC0DDDCBDAACCB8192F52EE573314DB9082361BD399D3868B1",
+        "path":  "apps\\mobile_flutter\\test_driver\\reload_integration_test.dart"
+    },
+    {
+        "sha256":  "A738A9E3AA7D4F86C739004233A47B9114415E6C0CDBE710117824F2F29C8A63",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\HealthTrackMeApiApplication.kt"
+    },
+    {
+        "sha256":  "6E7242ECFEB28747D619CBDA7BCCBC0BADE4C6188D3CB3D1BC3110EAD8728B55",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\config\\CorsConfig.kt"
+    },
+    {
+        "sha256":  "7E78123A0C3D91A23D7CC48FF862CF322BA685DB6227FA04C1214CDAD6C7C8D7",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\config\\FilterConfig.kt"
+    },
+    {
+        "sha256":  "7ED82A1364AFFED24BB200456E24756BC3FB0D6052233D148F15D4A615D0BEA1",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\config\\FlywayConfig.kt"
+    },
+    {
+        "sha256":  "14790881ADB8B9402D68D83CE673199B75AB70868AB47A8F7D1C90B97C3AD7AB",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\config\\JwtAuthFilter.kt"
+    },
+    {
+        "sha256":  "3D571243CF8A02CC2E4F5DA337A20F1D0AC9315CE98C83FD23EA13DAB70E59D5",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\config\\SecurityConfig.kt"
+    },
+    {
+        "sha256":  "EDFD4C7094E301CD0C22858A6652A20BE2E5BD32BAB3149466547759005515AC",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\AuthController.kt"
+    },
+    {
+        "sha256":  "DE92D83078B7344FE58E2885C7E474690A9688DE73D023D3BB688FEBEC88F50D",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\DetectiveController.kt"
+    },
+    {
+        "sha256":  "42B18E0EC7ADC364D12C44EC25CE2DFF6080E99D455B3EBF4AE3AEB89BE714B2",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\ExportController.kt"
+    },
+    {
+        "sha256":  "4FDF06CF624980E19E41F1DAFEFE7306251180F4097C54CC39FBC7A52FDA6927",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\FriendshipController.kt"
+    },
+    {
+        "sha256":  "DD3D75F4636D0A904F57D57C46DB74B03B786058E9C22CFC7D1E3843A80D12A3",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\HealthAlertController.kt"
+    },
+    {
+        "sha256":  "F571929051547745855E3E171D6D6D799485C9E7C56ED74EDE3934D7ED91EDE9",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\HealthEntryController.kt"
+    },
+    {
+        "sha256":  "30B02AD3A08C5ECA675EF7FB01D572A63FCE4C3F7E999726872A51AF93BF1EFE",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\HealthShieldController.kt"
+    },
+    {
+        "sha256":  "0690F08B328D8B4F6F339D5B81DF50E0B61D3D9E305E8B4588821034C4A2558B",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\MedicineController.kt"
+    },
+    {
+        "sha256":  "8296054F40734F587D6F25BE0887D93E21F54612B7BCB7DB5CCA9BD00352C533",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\SportActivityController.kt"
+    },
+    {
+        "sha256":  "620E7F2F646DDC5041072DBEBDEE67ADCA9ED1783D81B02C494ACE0250D3BFA6",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\UserController.kt"
+    },
+    {
+        "sha256":  "DE877C5F2418A55D130C02C532AC27DE6FB1E453EF676CF152F8AA65C9CF7D59",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\controller\\WearableDeviceController.kt"
+    },
+    {
+        "sha256":  "52BA6DA78CE68E3D27C28BE4B1112F254FA1A9CC5BE391FDD3CFF929B54BF69E",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\AdherenceResponse.kt"
+    },
+    {
+        "sha256":  "4B4A6F79F3A6B34ED1638DD64F693443E34585B1BEEDE661B2E5D72BD47469D6",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\AlertAndActivityDto.kt"
+    },
+    {
+        "sha256":  "AEF4FEB04D926AB25AF3F99606F16696830A7C95F40E0CD1837133376245615B",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\DetectiveInsightDto.kt"
+    },
+    {
+        "sha256":  "A4BE411104AE9E21AC9338F20D2756DE9BD7D73B7D021540F2BAB2C886E8A9EC",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\DoseRequest.kt"
+    },
+    {
+        "sha256":  "DA5067FC2F67E9181AE41EDF8B921DFC8CCA103A39F6FC4C0F97D3B3A886B0EA",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\FriendDtos.kt"
+    },
+    {
+        "sha256":  "9D3162F6D76BEBF31D5A183A9BFD1FB5D4ADF36C052422FACF5B8D3A379474E9",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\HealthEntryDto.kt"
+    },
+    {
+        "sha256":  "C462563C5C3AE2F1A462C7C22DCB33A2E6AACAD3674F6AA744986FBB59316F71",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\HealthShieldDto.kt"
+    },
+    {
+        "sha256":  "378C2DAE685B1BD419D677796FCD6100B7DC9F80C2F926D7CBD67A9317BE6D0C",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\MedicineDto.kt"
+    },
+    {
+        "sha256":  "874DE4E8196F5870E38FB8CD26EB0B2690BCCBB648698AB9BB593882A63480A6",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\UserDto.kt"
+    },
+    {
+        "sha256":  "9D1453673050988E91A873140E77D8B1B53EF8177EF62FA3D98A7BDB60C03269",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\VitalPointDto.kt"
+    },
+    {
+        "sha256":  "19B283BEE0A12386535A17538469BD9E886F4F94FB05FA5631095B646660A1D3",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\dto\\WearableDeviceDto.kt"
+    },
+    {
+        "sha256":  "1E9307A644090901CBE63FA8AD88A7CC7CCF33E959A4D10F5BE11F75B2E88D88",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\exception\\GlobalExceptionHandler.kt"
+    },
+    {
+        "sha256":  "F1E6C78C2CE5704A6B8AD8D182495B6D91F0BD7C3618F9290A1CED208E8ED2F7",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\ActivityLog.kt"
+    },
+    {
+        "sha256":  "575997CD752380503F0E719191A5A22F6D25B1F8A045EA50B589FD07B08BDA1F",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\DetectiveInsight.kt"
+    },
+    {
+        "sha256":  "1075B07ED497D7EB2483C3ED8CDC6D41EB214C12F31578EADCC6B0DCDAF4B66E",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\DoseLog.kt"
+    },
+    {
+        "sha256":  "F9675812CB6167481B40224834A6062362B477BF64207C64924E2E515F513381",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\Friendship.kt"
+    },
+    {
+        "sha256":  "9CD4F80F01A3F7F472D2AC0667C916B953D8C67A337040F05D1327DFF722EB48",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\HealthAlert.kt"
+    },
+    {
+        "sha256":  "AB346EFE989983071B37BAEBF54C92A90C765BC24E57DF06483507B25BCC9709",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\HealthEntry.kt"
+    },
+    {
+        "sha256":  "71C43FE5018F65A3D2A7B1FD5E1BC30D21036E8956905F34AEEF819B5FE0BAAB",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\HealthShieldDailyPoints.kt"
+    },
+    {
+        "sha256":  "E51D5D4B92C5ADC76521C412CBA7D82E0B68C60EA39B3F30D24FBAF889574AB0",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\HealthShieldStatus.kt"
+    },
+    {
+        "sha256":  "02DD9F5883DEF146ED9F687421472EB4E26B8C6476A1F4439CB5BEA3F7AE9EF1",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\Medicine.kt"
+    },
+    {
+        "sha256":  "69A5CE34C6B4F3BE9454648E77BFDD4671CFB358EEF89362FE0AEF9A31C3E99F",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\SleepRecord.kt"
+    },
+    {
+        "sha256":  "926644703E1FB70D797FF66180C25673945F885A77D6A412D2A8DC24C4CF2E26",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\SportActivity.kt"
+    },
+    {
+        "sha256":  "49DD98E1D68FC561703F5E72AE46C3446FA93D6AC14F8CC7903C52260000E6EC",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\User.kt"
+    },
+    {
+        "sha256":  "E65001E92A35AAE2C98ABB882B2F43FDBEF40D9E528560AB81695C97638D5400",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\model\\WearableDevice.kt"
+    },
+    {
+        "sha256":  "56625A4B96816BC2E29D2CFED28477BFAA8C29EA911F46061A833BB2EBEAEDAD",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\ActivityLogRepository.kt"
+    },
+    {
+        "sha256":  "45E19A00DF3EFCF3EF0E248E113B1F9A3570A3881EFCBE764BAECD984D91E615",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\DetectiveInsightRepository.kt"
+    },
+    {
+        "sha256":  "980E1900D2CB0C35117A229F84FD51343901583BDEADDF7A598B257C75849769",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\DoseLogRepository.kt"
+    },
+    {
+        "sha256":  "FC9F7694DA605B2A54635156CC9FB701C81DE5AD7285103C190E51A21B28DCFD",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\FriendshipRepository.kt"
+    },
+    {
+        "sha256":  "F64FB6D8C3F9D3AA72ACBE186C86E7AA806B5F08FDB46F78DFF2A86846C7F7B0",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\HealthAlertRepository.kt"
+    },
+    {
+        "sha256":  "3EB30143D026C5084FD7D3455EF7DC8818B0ADEC274562A221BC2C48936111FD",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\HealthEntryRepository.kt"
+    },
+    {
+        "sha256":  "181216D49B16F34DCD891E45999806E90609BDF95953E128A515176611ABECC7",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\HealthShieldDailyPointsRepository.kt"
+    },
+    {
+        "sha256":  "171CD5FE6BA1395B9A4BF10F361BC6EC10FA426D309B5866B5C48AD7597A4D88",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\HealthShieldStatusRepository.kt"
+    },
+    {
+        "sha256":  "3418A8A06B0A42F31A8CE6D72CAB8DFBCADC3ACE2906E75CFBAF575A514FCEF0",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\MedicineRepository.kt"
+    },
+    {
+        "sha256":  "48C5BEB6395E87080698B5247C4A80595BFF14D3BFFEF7B7A5FBF7CC27D33338",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\SleepRecordRepository.kt"
+    },
+    {
+        "sha256":  "0EC790767AA4EC9B6E99081D5890ACC4671C0E6BB562950376631EE7BC770597",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\SportActivityRepository.kt"
+    },
+    {
+        "sha256":  "2DAEFBBC368F1BA694BFDC41C18FFFACB5CB475D222B9F849A322CF53BA7E9DD",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\UserRepository.kt"
+    },
+    {
+        "sha256":  "0E5179C29D748D95102C2FE70A0AF4A5EF218808B40650D1E9E9DDE1D26CE6FA",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\repository\\WearableDeviceRepository.kt"
+    },
+    {
+        "sha256":  "D47696EAAB0E7361E98A662963D2701840CDF2CD87356ABB9737C98A38ED0CCF",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\EmailService.kt"
+    },
+    {
+        "sha256":  "ABAB56FE71C7814EC9A70A25248D4064AE1788EE99BD16747A14698B7631619A",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\FriendshipService.kt"
+    },
+    {
+        "sha256":  "A123B868D8796E3E7D08FC6A793E5C278F4CC0FC9EBCE2EC611562089F606D5E",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\GoogleIdTokenVerifierService.kt"
+    },
+    {
+        "sha256":  "89A280728238F1A4DA25589AADE6C0F08DC38B7623CA023DAA9561D891117B1F",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\GoogleTokenVerifier.kt"
+    },
+    {
+        "sha256":  "A07079B26512EFBF9A0CCC792BFF671819C8AB35FC0D85322E0E3C7AAE364A9A",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\HealthAlertService.kt"
+    },
+    {
+        "sha256":  "0A1D9B8BF0C729045D893571B6990440E45C3E4679AFC38FB1954B4F9E519BB0",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\HealthAnalysisService.kt"
+    },
+    {
+        "sha256":  "C846902D8C05B427936E1A9387D71FDD5384250342124AADBAA1A1DF679536EE",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\HealthDetectiveService.kt"
+    },
+    {
+        "sha256":  "A2B68BF4E7286D097C5DE3B12B262AA59D75AFD4BAC744A281B3E9EE3FBD0920",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\HealthEntryService.kt"
+    },
+    {
+        "sha256":  "5A643CE7F04CE7E797534440954FB2E40B20F46A361C1B3A9FF60D1ADD4C667D",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\HealthShieldService.kt"
+    },
+    {
+        "sha256":  "4DEA872DEA262904BB8CA019D8C3CA157B3C94F93BD027C54939A2B5A29E0073",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\JwtService.kt"
+    },
+    {
+        "sha256":  "2A795C0F40AA1A7BABF67C6DF1561382B5C27486A8D5F9C6538CFF9559F96105",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\MedicineService.kt"
+    },
+    {
+        "sha256":  "BCD6E9F6DF0C66669E7EAC685EB3EF424DF92DC0E4E70B2F2A909D86C181B23B",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\SportActivityService.kt"
+    },
+    {
+        "sha256":  "06C584FE4BD3AB74F2605331709DD65AE95F777E91E96F6E3E2737664F3C57F1",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\UserService.kt"
+    },
+    {
+        "sha256":  "45AC6343B2FFC8CA7684E8151F0728100E2B1FD3CBA22E9826D7D183EE3DBFE2",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\WearableDeviceService.kt"
+    },
+    {
+        "sha256":  "7B6B6D375F448FB3226F4DD6C5F522C4A870F85DAA52C069B4376DB176B3C107",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\service\\WeeklyReportService.kt"
+    },
+    {
+        "sha256":  "A983284BAA6327C6A6665FE869C6C177094E297292D0FCA46E68DB8C30C5DA47",
+        "path":  "apps\\api\\src\\main\\kotlin\\com\\healthwithme\\api\\util\\ExportUtil.kt"
+    },
+    {
+        "sha256":  "6C1162B7E652B41251AFE38C720C30612EB4A5EFB37935DC1D597DDAC08F34AC",
+        "path":  "apps\\api\\src\\main\\resources\\application.yml"
+    },
+    {
+        "sha256":  "AD9C0DECDB7921A6F617D09006191ADB38FD6E0EB06B4BB7855BDA27CE576B31",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V100__reset_and_seed_demo_data.sql"
+    },
+    {
+        "sha256":  "25BBF1D6B23246545A44D453C81D6E1FB73614827A4DFCD17374CDA231D93C3A",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V101__create_sport_activities_table.sql"
+    },
+    {
+        "sha256":  "30497A5D053DDF099C04E449C89B60AB93E419643004BA46071CDAA57CB0029A",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V102__create_detective_insights_table.sql"
+    },
+    {
+        "sha256":  "A2F670E45D63FDF10EF37CF90E685F22D1A735D703C56044866A86A13AA06F1C",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V103__add_google_auth_fields.sql"
+    },
+    {
+        "sha256":  "13A82481FBE3B87B7038052C00F8F918DDF8D8016FA4D36369952F6F870362AE",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V104__add_steps_to_sport_activities.sql"
+    },
+    {
+        "sha256":  "E1E2E7901E0E0CC92FFD921F17A9FB441BD9F810955D9666FA2CBC5E9C0BCB16",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V105__add_measured_at_to_health_entries.sql"
+    },
+    {
+        "sha256":  "84A4B5311A9415577A1D03F7F6971AC59022C1E23F7BCD954B09BFA4D8AA3BE0",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V106__demo_data_ana_novak.sql"
+    },
+    {
+        "sha256":  "66DEC1BCB15F1C7625285AEAD33826C3C4A3FE81B43B676D6744DA71529EB84C",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V107__demo_data_matija_gusel.sql"
+    },
+    {
+        "sha256":  "3E7E31D9B31B48CCE59500FF92BE80541BAF35140C211FD5B08DC308A5D927F5",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V108__add_medicine_reminder_times.sql"
+    },
+    {
+        "sha256":  "E90952400D0947A53D8210E367ED0B47E774E4D88355AD4CDB9699D62A32F1E0",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V109__add_weekly_report_opt_in.sql"
+    },
+    {
+        "sha256":  "E034EDF3DDE0C28FB474C2E2F4342BA4C9B4F03E219927E04C5A234B01D93828",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V110__create_friendships.sql"
+    },
+    {
+        "sha256":  "0098A6C389F41A94F3C4D74455C46BF98A2031AB97751318963C1E22A050EF5D",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V111__create_health_alerts_table.sql"
+    },
+    {
+        "sha256":  "664A0393C00FB0D41F4B43802C50A2EF3EE284E5C0A5974B33ACB5DEED0A8243",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V112__demo_data_matija_extend.sql"
+    },
+    {
+        "sha256":  "68115E4D80127E2E6068A13CAEE7D8EC370D2664F13774CCA28A8DDC97D4A1E1",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V1__initial_schema.sql"
+    },
+    {
+        "sha256":  "EEE06BA227A9BD62B0C99A525AA4BCD013BA0B31D35CDFBAE39E4DD0242FB0C1",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V2__seed_demo_users.sql"
+    },
+    {
+        "sha256":  "9BBB2DAF067F4156B1F41386229E18FFC1F17B2011B8CE50A17B56217D4DB246",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V3__seed_more_data.sql"
+    },
+    {
+        "sha256":  "2484BDECE30E6F1B8EA2D1CC19CE69B953F98A95DEAF88ADF91C08A511FD3670",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V4__create_and_seed_medicines_table.sql"
+    },
+    {
+        "sha256":  "B734A391F0A22DCD60A080329C61414C1B12F256ED6C873EE7B82C18C2AA308F",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V5__extend_health_entry_vitals.sql"
+    },
+    {
+        "sha256":  "F9962DFA45D516E2D99B3A3B00A7C89E4CD34846CA49BBF765D871642BE2CDE0",
+        "path":  "apps\\api\\src\\main\\resources\\db\\migration\\V99__demo_data.sql"
+    },
+    {
+        "sha256":  "AA7460708F5DB146EF26064D4E63527B2831BC417A290F61303EAF23691223A0",
+        "path":  "apps\\api\\pom.xml"
+    },
+    {
+        "sha256":  "2AE0FDFF8ADE65A9AB0120B9ED071AC471BFAF5A9DDCD795581A494B29F35C3A",
+        "path":  "apps\\api\\Dockerfile"
+    }
+]

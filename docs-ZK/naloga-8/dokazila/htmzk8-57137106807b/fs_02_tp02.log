@@ -1,0 +1,10 @@
+Launching integration_test/fs_02_tp02_test.dart on Web Server in debug mode...
+Waiting for connection from debug service on Web Server...         84.1s
+integration_test/fs_02_tp02_test.dart is being served at http://localhost:52145
+The web-server device requires the Dart Debug Chrome extension for debugging. Consider using the Chrome or Edge devices for an improved development workflow.
+Debug service listening on ws://127.0.0.1:17182/[REDACTED_DEBUG_TOKEN]/ws
+A Dart VM Service on Web Server is available at: http://127.0.0.1:17182/[REDACTED_DEBUG_TOKEN]
+The Flutter DevTools debugger and profiler on Web Server is available at: http://127.0.0.1:17182/[REDACTED_DEBUG_TOKEN]/devtools/?uri=ws://127.0.0.1:17182/[REDACTED_DEBUG_TOKEN]/ws
+All tests passed.
+Application finished.
+

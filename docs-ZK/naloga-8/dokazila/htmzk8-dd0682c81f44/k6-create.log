@@ -1,0 +1,19 @@
+2d7c81e19bcf19424a3d33d81a7f1ca202038c41528b2c6406899e5deb1a6816
+
+Unable to find image 'grafana/k6:1.0.0' locally
+1.0.0: Pulling from grafana/k6
+f18232174bc9: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+a7b6cd1f4f49: Pulling fs layer
+845bc7624d00: Pulling fs layer
+4f4fb700ef54: Already exists
+4f4fb700ef54: Pull complete
+845bc7624d00: Download complete
+f18232174bc9: Download complete
+930e9a9f29f4: Download complete
+845bc7624d00: Pull complete
+f18232174bc9: Pull complete
+a7b6cd1f4f49: Download complete
+a7b6cd1f4f49: Pull complete
+Digest: sha256:f21270290d702cbf0a7d6ba5d7ed100b63bcb233b558b885ed787547b3488279
+Status: Downloaded newer image for grafana/k6:1.0.0

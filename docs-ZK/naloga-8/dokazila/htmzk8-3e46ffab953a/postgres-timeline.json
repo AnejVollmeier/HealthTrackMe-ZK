@@ -1,0 +1,18 @@
+{
+    "t1_utc":  "2026-12-06T00:21:36.5176825Z",
+    "comparison":  {
+                       "duplicates":  0,
+                       "D_percent":  100,
+                       "K":  12,
+                       "exact":  true,
+                       "N":  12
+                   },
+    "clock":  "Stopwatch",
+    "api_restart_during_db_recovery":  false,
+    "observed_end_utc":  "2026-12-06T00:21:36.5176825Z",
+    "t0_utc":  "2026-12-06T00:21:34.3368320Z",
+    "failure_utc":  "2026-12-06T00:21:33.0161468Z",
+    "recovered":  true,
+    "observation_s":  2.1755169,
+    "T_s":  2.1755169
+}

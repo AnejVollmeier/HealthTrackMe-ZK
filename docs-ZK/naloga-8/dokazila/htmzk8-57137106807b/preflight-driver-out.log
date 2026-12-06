@@ -1,0 +1,6 @@
+Starting msedgedriver 158.0.4370.61 (933a6f1fcbadb6aa7d2048f66b7228145e38e68d) on port 4444
+To submit feedback, report a bug, or suggest new features, please visit https://github.com/MicrosoftEdge/EdgeWebDriver
+
+Remote connections are allowed by an allowlist (127.0.0.1,::1).
+Please see https://aka.ms/WebDriverSecurity for suggestions on keeping Microsoft Edge WebDriver safe.
+msedgedriver was started successfully on port 4444.

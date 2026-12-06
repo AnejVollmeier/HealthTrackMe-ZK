@@ -1,0 +1,35 @@
+{
+    "schema_version":  1,
+    "scope":  "Selected operations and isolated local environment only",
+    "characteristics":  {
+                            "Učinkovitost delovanja":  "Ni mogoče oceniti",
+                            "Zanesljivost":  "Ni mogoče oceniti",
+                            "Funkcionalna primernost":  "Ni mogoče oceniti",
+                            "Varnost":  "Ni mogoče oceniti"
+                        },
+    "metrics":  {
+                    "M5":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M1":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M3":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M4":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           },
+                    "M2":  {
+                               "decision":  "Ni mogoče oceniti",
+                               "values":  null
+                           }
+                },
+    "sources":  {
+
+                }
+}

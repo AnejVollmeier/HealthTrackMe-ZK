@@ -1,0 +1,56 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: 'no'
+    environment:
+      POSTGRES_DB: healthtrackme_e2e
+      POSTGRES_USER: healthtrackme_e2e
+      POSTGRES_PASSWORD: ${QUALITY_DB_PASSWORD:?Set by run-m1.ps1}
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ${QUALITY_SCHEMA:?Set by run-m1.ps1}:/docker-entrypoint-initdb.d/001-schema.sql:ro
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U healthtrackme_e2e -d healthtrackme_e2e]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+    networks: [isolated]
+  api:
+    restart: 'no'
+    build:
+      context: ../../apps/api
+    environment:
+      DATABASE_URL: jdbc:postgresql://postgres:5432/healthtrackme_e2e
+      DATABASE_USERNAME: healthtrackme_e2e
+      DATABASE_PASSWORD: ${QUALITY_DB_PASSWORD:?Set by run-m1.ps1}
+      JWT_SECRET: ${QUALITY_JWT_SECRET:?Set by run-m1.ps1}
+      AUTH_ENABLED: 'true'
+      SPRING_PROFILES_ACTIVE: quality
+      SPRING_FLYWAY_ENABLED: 'false'
+      SPRING_JPA_HIBERNATE_DDL_AUTO: validate
+      APP_MAIL_ENABLED: 'false'
+      GROQ_API_KEY: ''
+      GOOGLE_OAUTH_ALLOWED_CLIENT_IDS: ''
+      TZ: Europe/Ljubljana
+      PORT: '8080'
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [isolated]
+  gateway:
+    image: nginx:1.28-alpine
+    restart: 'no'
+    entrypoint: [nginx, '-g', 'daemon off;']
+    volumes:
+      - ./gateway.conf:/etc/nginx/nginx.conf:ro
+    ports: ['127.0.0.1:18080:8080']
+    depends_on: [api]
+    networks: [isolated, host_access]
+volumes:
+  pg_data:
+networks:
+  isolated:
+    internal: true
+  host_access:
+    # Only the gateway joins this project-owned network. API and DB remain internal.
+    driver: bridge

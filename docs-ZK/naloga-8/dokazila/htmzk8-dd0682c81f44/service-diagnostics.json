@@ -1,0 +1,45 @@
+{
+    "phase":  "BEFORE_STOP",
+    "states":  [
+                   {
+                       "ports":  {
+                                     "8080/tcp":  [
+                                                      {
+                                                          "HostIp":  "127.0.0.1",
+                                                          "HostPort":  "18080"
+                                                      }
+                                                  ]
+                                 },
+                       "running":  true,
+                       "id":  "2b6d2e43dfd8",
+                       "service":  "gateway",
+                       "exit_code":  0
+                   },
+                   {
+                       "ports":  {
+                                     "8080/tcp":  null
+                                 },
+                       "running":  true,
+                       "id":  "68e8fba6179e",
+                       "service":  "api",
+                       "exit_code":  0
+                   },
+                   {
+                       "ports":  {
+                                     "5432/tcp":  null
+                                 },
+                       "running":  true,
+                       "id":  "f00f1111f30a",
+                       "service":  "postgres",
+                       "exit_code":  0
+                   }
+               ],
+    "utc":  "2026-12-06T00:16:48.6015142Z",
+    "project":  "htmzk8-dd0682c81f44",
+    "capture_errors":  [
+                           {
+                               "container_id":  "2d7c81e19bcf",
+                               "reason":  "Unexpected diagnostics container ownership"
+                           }
+                       ]
+}

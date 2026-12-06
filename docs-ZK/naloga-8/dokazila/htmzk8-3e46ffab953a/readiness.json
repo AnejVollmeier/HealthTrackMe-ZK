@@ -1,0 +1,18 @@
+{
+    "ready":  true,
+    "method":  "GET",
+    "elapsed_s":  0.015483499999999999,
+    "expected_status":  401,
+    "url":  "http://127.0.0.1:18080/api/v1/users",
+    "samples":  [
+                    {
+                        "error_message":  null,
+                        "error_type":  null,
+                        "classification":  "READY",
+                        "error_kind":  null,
+                        "elapsed_s":  0.0111209,
+                        "utc":  "2026-12-06T00:21:36.5546940Z",
+                        "http_status":  401
+                    }
+                ]
+}

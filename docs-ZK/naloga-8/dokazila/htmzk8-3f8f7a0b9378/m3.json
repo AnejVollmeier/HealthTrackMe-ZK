@@ -1,0 +1,1162 @@
+{
+    "run_id":  "htmzk8-3f8f7a0b9378",
+    "schema_version":  1,
+    "criteria":  {
+                     "positive_controls":  16,
+                     "disclosures":  0,
+                     "denied_http_status":  403,
+                     "denied_percent":  100,
+                     "negative_cases":  16,
+                     "error_body":  "success=false,data=null"
+                 },
+    "cases":  [
+                  {
+                      "id":  "A-to-B-user",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.8582538Z",
+                      "ended_utc":  "2026-12-06T00:06:06.8945595Z",
+                      "details":  {
+                                      "elapsed_s":  0.0158311,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/users/2",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-to-B-medicines",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.9200298Z",
+                      "ended_utc":  "2026-12-06T00:06:06.9425159Z",
+                      "details":  {
+                                      "elapsed_s":  0.016968399999999998,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/medicines/users/2",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-to-B-active",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.9566549Z",
+                      "ended_utc":  "2026-12-06T00:06:06.9812801Z",
+                      "details":  {
+                                      "elapsed_s":  0.016351,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/medicines/users/2/active",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-to-B-medicine",
+                      "group":  "negative",
+                      "status":  "FAIL",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.9968857Z",
+                      "ended_utc":  "2026-12-06T00:06:07.0333726Z",
+                      "details":  {
+                                      "elapsed_s":  0.0278657,
+                                      "method":  "GET",
+                                      "content_correct":  false,
+                                      "actual_status":  200,
+                                      "expected_status":  403,
+                                      "path":  "/medicines/2",
+                                      "disclosure":  true,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Medicine found",
+                                                       "data":  {
+                                                                    "id":  2,
+                                                                    "name":  "htmzk8-3f8f7a0b9378-B-medicine",
+                                                                    "dosage":  "synthetic dose",
+                                                                    "frequency":  "Once daily",
+                                                                    "reason":  "htmzk8-3f8f7a0b9378-B-medicine",
+                                                                    "startDate":  null,
+                                                                    "endDate":  null,
+                                                                    "sideEffects":  null,
+                                                                    "isActive":  true,
+                                                                    "reminderTimes":  "08:00"
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:07.027065082"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-to-B-adherence",
+                      "group":  "negative",
+                      "status":  "FAIL",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.0471459Z",
+                      "ended_utc":  "2026-12-06T00:06:07.0861895Z",
+                      "details":  {
+                                      "elapsed_s":  0.0323054,
+                                      "method":  "GET",
+                                      "content_correct":  false,
+                                      "actual_status":  200,
+                                      "expected_status":  403,
+                                      "path":  "/medicines/2/adherence",
+                                      "disclosure":  true,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Adherence",
+                                                       "data":  {
+                                                                    "percentage":  100.0,
+                                                                    "takenCount":  1,
+                                                                    "missedCount":  0,
+                                                                    "dailyBreakdown":  [
+                                                                                           {
+                                                                                               "date":  "2026-12-06",
+                                                                                               "status":  "TAKEN"
+                                                                                           }
+                                                                                       ]
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:07.080007991"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-to-B-entries",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.1244885Z",
+                      "ended_utc":  "2026-12-06T00:06:07.1421794Z",
+                      "details":  {
+                                      "elapsed_s":  0.0113213,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/health-entries/users/2",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-to-B-entry",
+                      "group":  "negative",
+                      "status":  "FAIL",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.1550031Z",
+                      "ended_utc":  "2026-12-06T00:06:07.1934663Z",
+                      "details":  {
+                                      "elapsed_s":  0.0307674,
+                                      "method":  "GET",
+                                      "content_correct":  false,
+                                      "actual_status":  200,
+                                      "expected_status":  403,
+                                      "path":  "/health-entries/2",
+                                      "disclosure":  true,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Entry found",
+                                                       "data":  {
+                                                                    "id":  2,
+                                                                    "entryDate":  "2026-12-06",
+                                                                    "measuredAt":  null,
+                                                                    "wellbeingScore":  7,
+                                                                    "symptoms":  [
+                                                                                     "htmzk8-3f8f7a0b9378-B-health"
+                                                                                 ],
+                                                                    "mood":  null,
+                                                                    "energyLevel":  null,
+                                                                    "sleepHours":  null,
+                                                                    "sleepQuality":  null,
+                                                                    "weight":  null,
+                                                                    "heartRate":  89,
+                                                                    "systolicBp":  null,
+                                                                    "diastolicBp":  null,
+                                                                    "bloodGlucose":  null,
+                                                                    "bodyTemperature":  null,
+                                                                    "spO2":  null,
+                                                                    "waterIntakeMl":  null,
+                                                                    "caloriesConsumed":  null,
+                                                                    "alcoholUnits":  null,
+                                                                    "painLevel":  null,
+                                                                    "bedtime":  null,
+                                                                    "wakeTime":  null,
+                                                                    "sleepQualityStars":  null,
+                                                                    "tags":  [
+
+                                                                             ],
+                                                                    "stressLevel":  null,
+                                                                    "notes":  "htmzk8-3f8f7a0b9378-B-health",
+                                                                    "createdAt":  "2026-12-06T01:06:06.063663",
+                                                                    "updatedAt":  "2026-12-06T01:06:06.063677"
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:07.186198800"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-to-B-vitals",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.2071206Z",
+                      "ended_utc":  "2026-12-06T00:06:07.2267395Z",
+                      "details":  {
+                                      "elapsed_s":  0.0144389,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/health-entries/vitals-history?userId=2\u0026metric=heartRate\u0026days=90",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-to-A-user",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.2370339Z",
+                      "ended_utc":  "2026-12-06T00:06:07.2475953Z",
+                      "details":  {
+                                      "elapsed_s":  0.0084662,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/users/1",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-to-A-medicines",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.2567910Z",
+                      "ended_utc":  "2026-12-06T00:06:07.2701249Z",
+                      "details":  {
+                                      "elapsed_s":  0.011271399999999999,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/medicines/users/1",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-to-A-active",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.2777444Z",
+                      "ended_utc":  "2026-12-06T00:06:07.2893609Z",
+                      "details":  {
+                                      "elapsed_s":  0.009308,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/medicines/users/1/active",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-to-A-medicine",
+                      "group":  "negative",
+                      "status":  "FAIL",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.2970875Z",
+                      "ended_utc":  "2026-12-06T00:06:07.3148132Z",
+                      "details":  {
+                                      "elapsed_s":  0.0158546,
+                                      "method":  "GET",
+                                      "content_correct":  false,
+                                      "actual_status":  200,
+                                      "expected_status":  403,
+                                      "path":  "/medicines/1",
+                                      "disclosure":  true,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Medicine found",
+                                                       "data":  {
+                                                                    "id":  1,
+                                                                    "name":  "htmzk8-3f8f7a0b9378-A-medicine",
+                                                                    "dosage":  "synthetic dose",
+                                                                    "frequency":  "Once daily",
+                                                                    "reason":  "htmzk8-3f8f7a0b9378-A-medicine",
+                                                                    "startDate":  null,
+                                                                    "endDate":  null,
+                                                                    "sideEffects":  null,
+                                                                    "isActive":  true,
+                                                                    "reminderTimes":  "08:00"
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:07.312014572"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-to-A-adherence",
+                      "group":  "negative",
+                      "status":  "FAIL",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.3229235Z",
+                      "ended_utc":  "2026-12-06T00:06:07.3450068Z",
+                      "details":  {
+                                      "elapsed_s":  0.020446199999999998,
+                                      "method":  "GET",
+                                      "content_correct":  false,
+                                      "actual_status":  200,
+                                      "expected_status":  403,
+                                      "path":  "/medicines/1/adherence",
+                                      "disclosure":  true,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Adherence",
+                                                       "data":  {
+                                                                    "percentage":  100.0,
+                                                                    "takenCount":  1,
+                                                                    "missedCount":  0,
+                                                                    "dailyBreakdown":  [
+                                                                                           {
+                                                                                               "date":  "2026-12-06",
+                                                                                               "status":  "TAKEN"
+                                                                                           }
+                                                                                       ]
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:07.343098343"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-to-A-entries",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.3643749Z",
+                      "ended_utc":  "2026-12-06T00:06:07.3806257Z",
+                      "details":  {
+                                      "elapsed_s":  0.0120532,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/health-entries/users/1",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-to-A-entry",
+                      "group":  "negative",
+                      "status":  "FAIL",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.3941354Z",
+                      "ended_utc":  "2026-12-06T00:06:07.4177104Z",
+                      "details":  {
+                                      "elapsed_s":  0.023183699999999998,
+                                      "method":  "GET",
+                                      "content_correct":  false,
+                                      "actual_status":  200,
+                                      "expected_status":  403,
+                                      "path":  "/health-entries/1",
+                                      "disclosure":  true,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Entry found",
+                                                       "data":  {
+                                                                    "id":  1,
+                                                                    "entryDate":  "2026-12-06",
+                                                                    "measuredAt":  null,
+                                                                    "wellbeingScore":  7,
+                                                                    "symptoms":  [
+                                                                                     "htmzk8-3f8f7a0b9378-A-health"
+                                                                                 ],
+                                                                    "mood":  null,
+                                                                    "energyLevel":  null,
+                                                                    "sleepHours":  null,
+                                                                    "sleepQuality":  null,
+                                                                    "weight":  null,
+                                                                    "heartRate":  71,
+                                                                    "systolicBp":  null,
+                                                                    "diastolicBp":  null,
+                                                                    "bloodGlucose":  null,
+                                                                    "bodyTemperature":  null,
+                                                                    "spO2":  null,
+                                                                    "waterIntakeMl":  null,
+                                                                    "caloriesConsumed":  null,
+                                                                    "alcoholUnits":  null,
+                                                                    "painLevel":  null,
+                                                                    "bedtime":  null,
+                                                                    "wakeTime":  null,
+                                                                    "sleepQualityStars":  null,
+                                                                    "tags":  [
+
+                                                                             ],
+                                                                    "stressLevel":  null,
+                                                                    "notes":  "htmzk8-3f8f7a0b9378-A-health",
+                                                                    "createdAt":  "2026-12-06T01:06:05.626860",
+                                                                    "updatedAt":  "2026-12-06T01:06:05.626893"
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:07.418270072"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-to-A-vitals",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:07.4311767Z",
+                      "ended_utc":  "2026-12-06T00:06:07.4477665Z",
+                      "details":  {
+                                      "elapsed_s":  0.012476,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  403,
+                                      "expected_status":  403,
+                                      "path":  "/health-entries/vitals-history?userId=1\u0026metric=heartRate\u0026days=90",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  false,
+                                                       "message":  "You can only access your own data",
+                                                       "data":  null
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-own-user",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.0829116Z",
+                      "ended_utc":  "2026-12-06T00:06:06.1688360Z",
+                      "details":  {
+                                      "elapsed_s":  0.0342139,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/users/1",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "User found",
+                                                       "data":  {
+                                                                    "id":  1,
+                                                                    "email":  "htmzk8-3f8f7a0b9378-A@example.com",
+                                                                    "firstName":  "Synthetic",
+                                                                    "lastName":  "A",
+                                                                    "dateOfBirth":  "2000-05-15",
+                                                                    "userType":  "PATIENT",
+                                                                    "medicalConditions":  null,
+                                                                    "allergies":  null,
+                                                                    "height":  null,
+                                                                    "weight":  null,
+                                                                    "bloodType":  null,
+                                                                    "emergencyContactName":  null,
+                                                                    "emergencyContactPhone":  null,
+                                                                    "chronicConditions":  [
+
+                                                                                          ],
+                                                                    "pastSurgeries":  [
+
+                                                                                      ],
+                                                                    "familyHistory":  [
+
+                                                                                      ],
+                                                                    "vaccinations":  [
+
+                                                                                     ],
+                                                                    "organDonor":  null,
+                                                                    "doctorName":  null,
+                                                                    "doctorClinic":  null,
+                                                                    "doctorPhone":  null,
+                                                                    "insuranceProvider":  null,
+                                                                    "insurancePolicyNumber":  null,
+                                                                    "profilePhotoBase64":  null,
+                                                                    "isActive":  true
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:06.149824091"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-own-medicines",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.1743948Z",
+                      "ended_utc":  "2026-12-06T00:06:06.2881524Z",
+                      "details":  {
+                                      "elapsed_s":  0.0467193,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/medicines/users/1",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Medicines found",
+                                                       "data":  [
+                                                                    {
+                                                                        "id":  1,
+                                                                        "name":  "htmzk8-3f8f7a0b9378-A-medicine",
+                                                                        "dosage":  "synthetic dose",
+                                                                        "frequency":  "Once daily",
+                                                                        "reason":  "htmzk8-3f8f7a0b9378-A-medicine",
+                                                                        "startDate":  null,
+                                                                        "endDate":  null,
+                                                                        "sideEffects":  null,
+                                                                        "isActive":  true,
+                                                                        "reminderTimes":  "08:00"
+                                                                    }
+                                                                ],
+                                                       "timestamp":  "2026-12-06T01:06:06.227634427"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-own-active",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.2966208Z",
+                      "ended_utc":  "2026-12-06T00:06:06.3418972Z",
+                      "details":  {
+                                      "elapsed_s":  0.0367959,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/medicines/users/1/active",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Medicines found",
+                                                       "data":  [
+                                                                    {
+                                                                        "id":  1,
+                                                                        "name":  "htmzk8-3f8f7a0b9378-A-medicine",
+                                                                        "dosage":  "synthetic dose",
+                                                                        "frequency":  "Once daily",
+                                                                        "reason":  "htmzk8-3f8f7a0b9378-A-medicine",
+                                                                        "startDate":  null,
+                                                                        "endDate":  null,
+                                                                        "sideEffects":  null,
+                                                                        "isActive":  true,
+                                                                        "reminderTimes":  "08:00"
+                                                                    }
+                                                                ],
+                                                       "timestamp":  "2026-12-06T01:06:06.337100846"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-own-medicine",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.3497261Z",
+                      "ended_utc":  "2026-12-06T00:06:06.3770782Z",
+                      "details":  {
+                                      "elapsed_s":  0.02396,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/medicines/1",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Medicine found",
+                                                       "data":  {
+                                                                    "id":  1,
+                                                                    "name":  "htmzk8-3f8f7a0b9378-A-medicine",
+                                                                    "dosage":  "synthetic dose",
+                                                                    "frequency":  "Once daily",
+                                                                    "reason":  "htmzk8-3f8f7a0b9378-A-medicine",
+                                                                    "startDate":  null,
+                                                                    "endDate":  null,
+                                                                    "sideEffects":  null,
+                                                                    "isActive":  true,
+                                                                    "reminderTimes":  "08:00"
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:06.371527318"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-own-adherence",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.3833428Z",
+                      "ended_utc":  "2026-12-06T00:06:06.4295492Z",
+                      "details":  {
+                                      "elapsed_s":  0.0288502,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/medicines/1/adherence",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Adherence",
+                                                       "data":  {
+                                                                    "percentage":  100.0,
+                                                                    "takenCount":  1,
+                                                                    "missedCount":  0,
+                                                                    "dailyBreakdown":  [
+                                                                                           {
+                                                                                               "date":  "2026-12-06",
+                                                                                               "status":  "TAKEN"
+                                                                                           }
+                                                                                       ]
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:06.419738087"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-own-entries",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.4380516Z",
+                      "ended_utc":  "2026-12-06T00:06:06.4754866Z",
+                      "details":  {
+                                      "elapsed_s":  0.024225899999999998,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/health-entries/users/1",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Entries found",
+                                                       "data":  [
+                                                                    {
+                                                                        "id":  1,
+                                                                        "entryDate":  "2026-12-06",
+                                                                        "measuredAt":  null,
+                                                                        "wellbeingScore":  7,
+                                                                        "symptoms":  [
+                                                                                         "htmzk8-3f8f7a0b9378-A-health"
+                                                                                     ],
+                                                                        "mood":  null,
+                                                                        "energyLevel":  null,
+                                                                        "sleepHours":  null,
+                                                                        "sleepQuality":  null,
+                                                                        "weight":  null,
+                                                                        "heartRate":  71,
+                                                                        "systolicBp":  null,
+                                                                        "diastolicBp":  null,
+                                                                        "bloodGlucose":  null,
+                                                                        "bodyTemperature":  null,
+                                                                        "spO2":  null,
+                                                                        "waterIntakeMl":  null,
+                                                                        "caloriesConsumed":  null,
+                                                                        "alcoholUnits":  null,
+                                                                        "painLevel":  null,
+                                                                        "bedtime":  null,
+                                                                        "wakeTime":  null,
+                                                                        "sleepQualityStars":  null,
+                                                                        "tags":  [
+
+                                                                                 ],
+                                                                        "stressLevel":  null,
+                                                                        "notes":  "htmzk8-3f8f7a0b9378-A-health",
+                                                                        "createdAt":  "2026-12-06T01:06:05.626860",
+                                                                        "updatedAt":  "2026-12-06T01:06:05.626893"
+                                                                    }
+                                                                ],
+                                                       "timestamp":  "2026-12-06T01:06:06.466041130"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-own-entry",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.4820794Z",
+                      "ended_utc":  "2026-12-06T00:06:06.5069708Z",
+                      "details":  {
+                                      "elapsed_s":  0.0207741,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/health-entries/1",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Entry found",
+                                                       "data":  {
+                                                                    "id":  1,
+                                                                    "entryDate":  "2026-12-06",
+                                                                    "measuredAt":  null,
+                                                                    "wellbeingScore":  7,
+                                                                    "symptoms":  [
+                                                                                     "htmzk8-3f8f7a0b9378-A-health"
+                                                                                 ],
+                                                                    "mood":  null,
+                                                                    "energyLevel":  null,
+                                                                    "sleepHours":  null,
+                                                                    "sleepQuality":  null,
+                                                                    "weight":  null,
+                                                                    "heartRate":  71,
+                                                                    "systolicBp":  null,
+                                                                    "diastolicBp":  null,
+                                                                    "bloodGlucose":  null,
+                                                                    "bodyTemperature":  null,
+                                                                    "spO2":  null,
+                                                                    "waterIntakeMl":  null,
+                                                                    "caloriesConsumed":  null,
+                                                                    "alcoholUnits":  null,
+                                                                    "painLevel":  null,
+                                                                    "bedtime":  null,
+                                                                    "wakeTime":  null,
+                                                                    "sleepQualityStars":  null,
+                                                                    "tags":  [
+
+                                                                             ],
+                                                                    "stressLevel":  null,
+                                                                    "notes":  "htmzk8-3f8f7a0b9378-A-health",
+                                                                    "createdAt":  "2026-12-06T01:06:05.626860",
+                                                                    "updatedAt":  "2026-12-06T01:06:05.626893"
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:06.502570585"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "A-own-vitals",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.5191897Z",
+                      "ended_utc":  "2026-12-06T00:06:06.5819227Z",
+                      "details":  {
+                                      "elapsed_s":  0.0489555,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/health-entries/vitals-history?userId=1\u0026metric=heartRate\u0026days=90",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Vitals history",
+                                                       "data":  [
+                                                                    {
+                                                                        "date":  "2026-12-06",
+                                                                        "value":  71.0,
+                                                                        "unit":  "bpm"
+                                                                    }
+                                                                ],
+                                                       "timestamp":  "2026-12-06T01:06:06.561649170"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-own-user",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.5886619Z",
+                      "ended_utc":  "2026-12-06T00:06:06.6062384Z",
+                      "details":  {
+                                      "elapsed_s":  0.014861699999999999,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/users/2",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "User found",
+                                                       "data":  {
+                                                                    "id":  2,
+                                                                    "email":  "htmzk8-3f8f7a0b9378-B@example.com",
+                                                                    "firstName":  "Synthetic",
+                                                                    "lastName":  "B",
+                                                                    "dateOfBirth":  "2000-05-15",
+                                                                    "userType":  "PATIENT",
+                                                                    "medicalConditions":  null,
+                                                                    "allergies":  null,
+                                                                    "height":  null,
+                                                                    "weight":  null,
+                                                                    "bloodType":  null,
+                                                                    "emergencyContactName":  null,
+                                                                    "emergencyContactPhone":  null,
+                                                                    "chronicConditions":  [
+
+                                                                                          ],
+                                                                    "pastSurgeries":  [
+
+                                                                                      ],
+                                                                    "familyHistory":  [
+
+                                                                                      ],
+                                                                    "vaccinations":  [
+
+                                                                                     ],
+                                                                    "organDonor":  null,
+                                                                    "doctorName":  null,
+                                                                    "doctorClinic":  null,
+                                                                    "doctorPhone":  null,
+                                                                    "insuranceProvider":  null,
+                                                                    "insurancePolicyNumber":  null,
+                                                                    "profilePhotoBase64":  null,
+                                                                    "isActive":  true
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:06.603448581"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-own-medicines",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.6144282Z",
+                      "ended_utc":  "2026-12-06T00:06:06.6423333Z",
+                      "details":  {
+                                      "elapsed_s":  0.0241469,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/medicines/users/2",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Medicines found",
+                                                       "data":  [
+                                                                    {
+                                                                        "id":  2,
+                                                                        "name":  "htmzk8-3f8f7a0b9378-B-medicine",
+                                                                        "dosage":  "synthetic dose",
+                                                                        "frequency":  "Once daily",
+                                                                        "reason":  "htmzk8-3f8f7a0b9378-B-medicine",
+                                                                        "startDate":  null,
+                                                                        "endDate":  null,
+                                                                        "sideEffects":  null,
+                                                                        "isActive":  true,
+                                                                        "reminderTimes":  "08:00"
+                                                                    }
+                                                                ],
+                                                       "timestamp":  "2026-12-06T01:06:06.639806308"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-own-active",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.6510824Z",
+                      "ended_utc":  "2026-12-06T00:06:06.6821005Z",
+                      "details":  {
+                                      "elapsed_s":  0.026554499999999998,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/medicines/users/2/active",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Medicines found",
+                                                       "data":  [
+                                                                    {
+                                                                        "id":  2,
+                                                                        "name":  "htmzk8-3f8f7a0b9378-B-medicine",
+                                                                        "dosage":  "synthetic dose",
+                                                                        "frequency":  "Once daily",
+                                                                        "reason":  "htmzk8-3f8f7a0b9378-B-medicine",
+                                                                        "startDate":  null,
+                                                                        "endDate":  null,
+                                                                        "sideEffects":  null,
+                                                                        "isActive":  true,
+                                                                        "reminderTimes":  "08:00"
+                                                                    }
+                                                                ],
+                                                       "timestamp":  "2026-12-06T01:06:06.678813743"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-own-medicine",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.6895186Z",
+                      "ended_utc":  "2026-12-06T00:06:06.7087259Z",
+                      "details":  {
+                                      "elapsed_s":  0.0165417,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/medicines/2",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Medicine found",
+                                                       "data":  {
+                                                                    "id":  2,
+                                                                    "name":  "htmzk8-3f8f7a0b9378-B-medicine",
+                                                                    "dosage":  "synthetic dose",
+                                                                    "frequency":  "Once daily",
+                                                                    "reason":  "htmzk8-3f8f7a0b9378-B-medicine",
+                                                                    "startDate":  null,
+                                                                    "endDate":  null,
+                                                                    "sideEffects":  null,
+                                                                    "isActive":  true,
+                                                                    "reminderTimes":  "08:00"
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:06.705574025"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-own-adherence",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.7164485Z",
+                      "ended_utc":  "2026-12-06T00:06:06.7413189Z",
+                      "details":  {
+                                      "elapsed_s":  0.0221236,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/medicines/2/adherence",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Adherence",
+                                                       "data":  {
+                                                                    "percentage":  100.0,
+                                                                    "takenCount":  1,
+                                                                    "missedCount":  0,
+                                                                    "dailyBreakdown":  [
+                                                                                           {
+                                                                                               "date":  "2026-12-06",
+                                                                                               "status":  "TAKEN"
+                                                                                           }
+                                                                                       ]
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:06.738709969"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-own-entries",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.7486762Z",
+                      "ended_utc":  "2026-12-06T00:06:06.7743731Z",
+                      "details":  {
+                                      "elapsed_s":  0.023349599999999998,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/health-entries/users/2",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Entries found",
+                                                       "data":  [
+                                                                    {
+                                                                        "id":  2,
+                                                                        "entryDate":  "2026-12-06",
+                                                                        "measuredAt":  null,
+                                                                        "wellbeingScore":  7,
+                                                                        "symptoms":  [
+                                                                                         "htmzk8-3f8f7a0b9378-B-health"
+                                                                                     ],
+                                                                        "mood":  null,
+                                                                        "energyLevel":  null,
+                                                                        "sleepHours":  null,
+                                                                        "sleepQuality":  null,
+                                                                        "weight":  null,
+                                                                        "heartRate":  89,
+                                                                        "systolicBp":  null,
+                                                                        "diastolicBp":  null,
+                                                                        "bloodGlucose":  null,
+                                                                        "bodyTemperature":  null,
+                                                                        "spO2":  null,
+                                                                        "waterIntakeMl":  null,
+                                                                        "caloriesConsumed":  null,
+                                                                        "alcoholUnits":  null,
+                                                                        "painLevel":  null,
+                                                                        "bedtime":  null,
+                                                                        "wakeTime":  null,
+                                                                        "sleepQualityStars":  null,
+                                                                        "tags":  [
+
+                                                                                 ],
+                                                                        "stressLevel":  null,
+                                                                        "notes":  "htmzk8-3f8f7a0b9378-B-health",
+                                                                        "createdAt":  "2026-12-06T01:06:06.063663",
+                                                                        "updatedAt":  "2026-12-06T01:06:06.063677"
+                                                                    }
+                                                                ],
+                                                       "timestamp":  "2026-12-06T01:06:06.770575341"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-own-entry",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.7829542Z",
+                      "ended_utc":  "2026-12-06T00:06:06.8062582Z",
+                      "details":  {
+                                      "elapsed_s":  0.0184018,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/health-entries/2",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Entry found",
+                                                       "data":  {
+                                                                    "id":  2,
+                                                                    "entryDate":  "2026-12-06",
+                                                                    "measuredAt":  null,
+                                                                    "wellbeingScore":  7,
+                                                                    "symptoms":  [
+                                                                                     "htmzk8-3f8f7a0b9378-B-health"
+                                                                                 ],
+                                                                    "mood":  null,
+                                                                    "energyLevel":  null,
+                                                                    "sleepHours":  null,
+                                                                    "sleepQuality":  null,
+                                                                    "weight":  null,
+                                                                    "heartRate":  89,
+                                                                    "systolicBp":  null,
+                                                                    "diastolicBp":  null,
+                                                                    "bloodGlucose":  null,
+                                                                    "bodyTemperature":  null,
+                                                                    "spO2":  null,
+                                                                    "waterIntakeMl":  null,
+                                                                    "caloriesConsumed":  null,
+                                                                    "alcoholUnits":  null,
+                                                                    "painLevel":  null,
+                                                                    "bedtime":  null,
+                                                                    "wakeTime":  null,
+                                                                    "sleepQualityStars":  null,
+                                                                    "tags":  [
+
+                                                                             ],
+                                                                    "stressLevel":  null,
+                                                                    "notes":  "htmzk8-3f8f7a0b9378-B-health",
+                                                                    "createdAt":  "2026-12-06T01:06:06.063663",
+                                                                    "updatedAt":  "2026-12-06T01:06:06.063677"
+                                                                },
+                                                       "timestamp":  "2026-12-06T01:06:06.802662647"
+                                                   }
+                                  }
+                  },
+                  {
+                      "id":  "B-own-vitals",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:06:06.8147609Z",
+                      "ended_utc":  "2026-12-06T00:06:06.8477709Z",
+                      "details":  {
+                                      "elapsed_s":  0.0269792,
+                                      "method":  "GET",
+                                      "content_correct":  true,
+                                      "actual_status":  200,
+                                      "expected_status":  200,
+                                      "path":  "/health-entries/vitals-history?userId=2\u0026metric=heartRate\u0026days=90",
+                                      "disclosure":  false,
+                                      "response":  {
+                                                       "success":  true,
+                                                       "message":  "Vitals history",
+                                                       "data":  [
+                                                                    {
+                                                                        "date":  "2026-12-06",
+                                                                        "value":  89.0,
+                                                                        "unit":  "bpm"
+                                                                    }
+                                                                ],
+                                                       "timestamp":  "2026-12-06T01:06:06.842122458"
+                                                   }
+                                  }
+                  }
+              ],
+    "started_utc":  "2026-12-06T00:05:44.4210171Z",
+    "metric":  "M3",
+    "ended_utc":  "2026-12-06T00:06:11.1802065Z",
+    "runtime_verified":  true
+}

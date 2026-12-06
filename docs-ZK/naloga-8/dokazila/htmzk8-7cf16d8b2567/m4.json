@@ -1,0 +1,194 @@
+{
+    "run_id":  "htmzk8-7cf16d8b2567",
+    "schema_version":  1,
+    "criteria":  {
+                     "I":  8,
+                     "V":  3,
+                     "rejected_percent":  100,
+                     "accepted_percent":  100,
+                     "rejection_http_status":  401,
+                     "google":  "Excluded from basic scope"
+                 },
+    "cases":  [
+                  {
+                      "id":  "login",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.2493557Z",
+                      "ended_utc":  "2026-12-06T00:03:48.4386423Z",
+                      "details":  {
+                                      "actual_status":  200,
+                                      "elapsed_s":  0.11724799999999999,
+                                      "path":  "/auth/login",
+                                      "method":  "POST",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  200
+                                  }
+                  },
+                  {
+                      "id":  "valid-jwt",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.4420318Z",
+                      "ended_utc":  "2026-12-06T00:03:48.4617147Z",
+                      "details":  {
+                                      "actual_status":  200,
+                                      "elapsed_s":  0.016128299999999998,
+                                      "path":  "/users/1",
+                                      "method":  "GET",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  200
+                                  }
+                  },
+                  {
+                      "id":  "me",
+                      "group":  "positive",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.4651224Z",
+                      "ended_utc":  "2026-12-06T00:03:48.4811762Z",
+                      "details":  {
+                                      "actual_status":  200,
+                                      "elapsed_s":  0.0153204,
+                                      "path":  "/auth/me",
+                                      "method":  "GET",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  200
+                                  }
+                  },
+                  {
+                      "id":  "wrong-password",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.4847734Z",
+                      "ended_utc":  "2026-12-06T00:03:48.6109054Z",
+                      "details":  {
+                                      "actual_status":  401,
+                                      "elapsed_s":  0.12387279999999999,
+                                      "path":  "/auth/login",
+                                      "method":  "POST",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  401
+                                  }
+                  },
+                  {
+                      "id":  "unknown-user",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.6142777Z",
+                      "ended_utc":  "2026-12-06T00:03:48.6339528Z",
+                      "details":  {
+                                      "actual_status":  401,
+                                      "elapsed_s":  0.0168098,
+                                      "path":  "/auth/login",
+                                      "method":  "POST",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  401
+                                  }
+                  },
+                  {
+                      "id":  "inactive-user",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.6366514Z",
+                      "ended_utc":  "2026-12-06T00:03:48.6581528Z",
+                      "details":  {
+                                      "actual_status":  401,
+                                      "elapsed_s":  0.0198599,
+                                      "path":  "/auth/login",
+                                      "method":  "POST",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  401
+                                  }
+                  },
+                  {
+                      "id":  "missing-jwt",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.6622377Z",
+                      "ended_utc":  "2026-12-06T00:03:48.6706023Z",
+                      "details":  {
+                                      "actual_status":  401,
+                                      "elapsed_s":  0.0068216,
+                                      "path":  "/auth/me",
+                                      "method":  "GET",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  401
+                                  }
+                  },
+                  {
+                      "id":  "malformed-jwt",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.6727864Z",
+                      "ended_utc":  "2026-12-06T00:03:48.6824726Z",
+                      "details":  {
+                                      "actual_status":  401,
+                                      "elapsed_s":  0.0076774,
+                                      "path":  "/auth/me",
+                                      "method":  "GET",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  401
+                                  }
+                  },
+                  {
+                      "id":  "tampered-jwt",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.6861683Z",
+                      "ended_utc":  "2026-12-06T00:03:48.7036700Z",
+                      "details":  {
+                                      "actual_status":  401,
+                                      "elapsed_s":  0.0161263,
+                                      "path":  "/auth/me",
+                                      "method":  "GET",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  401
+                                  }
+                  },
+                  {
+                      "id":  "wrong-key",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.7087789Z",
+                      "ended_utc":  "2026-12-06T00:03:48.7197019Z",
+                      "details":  {
+                                      "actual_status":  401,
+                                      "elapsed_s":  0.0097158,
+                                      "path":  "/auth/me",
+                                      "method":  "GET",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  401
+                                  }
+                  },
+                  {
+                      "id":  "expired-jwt",
+                      "group":  "negative",
+                      "status":  "PASS",
+                      "exit_code":  0,
+                      "started_utc":  "2026-12-06T00:03:48.7233952Z",
+                      "ended_utc":  "2026-12-06T00:03:48.7393901Z",
+                      "details":  {
+                                      "actual_status":  401,
+                                      "elapsed_s":  0.0098567999999999989,
+                                      "path":  "/auth/me",
+                                      "method":  "GET",
+                                      "identity_or_rejection_correct":  true,
+                                      "expected_status":  401
+                                  }
+                  }
+              ],
+    "started_utc":  "2026-12-06T00:03:22.6663779Z",
+    "metric":  "M4",
+    "ended_utc":  "2026-12-06T00:03:52.2719649Z",
+    "runtime_verified":  true
+}

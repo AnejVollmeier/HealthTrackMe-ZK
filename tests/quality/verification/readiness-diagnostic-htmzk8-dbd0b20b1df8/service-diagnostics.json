@@ -1,0 +1,42 @@
+{
+    "phase":  "BEFORE_STOP",
+    "states":  [
+                   {
+                       "ports":  {
+                                     "8080/tcp":  [
+                                                      {
+                                                          "HostIp":  "127.0.0.1",
+                                                          "HostPort":  "18080"
+                                                      }
+                                                  ]
+                                 },
+                       "running":  true,
+                       "id":  "cbf77508a06d",
+                       "service":  "gateway",
+                       "exit_code":  0
+                   },
+                   {
+                       "ports":  {
+                                     "8080/tcp":  null
+                                 },
+                       "running":  true,
+                       "id":  "c6c9c0c98c22",
+                       "service":  "api",
+                       "exit_code":  0
+                   },
+                   {
+                       "ports":  {
+                                     "5432/tcp":  null
+                                 },
+                       "running":  true,
+                       "id":  "824723b5a1a2",
+                       "service":  "postgres",
+                       "exit_code":  0
+                   }
+               ],
+    "utc":  "2026-12-05T23:59:01.6986877Z",
+    "project":  "htmzk8-dbd0b20b1df8",
+    "capture_errors":  [
+
+                       ]
+}

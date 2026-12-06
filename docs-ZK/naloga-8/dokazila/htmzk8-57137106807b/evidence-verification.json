@@ -1,0 +1,25 @@
+{
+    "postprocessing":  "Only temporary debugger authentication URLs redacted after process termination; measurement results unchanged",
+    "M1_percent":  100,
+    "passed_cases":  6,
+    "utc":  "2026-12-06T00:47:06.1675259Z",
+    "real_reload_confirmed":  true,
+    "checked_protected_files":  12,
+    "existing_system_edgedriver_version":  "157.0.4341.60",
+    "additional_sanitized_files":  [
+                                       "fs_01_tp01.log",
+                                       "fs_01_tp01.log.json",
+                                       "fs_01_tp02.log",
+                                       "fs_01_tp02.log.json",
+                                       "fs_02_tp01.log",
+                                       "fs_02_tp01.log.json",
+                                       "fs_02_tp02.log",
+                                       "fs_02_tp02.log.json",
+                                       "fs_03_tp01.log",
+                                       "fs_03_tp01.log.json",
+                                       "fs_03_tp02.log",
+                                       "fs_03_tp02.log.json"
+                                   ],
+    "protected_test_and_driver_hashes_unchanged":  true,
+    "actual_cases":  6
+}

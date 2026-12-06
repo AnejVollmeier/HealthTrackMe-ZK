@@ -1,0 +1,31 @@
+{
+    "actual_measurements_run":  false,
+    "plans":  [
+                  {
+                      "status":  "NOT_RUN",
+                      "planned_cases":  6,
+                      "metric":  "M1"
+                  },
+                  {
+                      "status":  "NOT_RUN",
+                      "planned_cases":  2,
+                      "metric":  "M2"
+                  },
+                  {
+                      "status":  "NOT_RUN",
+                      "planned_cases":  32,
+                      "metric":  "M3"
+                  },
+                  {
+                      "status":  "NOT_RUN",
+                      "planned_cases":  11,
+                      "metric":  "M4"
+                  },
+                  {
+                      "status":  "NOT_RUN",
+                      "planned_cases":  1,
+                      "metric":  "M5"
+                  }
+              ],
+    "kind":  "STATIC_PLAN_ONLY"
+}

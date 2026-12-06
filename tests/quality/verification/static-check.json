@@ -1,0 +1,81 @@
+{
+    "actual_measurements_run":  false,
+    "protected_hashes":  [
+                             {
+                                 "sha256":  "F56701DF02D1DB403988424743941E210C6DCE26D1CF0F058F9BCC873A97EF51",
+                                 "path":  "docs-ZK\\naloga-7\\README.md"
+                             },
+                             {
+                                 "sha256":  "B27F84C73EFCA8E7BC2A6F6E4AE7E1BFEC3073A0F2576612E35D9A0DA4747C62",
+                                 "path":  "tests\\k6\\medicines-load.js"
+                             },
+                             {
+                                 "sha256":  "18BE1B306276710A54290BAE5544DEEBACA8C0AC26201E824A876EE10C4EBAEA",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\fs_01_tp01_test.dart"
+                             },
+                             {
+                                 "sha256":  "A55998187D70F0F77E8916D515C740D4D92DAA14C21F49952280BADF0B001E37",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\fs_01_tp02_test.dart"
+                             },
+                             {
+                                 "sha256":  "B02B3E737DF16B9D1CA7C3BBB14B9BC72B41D3FD6162F60062B6BFF46D604E5B",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\fs_02_tp01_test.dart"
+                             },
+                             {
+                                 "sha256":  "2F453D9E77465FCF1EA5C3293365CE92F6B0DAEA5FAF0F9F946F1761DD3CCB10",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\fs_02_tp02_test.dart"
+                             },
+                             {
+                                 "sha256":  "70390BCDF812DA11381620B05A4321B95F09D6137D98951D855B40B124058C09",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\fs_03_tp01_test.dart"
+                             },
+                             {
+                                 "sha256":  "DF60202918692D8B50D008ECD12907D25526E1CF1328880D98A2DA19353FC269",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\fs_03_tp02_test.dart"
+                             },
+                             {
+                                 "sha256":  "D952DED3A50FCBBF24C7AD99438A52F218054BD3F9D9F85C0076FDD6730784D0",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\run_all_edge.ps1"
+                             },
+                             {
+                                 "sha256":  "ECB2BF0A05350BC60D9989F20B0079C6F6C5FD4B8CDB128A11B8B228769ABBE3",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\run_remaining.ps1"
+                             },
+                             {
+                                 "sha256":  "7E377C7FB4A78E42074C75138113A1C99DD75B1C90026B816CA5582960BED9F4",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\run_remaining_edge.ps1"
+                             },
+                             {
+                                 "sha256":  "605CDDCB8BF629758700CA6927DF218E70631C4E5CF538996F0C98FCFD74DA56",
+                                 "path":  "apps\\mobile_flutter\\integration_test\\support\\e2e.dart"
+                             },
+                             {
+                                 "sha256":  "C2EEB7E2154E67F52196044B64523360BF955722FE9F163CF5036F2AB753EEFA",
+                                 "path":  "apps\\mobile_flutter\\test_driver\\integration_test.dart"
+                             },
+                             {
+                                 "sha256":  "CAA1144129D600DC0DDDCBDAACCB8192F52EE573314DB9082361BD399D3868B1",
+                                 "path":  "apps\\mobile_flutter\\test_driver\\reload_integration_test.dart"
+                             }
+                         ],
+    "synthetic_calculations":  true,
+    "checks":  [
+                   "All PowerShell files parse",
+                   "Edge-only Flutter invocation, official version compatibility and reload driver preserved",
+                   "Tracked Linux scripts use LF; Maven Wrapper eol=lf attribute enforced",
+                   "Mocked cleanup: empty project safe, partial startup and foreign identity refused",
+                   "Mocked readiness: valid 401 accepted; invalid 401, 200/403/404 and transport timeout distinguished",
+                   "M1 denominator, missing/error outcomes, duplicate protection",
+                   "M2 retention, logical duplication, changed content and 120 s boundary",
+                   "M3 16 denied requests and zero-disclosure criterion",
+                   "M4 A+, A- and minimum",
+                   "M5 strict inequalities and characteristic aggregation",
+                   "Secret and JWT redaction",
+                   "Credential assignment scan: generated secrets only; malformed-token fixture allowed",
+                   "Docker Compose config --quiet, no startup",
+                   "Application, Flutter tests, k6 and CI unchanged in git diff"
+               ],
+    "kind":  "STATIC_CHECK_ONLY",
+    "containers_started":  false,
+    "utc":  "2026-12-06T00:47:09.4394050Z"
+}

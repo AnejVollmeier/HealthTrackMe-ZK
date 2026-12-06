@@ -1,0 +1,31 @@
+{
+    "original_m4_not_run":  11,
+    "corrected_readiness":  true,
+    "project_states":  [
+                           {
+                               "containers":  "htmzk8-5041b7a1b140-api-1|Exited (143) 15 minutes ago\nhtmzk8-5041b7a1b140-postgres-1|Exited (0) 15 minutes ago",
+                               "project":  "htmzk8-5041b7a1b140"
+                           },
+                           {
+                               "containers":  "htmzk8-29865a82f9fd-api-1|Exited (143) 5 minutes ago\nhtmzk8-29865a82f9fd-postgres-1|Exited (0) 5 minutes ago",
+                               "project":  "htmzk8-29865a82f9fd"
+                           },
+                           {
+                               "containers":  "htmzk8-dbd0b20b1df8-gateway-1|Exited (0) 2 minutes ago\nhtmzk8-dbd0b20b1df8-api-1|Exited (143) 2 minutes ago\nhtmzk8-dbd0b20b1df8-postgres-1|Exited (0) 2 minutes ago",
+                               "project":  "htmzk8-dbd0b20b1df8"
+                           }
+                       ],
+    "inside_api_status":  401,
+    "failed_reproduction":  "htmzk8-29865a82f9fd",
+    "utc":  "2026-12-06T00:01:14.9724905Z",
+    "corrected_diagnostic":  "htmzk8-dbd0b20b1df8",
+    "required_status":  401,
+    "kind":  "READINESS_DIAGNOSIS_ONLY",
+    "unchanged_probe":  "GET http://127.0.0.1:18080/api/v1/users without JWT",
+    "volumes_deleted":  false,
+    "actual_measurements_started":  false,
+    "containers_deleted":  false,
+    "static_checks":  "PASS",
+    "cause":  "Configured host port had no effective binding while API was attached exclusively to internal network",
+    "original_attempt":  "htmzk8-5041b7a1b140"
+}

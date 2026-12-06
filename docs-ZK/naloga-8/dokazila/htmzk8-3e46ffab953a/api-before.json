@@ -1,0 +1,115 @@
+{
+    "users":  [
+                  {
+                      "id":  1,
+                      "email":  "htmzk8-3e46ffab953a-recovery-api@example.com",
+                      "first_name":  "Synthetic",
+                      "last_name":  "recovery-api",
+                      "date_of_birth":  "2000-05-15",
+                      "user_type":  "PATIENT",
+                      "is_active":  true,
+                      "created_at":  "2026-12-06T01:21:14.298922",
+                      "updated_at":  "2026-12-06T01:21:14.299"
+                  }
+              ],
+    "medicines":  [
+                      {
+                          "id":  1,
+                          "user_id":  1,
+                          "name":  "recovery-api",
+                          "dosage":  "synthetic dose",
+                          "frequency":  "Once daily",
+                          "reason":  "recovery-api",
+                          "start_date":  null,
+                          "end_date":  null,
+                          "side_effects":  null,
+                          "item_type":  "MEDICATION",
+                          "is_active":  true,
+                          "created_at":  "2026-12-06T01:21:15.040659",
+                          "updated_at":  "2026-12-06T01:21:15.040687",
+                          "reminder_times":  "08:00"
+                      }
+                  ],
+    "doses":  [
+                  {
+                      "id":  1,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T01:00:00",
+                      "taken_time":  "2026-12-06T01:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  2,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T02:00:00",
+                      "taken_time":  "2026-12-06T02:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  3,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T03:00:00",
+                      "taken_time":  "2026-12-06T03:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  4,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T04:00:00",
+                      "taken_time":  "2026-12-06T04:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  5,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T05:00:00",
+                      "taken_time":  "2026-12-06T05:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  6,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T06:00:00",
+                      "taken_time":  "2026-12-06T06:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  7,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T07:00:00",
+                      "taken_time":  "2026-12-06T07:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  8,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T08:00:00",
+                      "taken_time":  "2026-12-06T08:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  9,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T09:00:00",
+                      "taken_time":  "2026-12-06T09:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  },
+                  {
+                      "id":  10,
+                      "medicine_id":  1,
+                      "scheduled_time":  "2026-12-06T10:00:00",
+                      "taken_time":  "2026-12-06T10:00:00",
+                      "status":  "TAKEN",
+                      "note":  null
+                  }
+              ]
+}
