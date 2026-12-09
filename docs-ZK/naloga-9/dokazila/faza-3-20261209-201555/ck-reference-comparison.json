@@ -1,0 +1,46 @@
+﻿[
+    {
+        "metric":  "wmc",
+        "recommendation":  "\u003c15",
+        "total":  112,
+        "below":  68,
+        "equal":  3,
+        "above":  41,
+        "not_below":  44,
+        "risk_levels":  "N/A",
+        "interpretation":  "Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+    },
+    {
+        "metric":  "cbo",
+        "recommendation":  "\u003c10",
+        "total":  112,
+        "below":  86,
+        "equal":  0,
+        "above":  26,
+        "not_below":  26,
+        "risk_levels":  "N/A",
+        "interpretation":  "Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+    },
+    {
+        "metric":  "rfc",
+        "recommendation":  "\u003c10",
+        "total":  112,
+        "below":  21,
+        "equal":  11,
+        "above":  80,
+        "not_below":  91,
+        "risk_levels":  "N/A",
+        "interpretation":  "Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+    },
+    {
+        "metric":  "dit",
+        "recommendation":  "\u003c5",
+        "total":  112,
+        "below":  112,
+        "equal":  0,
+        "above":  0,
+        "not_below":  0,
+        "risk_levels":  "N/A",
+        "interpretation":  "Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+    }
+]

@@ -1,0 +1,66 @@
+﻿[
+    {
+        "kind":  "anonymous_object",
+        "classes":  2,
+        "min_wmc":  1,
+        "max_wmc":  2,
+        "wmc_ge_15":  0,
+        "note":  "Opis skupine; ni samostojna raven tveganja"
+    },
+    {
+        "kind":  "class",
+        "classes":  32,
+        "min_wmc":  1,
+        "max_wmc":  33,
+        "wmc_ge_15":  8,
+        "note":  "Opis skupine; ni samostojna raven tveganja"
+    },
+    {
+        "kind":  "companion_object",
+        "classes":  1,
+        "min_wmc":  2,
+        "max_wmc":  2,
+        "wmc_ge_15":  0,
+        "note":  "Opis skupine; ni samostojna raven tveganja"
+    },
+    {
+        "kind":  "data_class",
+        "classes":  51,
+        "min_wmc":  8,
+        "max_wmc":  96,
+        "wmc_ge_15":  36,
+        "note":  "Opis skupine; ni samostojna raven tveganja"
+    },
+    {
+        "kind":  "enum",
+        "classes":  10,
+        "min_wmc":  6,
+        "max_wmc":  6,
+        "wmc_ge_15":  0,
+        "note":  "Opis skupine; ni samostojna raven tveganja"
+    },
+    {
+        "kind":  "file_facade",
+        "classes":  1,
+        "min_wmc":  1,
+        "max_wmc":  1,
+        "wmc_ge_15":  0,
+        "note":  "Opis skupine; ni samostojna raven tveganja"
+    },
+    {
+        "kind":  "interface",
+        "classes":  14,
+        "min_wmc":  1,
+        "max_wmc":  5,
+        "wmc_ge_15":  0,
+        "note":  "Opis skupine; ni samostojna raven tveganja"
+    },
+    {
+        "kind":  "object",
+        "classes":  1,
+        "min_wmc":  7,
+        "max_wmc":  7,
+        "wmc_ge_15":  0,
+        "note":  "Opis skupine; ni samostojna raven tveganja"
+    }
+]

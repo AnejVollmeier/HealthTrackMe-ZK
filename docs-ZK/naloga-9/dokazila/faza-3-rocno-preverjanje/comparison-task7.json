@@ -1,0 +1,22 @@
+﻿[
+    {
+        "status":  "ohranjena",
+        "metrics":  "M2",
+        "reason":  "Ločena neposredna meritev obnovljivosti iz Naloge 7/8; v FAZI 3 ni ponovno merjena in ne odgovarja na V1-V4"
+    },
+    {
+        "status":  "dodane",
+        "metrics":  "LOC, SLOC, LLOC, MCC_detekt, WMC_CKJM, CBO_CKJM, RFC_CKJM, DIT_CKJM",
+        "reason":  "Obseg in notranje strukturne lastnosti; LLOC je dopolnilni podatek"
+    },
+    {
+        "status":  "dodana agregacija",
+        "metrics":  "sum_valid_mcc, max_valid_mcc",
+        "reason":  "Agregacija razpoložljivih izvornih vrednosti; ni CKJM WMC in nima samostojnih pragov"
+    },
+    {
+        "status":  "izločene iz tega GQM",
+        "metrics":  "M1, M3, M4, M5",
+        "reason":  "Ostanejo v prvotnem modelu; niso predmet tega GQM o strukturnem tveganju"
+    }
+]

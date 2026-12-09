@@ -1,0 +1,208 @@
+NALOGA 9 – FAZA 2: TEHNIČNO PREVERJANJE ORODIJ
+Datum: 9. 12. 2026, Europe/Ljubljana
+
+To ni končna presoja kakovosti in ni končni README Naloge 9.
+Veljavni preverjeni zagon je naveden v current-run.txt. Prejšnji poskusi so ohranjeni.
+Meritve so posredni kazalniki strukturnega tveganja za napake. Ne merijo obnovljivosti M2.
+
+OKOLJE IN ZAGON
+
+Preverjeno: Temurin JDK 25.0.4.1, Maven wrapper z Maven 3.9.15,
+Spring Boot 3.5.0, Kotlin 2.1.21, Kotlin JVM target 23 (major version 67).
+Java release v POM je 25; nobena produkcijska nastavitev ni bila spremenjena.
+
+Ponovitev iz korena projekta:
+  & .\docs-ZK\naloga-9\dokazila\verify-tools.ps1
+
+Skripta ustvari nov imenik zagona, izolira MAVEN_USER_HOME, maven.user.home in
+maven.repo.local v _tools, nato povrne procesne okoljske spremenljivke.
+Ne spreminja globalnih nastavitev Windows. Obstoječi apps/api/target ohrani v
+_tools/previous-api-targets/<ime-zagona> in prevede projekt v svež target.
+Pred premikom preveri absolutni poti in zavrne povezan izhodni imenik.
+Ne izvaja aplikacije, vsebnikov ali testov iz Naloge 8. Ne uporablja plačljivih storitev.
+
+DEJANSKO UPORABLJENA ORODJA
+
+CKJM-extended 2.11 iz Maven Central, nespremenjen JAR.
+Runtime knjižnice: BCEL 6.14.1, commons-lang3 3.20.0,
+commons-io 2.21.0, commons-math3 3.6.1.
+Objavljeni CKJM JAR ni samostojni fat JAR; objavljeni POM ne navede teh
+runtime odvisnosti. Prvi zagon brez BCEL je odpovedal. Delujoči ukaz uporablja
+java -cp in gr.spinellis.ckjm.MetricsFilter, ne java -jar.
+CKJM ne ponuja običajnega --version/--help vmesnika; -h je v začetnem poskusu
+vodil do obravnave stdin in napake. Različica je dokazana s koordinatami
+artefakta, objavljenim POM, manifestom datotek in kontrolnimi vsotami.
+
+detekt CLI 1.23.8-all.jar, uradni izvoz XML/HTML in javni detekt-metrics API.
+Ta izdaja je zgrajena s Kotlinom 2.0.21; uradna tabela navaja testiranje do
+JDK 21. Na lokalnem JDK 25 je dejanski sintaktični zagon uspešen. To ni splošna
+garancija za vse projekte Kotlin 2.1 ali za semantično analizo z JVM target 23.
+CLI je zagnan z --language-version 2.1, brez tipovnega razreševanja.
+Na JDK 25 se pojavijo opozorila o zastareli uporabi sun.misc.Unsafe;
+opozorila niso bila skrita. Maven dodatno opozarja na native access.
+
+URLs in SHA-256 prenesenih JAR so v tools-manifest.csv vsakega novega zagona.
+Licenca detekta je Apache-2.0. CKJM POM navaja CC BY-NC-ND 2.5, posamezne
+izvorne datoteke vsebujejo dodatna dovoljenja; ni bil razglašen za splošno
+permisivno licenciranega in njegova koda ni bila spreminjana.
+
+OBSEG
+
+Vhod za detekt je izključno apps/api/src/main/kotlin: 71 lastnih datotek.
+Testi, Flutter, SQL, zunanje knjižnice in generirane izvorne datoteke niso vhod.
+Knjižnice na classpathu CKJM služijo razreševanju, niso merilni cilji.
+Svež prevod ustvari 126 JVM-razredov in 1780 JVM-metod.
+
+Za tehnični diagnostični preizkus so ohranjeni vsi razredi (ckjm-classes.*).
+Ločen zagon ckjm-own, v imenih datotek ckjm-own-*, izloči 14 generiranih
+razredov: 12 kopij inline kode Kotlinove knjižnice (SourceFile Comparisons.kt
+ali _Collections.kt) in dva ACC_SYNTHETIC pomožna razreda za when.
+Njegovih 112 aplikacijskih razredov še vedno predstavlja vseh 71 datotek.
+Odločitev za vsak razred je v class-input-scope.csv in ne temelji na metriki.
+
+To filtriranje ne odstrani generiranih metod v aplikacijskih razredih.
+CKJM teh metod ne zna izključiti iz WMC/CBO/RFC pred izračunom.
+Zato so rezultati pošteno označeni kot metrike prevedenih aplikacijskih
+JVM-razredov, ne kot čiste metrike izrecno napisane Kotlin kode.
+
+DEFINICIJE – DEJANSKO UPORABLJENI ALGORITMI
+
+WMC: število deklariranih JVM-metod; vsaka ima utež 1.
+Vključeni so konstruktorji, statični inicializatorji, getterji/setterji,
+copy, copy$default, componentN, equals/hashCode/toString, bridge in druge
+generirane metode, če obstajajo v ciljnem razredu. Podedovane metode se
+ne prištejejo kot deklaracije. To ni vsota ciklomatičnih kompleksnosti.
+
+CBO: velikost unije vhodnih in izhodnih povezav do različnih drugih razredov.
+CKJM upošteva nadrazrede/vmesnike, tipe polj, podpisov, izjem in reference
+v obiskani bajtni kodi (klici, dostopi do polj, lokalne spremenljivke, casti).
+Tip polja ni isto kot poln generični izvorni tip: JVM uporablja tudi izbris tipov.
+Polja imajo lahko tudi prevajalsko dodane povezave. Samopovezave so izključene.
+Brez -s se izločijo java.*, javax.*, org.omg.*, org.w3c.dom.*, org.xml.sax.*.
+Primitivi se preslikajo v java.PRIMITIVE in se s tem izločijo.
+Kotlin.*, jakarta.* in druge knjižnice niso samodejno izločene.
+Vhodne povezave so opazovane iz analiziranega nabora razredov, zato se lahko
+CBO med diagnostičnim in aplikacijskim zagonom razlikuje. Ne gre za CBO_app
+iz predloga Faze 1 in teh definicij ne smemo zamenjati.
+
+DIT: število nadrazredov, vrnjenih z BCEL getSuperClasses().length.
+Object ima globino 0, običajen neposreden potomec 1. Zunanji nadrazredi
+so vključeni pri razreševanju. Hierarhija vmesnikov ni dodatna veriga tega DIT.
+Manjkajoč nadrazred povzroči opozorilo; tak rezultat ni potrjen DIT.
+
+RFC: velikost množice lastnih deklariranih metod in neposredno zaznanih
+klicanih metod. Identiteta je lastnik + ime + tipi argumentov; ponovitve
+iste identitete se združijo, povratni tip ni del identitete tega algoritma.
+Vključeni so tudi konstruktorji in zaznani klici JDK, čeprav je -s izklopljen.
+To ni tranzitivni klicni graf, dinamična odprema ali model Spring proxyjev.
+Invokedynamic in inlining dodatno omejujeta sklepanje o izvornih lambda klicih.
+
+LOC detekt: število znakov LF + 1 v posamezni datoteki; vključuje prazne
+vrstice in komentarje ter končno prazno vrstico, če se datoteka konča z LF.
+SLOC detekt 1.23.8: vrstice po trim niso prazne in se ne začnejo z //, /*, */
+ali *. To je vrstična hevristika, ne popolna leksikalna odstranitev komentarjev.
+Zato lahko narobe obravnava vsebino večvrstičnih nizov in komentarjev.
+LLOC je dodatna detektova hevristika iz util/LLOC.kt, ki med drugim izloča
+package/import vrstice in uporablja štetje oklepajev; ni uporabljena kot CK.
+Izvoženih vsot LOC/SLOC/LLOC ne zamenjujemo s CKJM <loc>.
+CKJM <loc> = število polj + število metod + število JVM-instrukcij metod;
+to ni število vrstic izvorne kode. V CSV je zato ckjm_bytecode_loc.
+
+Ciklomatična kompleksnost detekt 1.23.8: uporabljena je nespremenjena
+CyclomaticComplexity.calculate. Pri obisku funkcije prišteje 1, če funkcija
+ni znotraj anonimnega objekta. Prišteva if, zanke, break, continue, catch,
+operatorje &&, ||, ?: in vsako vejo when (v tej konfiguraciji tudi else).
+Dodaja tudi klice s priloženo lambdo za imena also, apply, forEach, isNotNull,
+ifNull, let, run, use, with. Preverjanje je po imenu, ne po razrešenem simbolu.
+Lambda telesa so obiskana; lokalna funkcija prispeva tudi zunanji funkciji.
+Return, safe-call ?. in navadni klici sami ne dodajo točke.
+To je detektova različica MCC, ne orodno neodvisni CFG izračun E-N+2.
+
+CKJM izvozi tudi CC vseh JVM-metod. Njegova implementacija začne pri 1,
+prišteva obiskane vejitvene instrukcije razen goto; lookupswitch posebej
+šteje iz besedilnega zapisa. Catch se obravnava za povezave, ne kot dodaten
+izvorni detektov prispevek. Zlasti switch in generirana koda preprečujeta
+enačenje teh vrednosti z detekt MCC. CKJM CC ostaja ločen diagnostični izvoz.
+
+IZVOZ IN OMEJITVE DETEKTA
+
+Privzeti seznam kršitev ne vsebuje vseh vrednosti. detekt-export.yml postavi
+threshold=0 zgolj za pridobivanje vrednosti, ne za presojo tveganja.
+Pragovi tveganja niso bili določeni ali spremenjeni glede na rezultate.
+Test MetricProbe.kt dokaže, da tudi ta konfiguracija izpusti lokalno inner
+in metodo branch v anonimnem objektu kot samostojni vrstici.
+
+Zato DetektExport.java predstavlja tanek adapter: z uradnim Kotlin PSI
+evidentira deklaracije in pokliče obstoječi detektov algoritem ter uradne
+LOCVisitor/SLOCVisitor/LLOCVisitor. Ne implementira lastne CK ali CC formule.
+BytecodeInventory.java izvozi samo BCEL metapodatke in podpise za povezovanje.
+PowerShell pretvori obstoječi XML in poveže metapodatke, ne popravlja metrik.
+
+V projektu je 238 imenovanih funkcij: 197 s telesom in 41 samo deklariranih.
+196 funkcij s telesom ima veljaven detekt MCC. addCorsMappings v anonimnem
+objektu SecurityConfig ima surovo vrednost 0 in status unsupported; ta ničla
+ni veljavna kompleksnost. Deklaracije brez telesa imajo surovo detektovo
+vrednost, vendar status declaration_only; za CC izvedbe jih obravnavamo N/A.
+En izrecni accessor EmailService.isConfigured ter konstruktorji so evidentirani
+v source-declarations.csv; standardni detektov MCC za njih ni izvožen.
+
+Vse JVM-metode imajo ločen CKJM CC in popoln metapodatkovni inventar.
+SourceFile, razponi vrstic in SMAP/inlining ne zagotavljajo preslikave 1:1
+na izvorno metodo. Sintetična zastavica ni dovolj: številne generirane
+metode data class niso označene ACC_SYNTHETIC.
+
+PREVERJANJE PRAVILNOSTI
+
+Fixture je ločena od produkcijske analize, prevedena s Kotlinom 2.1.21,
+jezikovno različico 2.1 in JVM target 23. Ne spreminja obstoječih testov.
+Ročno pričakovani CKJM rezultati (WMC, CBO, DIT, RFC):
+  Base:    2, 1, 1, 3
+  Worker:  2, 2, 2, 4
+  Caller:  2, 2, 1, 5
+  Payload: 8, 1, 1, 11
+Base CBO vključuje Worker kot uporabnika prek dedovanja. Worker je povezan
+z Base in Caller. Caller vključuje tudi Kotlinov Intrinsics.checkNotNullParameter;
+RFC Caller vključuje ta klic. Payload pokaže generirane data class metode.
+Razlago podpirajo fixture-javap.txt in metapodatki metod.
+
+Detekt fixture preverja linearno metodo, if, razširitev, let z Elvisom,
+lokalno funkcijo, lambda telo in omejitev anonimnega objekta.
+SizeProbe preverja fizični LOC=5, hevristični SLOC=2 in LLOC=1.
+Ročni pregled produkcijskih metod preverja getMedicineById=1,
+exportHealthEntriesToCsv=6 in exportSportActivitiesToCsv=7.
+
+validation.json preverja tudi WMC proti številu metod vsakega JVM-razreda,
+popolnost vhodov in izhodov, ujemanje vseh podpisov, vsote uradnega CLI
+proti adapterju ter nespremenjenost SHA-256 produkcijskih izvornih datotek.
+compatibility-summary.json povzema dejanski status. Ugotovitve prvih poskusov
+so zapisane v tem poročilu: manjkajoče odvisnosti, neustrezna normalizacija CRLF
+v adapterju in prvi poskus povezovanja podpisov. Prejšnji shranjeni izhodi in
+neuspešne validacije so ohranjeni. Datoteke invalid-crlf-* niso veljaven izvoz.
+Končni adapter normalizira le besedilo v pomnilniku, ne datotek projekta.
+
+PRIPRAVLJENOST
+
+Tehnično delujoča kombinacija obstoječih orodij je pripravljena za ponovitev.
+Imava tri zahtevane CK-metrike in RFC na ravni JVM ter obseg na ravni datotek.
+Nimava popolnega, enotnega izvornega Kotlin CC za vse izvedljive deklaracije
+in nimava izvornih CK-metrik z odstranjenimi generiranimi metodami.
+Pred končno presojo je zato treba izrecno določiti uporabo JVM različice CK,
+ločeno obravnavo data class/DTO ter N/A pri nepodprtih izvornih konstrukcijah.
+Ne smemo objaviti, da so vse zahtevane metrike izmerjene izključno na ročno
+napisanih metodah, ali da ni nobenih nepokritih izvornih deklaracij.
+
+Profesorjev PDF iz Faze 1 še ni na voljo. Pragov iz njega nisem izmišljal.
+Končno merjenje, razvrščanje tveganja, odgovori GQM in končni README niso izvedeni.
+
+URADNI VIRI
+
+https://repo.maven.apache.org/maven2/gr/spinellis/ckjm/ckjm_ext/2.11/
+https://github.com/mjureczko/CKJM-extended
+https://gromit.iiar.pwr.wroc.pl/p_inf/ckjm/metric.html
+https://detekt.dev/docs/1.23.8/introduction/compatibility/
+https://detekt.dev/docs/1.23.8/rules/complexity/
+https://github.com/detekt/detekt/blob/v1.23.8/detekt-metrics/src/main/kotlin/io/github/detekt/metrics/CyclomaticComplexity.kt
+https://repo.maven.apache.org/maven2/io/gitlab/arturbosch/detekt/detekt-metrics/1.23.8/
+
+Za natančne definicije ima prednost pregled izvornih JAR prav preizkušenih
+izdaj; aktualni GitHub master se lahko razlikuje od objavljenega artefakta.

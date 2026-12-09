@@ -1,0 +1,170 @@
+﻿[
+    {
+        "test":  "MCC boundary 0",
+        "expected":  "N/A",
+        "actual":  "N/A",
+        "passed":  true
+    },
+    {
+        "test":  "MCC boundary 1",
+        "expected":  "nizko",
+        "actual":  "nizko",
+        "passed":  true
+    },
+    {
+        "test":  "MCC boundary 10",
+        "expected":  "nizko",
+        "actual":  "nizko",
+        "passed":  true
+    },
+    {
+        "test":  "MCC boundary 11",
+        "expected":  "zmerno",
+        "actual":  "zmerno",
+        "passed":  true
+    },
+    {
+        "test":  "MCC boundary 20",
+        "expected":  "zmerno",
+        "actual":  "zmerno",
+        "passed":  true
+    },
+    {
+        "test":  "MCC boundary 21",
+        "expected":  "visoko",
+        "actual":  "visoko",
+        "passed":  true
+    },
+    {
+        "test":  "MCC boundary 50",
+        "expected":  "visoko",
+        "actual":  "visoko",
+        "passed":  true
+    },
+    {
+        "test":  "MCC boundary 51",
+        "expected":  "zelo visoko",
+        "actual":  "zelo visoko",
+        "passed":  true
+    },
+    {
+        "test":  "Missing MCC remains N/A",
+        "expected":  "N/A",
+        "actual":  "N/A",
+        "passed":  true
+    },
+    {
+        "test":  "Named function inventory conserved",
+        "expected":  238,
+        "actual":  238,
+        "passed":  true
+    },
+    {
+        "test":  "Valid MCC count conserved",
+        "expected":  196,
+        "actual":  196,
+        "passed":  true
+    },
+    {
+        "test":  "Only valid MCC values classified",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "All valid methods occur in risk distribution",
+        "expected":  196,
+        "actual":  196,
+        "passed":  true
+    },
+    {
+        "test":  "Source file count conserved",
+        "expected":  71,
+        "actual":  71,
+        "passed":  true
+    },
+    {
+        "test":  "Source LOC conserved",
+        "expected":  5982,
+        "actual":  5982,
+        "passed":  true
+    },
+    {
+        "test":  "Source SLOC conserved",
+        "expected":  4816,
+        "actual":  4816,
+        "passed":  true
+    },
+    {
+        "test":  "Source LLOC conserved",
+        "expected":  3772,
+        "actual":  3772,
+        "passed":  true
+    },
+    {
+        "test":  "Application class count conserved",
+        "expected":  112,
+        "actual":  112,
+        "passed":  true
+    },
+    {
+        "test":  "Class SLOC not fabricated",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Every valid method maps to one JVM class",
+        "expected":  196,
+        "actual":  196,
+        "passed":  true
+    },
+    {
+        "test":  "MCC aggregation does not double-count",
+        "expected":  727,
+        "actual":  727,
+        "passed":  true
+    },
+    {
+        "test":  "All inherited CK values unchanged",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "CK comparison conserves wmc",
+        "expected":  112,
+        "actual":  112,
+        "passed":  true
+    },
+    {
+        "test":  "CK comparison conserves cbo",
+        "expected":  112,
+        "actual":  112,
+        "passed":  true
+    },
+    {
+        "test":  "CK comparison conserves rfc",
+        "expected":  112,
+        "actual":  112,
+        "passed":  true
+    },
+    {
+        "test":  "CK comparison conserves dit",
+        "expected":  112,
+        "actual":  112,
+        "passed":  true
+    },
+    {
+        "test":  "Preserved evidence, task 7 and task 8 unchanged",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Production source hashes unchanged",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    }
+]

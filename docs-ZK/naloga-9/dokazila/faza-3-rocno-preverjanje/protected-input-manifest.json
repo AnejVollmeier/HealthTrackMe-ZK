@@ -1,0 +1,1118 @@
+﻿[
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/api-classpath.txt",
+        "sha256":  "9D78D0D158B5179218AF52F5DE8B2877EFEB167FEE97618855D4B83C6B2F7FDF"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/api-pom.xml",
+        "sha256":  "AA7460708F5DB146EF26064D4E63527B2831BC417A290F61303EAF23691223A0"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/build-isolation.json",
+        "sha256":  "03AD8BF766D330CDDF0BF0778C10D82EB9D752A71A90BF5D8FFE9BD851493465"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/bytecode-classes.csv",
+        "sha256":  "D91E90F22837A6918C907CA76D125AD698E4CBFD9E8B2F618DBC4BB27FC6220D"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/bytecode-export-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/bytecode-export.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/bytecode-methods.csv",
+        "sha256":  "5A32530D97A2C933269D2878DA212BEBDDB527C05431831415AB570123E4BA02"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-classes-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-classes.csv",
+        "sha256":  "6BF4ED498382CA34F36C453A75DECC0536C8D18BC62916867A1DDCE974886362"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-classes.json",
+        "sha256":  "8758E05B107DB5A11A3193BA13A57782CAF1B20437E268FAFC306B72431F0299"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-classes.txt",
+        "sha256":  "410A00B1DA09F5B7DDBD543553DFCE559CD3A6CA30E93AF31A0310A2F164A28B"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-classes.xml",
+        "sha256":  "410A00B1DA09F5B7DDBD543553DFCE559CD3A6CA30E93AF31A0310A2F164A28B"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-fixture-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-fixture.txt",
+        "sha256":  "296235CFD58B405A69C7DA1AE2EBF3F2824C94E6F2FDB7F5762498E09E2D8D1B"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-fixture.xml",
+        "sha256":  "296235CFD58B405A69C7DA1AE2EBF3F2824C94E6F2FDB7F5762498E09E2D8D1B"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-input-classes.txt",
+        "sha256":  "CE38ED3D2D9BBC87C7A915E959DC2FF9A278A0CA9DE23B844DDDF699F0DF5C50"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-methods.csv",
+        "sha256":  "3A26B8362AB8D6E59F59CA34D2A6E3A7EFA0A8B4A9A63E133FE44442E423EF1E"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-methods.json",
+        "sha256":  "4852E88C436E07803A1A0250BB411D40BF093E751CAB45650384DC168C1B6BCB"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-own-classes-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-own-classes.csv",
+        "sha256":  "35C365DBE3C725501EB9FBD89BB1EF321C21E0679F49F29C0F077904819AB6F9"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-own-classes.json",
+        "sha256":  "A820924C2F7FCAA99318D8469ED3B3A3E9637B96C658E3C76FC77086CA0788B5"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-own-classes.txt",
+        "sha256":  "335F5A2BA3E3EEDA0663994AAA7BA43D265FD0C1FD67FAE4448DDD65156BED28"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-own-classes.xml",
+        "sha256":  "335F5A2BA3E3EEDA0663994AAA7BA43D265FD0C1FD67FAE4448DDD65156BED28"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-own-input-classes.txt",
+        "sha256":  "B9ADC65841669A3DF800BF04C2B0243B930C04C29D59C5FE1C320478AA0175DC"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-own-methods.csv",
+        "sha256":  "F605F5F23D028783D2B9464463626EECF87D72997B409420E684FE795225DCBB"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm-own-methods.json",
+        "sha256":  "A386076EB45D6E2AF5D6642E04C7AFD990344515281FCF2114AFF47487A59972"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/ckjm_ext-2.11.pom",
+        "sha256":  "2DAC7AABA9347C81C2869148A4FB8340B90B6039087FB91B6B17D2A3461EA93A"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/class-input-scope.csv",
+        "sha256":  "B08207D91E95C67A92FC9D4E62E7AA6E9742F1558BF6819F8067BB947E21C4DF"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/commands.json",
+        "sha256":  "F2710FDED3F87E07B934E980EAED45F8B0B2119009901A2E356152867DD93F81"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/compatibility-summary.json",
+        "sha256":  "75C85A2E377564C6CDA873F4701AB845B040F4FEDEA06CF36B252E60005E2151"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/compile-bytecode-adapter-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/compile-bytecode-adapter.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/compile-detekt-adapter-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/compile-detekt-adapter.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-cli-stderr.txt",
+        "sha256":  "684439C056EE2B0CCB4827764539DC1F15F35835F8031B463DDCE2ECB1D4D241"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-cli.html",
+        "sha256":  "FDF076CA99F80A1E2CDA32CCA2F883B920841BA911D601F7EB6E7896034773E4"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-cli.txt",
+        "sha256":  "FD582EE3D72E26088693DA619F5FFF84643F4562BE6E10C4219A28426E283D8D"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-cli.xml",
+        "sha256":  "003C05C7DE833E0B6B2E5B7329F34263A225770DC1ABBF748C1A1E41D59E046C"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-export-stderr.txt",
+        "sha256":  "684439C056EE2B0CCB4827764539DC1F15F35835F8031B463DDCE2ECB1D4D241"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-export.txt",
+        "sha256":  "341DC5DC18DC17E24EED8BECA80C09DC7641D03F72229422FCBF68DB72D68935"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-export.yml",
+        "sha256":  "B72C05947B5BA23E00AE1550030C6617C644B729408074FB894A46D76583ACF6"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-files.csv",
+        "sha256":  "416DCEBE4D27E57401447568BC9BB8C05CD7146D177E915739EB9666453A808D"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-files.json",
+        "sha256":  "D8A607D001319CB5879C6FCBF90D0F59A83CFF261DE4B117D7DE5855AF537F8F"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-fixture-cli-stderr.txt",
+        "sha256":  "684439C056EE2B0CCB4827764539DC1F15F35835F8031B463DDCE2ECB1D4D241"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-fixture-cli.txt",
+        "sha256":  "C9AFBDE1E7F483460000344FCCE0F2BBA2D11D8A1ED43B29E2D4C5203A36D626"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-fixture-export-stderr.txt",
+        "sha256":  "684439C056EE2B0CCB4827764539DC1F15F35835F8031B463DDCE2ECB1D4D241"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-fixture-export.txt",
+        "sha256":  "8931CA380DA817A94CFA44ABA3A27601DC3E2A2999777577571DADB2E37E32C5"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-fixture-files.csv",
+        "sha256":  "20C79FDE2570EE3BED50C58D1072727511646A1752DF8AD92FF815A85A0905C9"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-fixture-methods.csv",
+        "sha256":  "BD61B98A994B3A823F3AFAF4A4F738F20548D0A65EFAE6C6BCA30ACD5621876C"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-fixture.xml",
+        "sha256":  "265507CFFCE832B904902A7CDE732505DC5F60384EA0C82FED21165C26F7F2AC"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-help-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-help.txt",
+        "sha256":  "C8149AA8DFEDF4D16A011821A2916CD9121B433FB984C6D60A34B34EC8000576"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-methods.csv",
+        "sha256":  "65B03ABEE56AD9D688A05D7F920F275ABA37E2DE0067A7DA654CEEB3A7E7EACC"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-methods.json",
+        "sha256":  "3E87066427912834C3AE50EA020FC2B89AD385969B37418437E225213173027A"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-version-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/detekt-version.txt",
+        "sha256":  "A0E60772272A62D943469E7728642A1232CEDA3587FFF9F4A43F86AB649BF85A"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-bytecode-classes.csv",
+        "sha256":  "EF67702A7697F8236506B0E4F07067BF4E63A13369DA5825E58BF0C83774EF2E"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-bytecode-export-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-bytecode-export.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-bytecode-methods.csv",
+        "sha256":  "12DF7A49E1B3EB99FB41760B336107162BC049EDC574FED7C635DE12DB2E2D8E"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-ckjm-classes.csv",
+        "sha256":  "56AB81526CEFF4773EBE27ADB940AA7F7C4E6B8CBE35C8F1FFEFDC9C45E2D485"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-ckjm-classes.json",
+        "sha256":  "A6CA0BBB43F1839490417B17434195B36A0BAA9094B074F97E329695F83119BE"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-ckjm-methods.csv",
+        "sha256":  "1342B5872D53BDB3F50ED74FBB1F3F74A41212D148ABD03753A68F549D261334"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-ckjm-methods.json",
+        "sha256":  "AF2CA967A9E662620796C0EE710630E29A8E608C3D935446192E71116557C4CC"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-compile-stderr.txt",
+        "sha256":  "E22C6B74B67C6D2BA3560B3A0496C69F2F4BAA0282DD94FFF57268DC064A6FB3"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-compile.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-compiler-classpath.txt",
+        "sha256":  "FBF71A687E46E54909459B252B519ADC15587D0DDED42B109B49FAC3AEE8674D"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-declarations.csv",
+        "sha256":  "74A9DDB1799CA30976B39B8757058D5105495BB1674B09981044C2258496636B"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-javap-stderr.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-javap.txt",
+        "sha256":  "5CFEC713F36C14966031D11B5A6985CE077FA081953481F23CD81EBB69BA9183"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/git-status-after.txt",
+        "sha256":  "FEFD3EC3371BC3A47BB62C69502FC322DEF2C0606CABA0CD1438949D46FD4F1A"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/git-status-before.txt",
+        "sha256":  "FEFD3EC3371BC3A47BB62C69502FC322DEF2C0606CABA0CD1438949D46FD4F1A"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/java-version-stderr.txt",
+        "sha256":  "8D92D200B06C589A3F92186778A8DD9C93BC65B3802432B890B31AB521030539"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/java-version.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/maven-classpath-stderr.txt",
+        "sha256":  "DEBB9904275ED34F20F1C2084C673E1A5BD02864D891745B89E1546FF3F6C406"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/maven-classpath.txt",
+        "sha256":  "1917F609F1FF329F90EDAEE08F3294827028FA740064365AD70F046EA5FE2A71"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/maven-compile-stderr.txt",
+        "sha256":  "FF7DBC586D11E788E624982B3E3ADCBB19A3D96EBFE7A3AB8CE7DCF339DF04DE"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/maven-compile.txt",
+        "sha256":  "0D20F5A6E2AD61B5DB268111298E18CF173AE6A677A086D9CE6B15BDFC02BDB5"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/maven-version-stderr.txt",
+        "sha256":  "DEBB9904275ED34F20F1C2084C673E1A5BD02864D891745B89E1546FF3F6C406"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/maven-version.txt",
+        "sha256":  "C7F9BE9EF26826CC31F96394B7F90A28CD7B7FFCB6F31F20AA8724B1BF8C5941"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/maven-wrapper.properties",
+        "sha256":  "4FEBAFF6F8827E15CF4D6476548B259877DFAC3770E2EF456F9E4F605BE0B907"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/protected-files-diff.txt",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/revision.txt",
+        "sha256":  "57A85B8783C87B37942C69D95EA6056E6B90EF29B1473A0E14E5885A3C62D183"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/source-declarations.csv",
+        "sha256":  "7AE04B0C6BF2696EF278CB636F453FAB9C9B328B743B6C19C85EB4AFD6917297"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/source-manifest.csv",
+        "sha256":  "4101B1444F0DCAAC1FCE14D6D3120A6093F4C327C8FE87C339589797125BFF7B"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/tools-manifest.csv",
+        "sha256":  "422D4955416E907E7FF0B5BF3A2CB7804E2F65A4D175B569D2337DB390BAF943"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/validation.json",
+        "sha256":  "BE72B3AF0C5B05852D821268724A48AC1B34A124BAF880A9A785156082645852"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/META-INF/main.kotlin_module",
+        "sha256":  "2052BE649DBADE97C8DDE428CE8E130992CE92C0A2C4079EBB6485C25772FA3E"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/Base.class",
+        "sha256":  "401D6A576CFA37036E9E0C79CD5B4A2ED1B73D854B7B48A0ADDDD055BEC9F8F2"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/Caller.class",
+        "sha256":  "12957CDA0802CBEB68762627EBAA26B170AA6AD3D80E5BDF08193B206B1325FF"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/Holder$Companion.class",
+        "sha256":  "B8145DB1E3D063D8113018C11CC6CFCD35848DE8ADE892D59D87711331DB06B0"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/Holder.class",
+        "sha256":  "2A04E421D587D5BA7EEB08416E11FCA941F8AEC23B52395FCC7151B17E8394DA"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/MetricProbeKt$anonymous$1.class",
+        "sha256":  "4B41609D6BF10B34163EC2295A303CCAB6181E119A4CB5B6F01D768FA61CD6AA"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/MetricProbeKt.class",
+        "sha256":  "A4CDDB7C2EE7407F7CD11F83AFC0830C640560D7A3B0895805A76E4A2FFC5DA4"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/Payload.class",
+        "sha256":  "039D5C081BA1CC3F47A031E99176F69017F63999585046E566FCC0627EB68800"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/Singleton.class",
+        "sha256":  "847CEA1522D327550593FAA5C5D16B461C3F76F510DF8532105B027F0E612FBB"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/SizeProbeKt.class",
+        "sha256":  "0B0224D4BF11985545461122C1F2389D6859BDCD0F7AD0477F2F93A71ED01DD5"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/fixture-classes/metricsprobe/Worker.class",
+        "sha256":  "E027C6BD817F1970230179280D077ECA0CE8A6C9CE99CD021EAE5FF5A1A06338"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/harness-source/analyze-phase3.ps1",
+        "sha256":  "B030F9BDF1B315463B110FEF420B13941705A56F78E0CB47B65129E073A37181"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/harness-source/BytecodeInventory.java",
+        "sha256":  "D14EE901E6222387F2C80DD3ECDDC480D918B56F521A2816B4891023ACFA5A1F"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/harness-source/detekt-export.yml",
+        "sha256":  "B72C05947B5BA23E00AE1550030C6617C644B729408074FB894A46D76583ACF6"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/harness-source/DetektExport.java",
+        "sha256":  "BDF800B1CE960A19E44CBA4104549879786C1D16C2D84614192B21205F41330E"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/harness-source/validate-results.ps1",
+        "sha256":  "24F2543527E352EACDC1BBBCF0A0D651E09D095D66CF30E8C80C2EE9B51E2321"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/harness-source/verify-tools.ps1",
+        "sha256":  "0D44D8FE3FFAB20D9D42A9DC0C4785F480C6F18137482B186F8986D6598232CE"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/harness-source/fixtures/MetricProbe.kt",
+        "sha256":  "686DABDDD5E9EEAB6AED9895A1EC2E3053E12C6C0B1F0E3B41FC7FC9602E7F61"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/faza-2-rocno-preverjanje/harness-source/fixtures/SizeProbe.kt",
+        "sha256":  "D048D8D4FD4198565B2D5A27F1B58F44A1A227B303D464ACB7F7A94FCA8DE1E6"
+    },
+    {
+        "file":  "docs-ZK/naloga-9/dokazila/TEHNICNO-PREVERJANJE.txt",
+        "sha256":  "C1153E6CBE57609879247AABF3ECCFC91654A8FD153CDCDB6AF5206AC31AF213"
+    },
+    {
+        "file":  "docs-ZK/naloga-7/README.md",
+        "sha256":  "F56701DF02D1DB403988424743941E210C6DCE26D1CF0F058F9BCC873A97EF51"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/README.md",
+        "sha256":  "880AB55935648617CA9F15E9A8844E4DF65011BB30080E2E329F0E4EE3B09280"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api-after.json",
+        "sha256":  "6A322CED57345A43F5B828EB4663848AAEBDCC64B72F04897B296F74F15AD511"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api-before.json",
+        "sha256":  "6A322CED57345A43F5B828EB4663848AAEBDCC64B72F04897B296F74F15AD511"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api-kill.log",
+        "sha256":  "5A934C9C31E7ED459AA81924CF592796A2CBCE617305CDCEB65C74C02206BE42"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api-kill.log.json",
+        "sha256":  "1CEA7C773715FDDDCCADC96A7F06675B86AE30FC6F9B85ECF143F70964B1C3F6"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api-start.log",
+        "sha256":  "5A934C9C31E7ED459AA81924CF592796A2CBCE617305CDCEB65C74C02206BE42"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api-start.log.json",
+        "sha256":  "26F596AFA019F381EFAC06155783D7EE70CCBC19BC828FC1AEB27D5F9486232A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api-timeline.json",
+        "sha256":  "81BABEDF72FB10C42D9A9438B7BBDCFBE8D92CB4B85330B4FFEF1586F5E479AF"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api.log",
+        "sha256":  "C8A18DBE7C55281F35CBF5075525ED1CEFC49F74B08AEBF161EE6ED63BD78FE7"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/api.log.json",
+        "sha256":  "844947C6DAB2EE31F58509EC7DF3C2AF2A11B12FF20CFE1304D39C7E977E4770"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/assessment.json",
+        "sha256":  "ACE3687F9FDD4C0D8D4D8D0426E65CB5BD11E03179C10D0172F76404B88C0ABA"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/compose-start.log",
+        "sha256":  "FB2C867B78A1AFFF0932D541B51669FFE113FE42FB8C97F1C0A28AAD4FAA54BB"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/compose-start.log.json",
+        "sha256":  "9AD3FEA0A961A9FA465ED92B6472FB534C7EE81388A44F10B368A1C7B69DAE07"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/compose-stop.log",
+        "sha256":  "7A26ACB580B4CE96A8F7BBCFE4EFA72741FC8D4A3DCDDF2B6C484793DB661DB7"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/compose-stop.log.json",
+        "sha256":  "B53826A7088608DCF465A81DACE3C2048BA5F676F8F1D147B8C2F7A27B35E9C3"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/compose-version.log",
+        "sha256":  "10CB8E13C86D9F2DD6802C6B2A62282261D35ECA63E17E092F081D57FC5527AE"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/compose-version.log.json",
+        "sha256":  "7C0724F2FA69AA0CD6B67D37E8A9E3D736082FA4AE89B478F66AB09AFFB7BE47"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/docker-version.log",
+        "sha256":  "DB753CE36825583B373A583F79724CACA1DBA3B764F1B5A8715E9A31F8BC755C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/docker-version.log.json",
+        "sha256":  "5A40A9FECDE2B2C02708911D6B3CB7CBC8FE5F02DB7E9E78C1009E5CD1B89922"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/environment.json",
+        "sha256":  "A82FCFC029EB87962AEA046488FCE6A42F445539CEBED50C7BC16798EF2654F8"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/gateway.log",
+        "sha256":  "CA4AB1C87D53D597009CCF771D8DC9223A2F70C18929737B643E3C9A94C9C826"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/gateway.log.json",
+        "sha256":  "F81C51FC84191255177278A4A5AA79420F334C1311A82440930C842153563385"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/input-hashes.json",
+        "sha256":  "0EC57FDF94AD605444597C6ABB9D0A4B4959E8C3417792451905F8C3036D261D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/isolation.json",
+        "sha256":  "8F9651378F4D7B176C55B534EE6C024FD6B738D475D793EE511D126930990FD2"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/m2.json",
+        "sha256":  "99BDE0D2FCD8FC89221DF6D7143405742A43FA0D20F882E1C191A941FA492CF3"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres-after.json",
+        "sha256":  "B1846E1E201E0147F3E66D4AB274A48FABA977B68DB2E0D92E89D17F1A235A23"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres-before.json",
+        "sha256":  "B1846E1E201E0147F3E66D4AB274A48FABA977B68DB2E0D92E89D17F1A235A23"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres-kill.log",
+        "sha256":  "A0FF9D9AAB96859D325A04884CB6BDA989B1C9E3CEB08575842B79AF2AA2F46F"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres-kill.log.json",
+        "sha256":  "6648239D5FC8DFD7B2565AC35DBB39B9D61C33ED2038D75C9C660829D75DC6F3"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres-start.log",
+        "sha256":  "A0FF9D9AAB96859D325A04884CB6BDA989B1C9E3CEB08575842B79AF2AA2F46F"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres-start.log.json",
+        "sha256":  "F500FDF1684A80741779A6597B648C48DCBD0D4DDED19FB9FD19F51A01979F9A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres-timeline.json",
+        "sha256":  "3DE337512938991D738BEE45CC6F2DE109D6296446340A0A458F15F7D2189E20"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres.log",
+        "sha256":  "3B8DB1EFD596BF12194E11BA89DA4E14F09D04B67767347843172D8C4087A82C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/postgres.log.json",
+        "sha256":  "AF54D6FDFA85D16CE8F7505F8A5DBA36DD5BAF7C9D484DA95CB5AAB5D2361B9E"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/readiness.json",
+        "sha256":  "872C0718D75AB9DE28B932CA7038044F5385BE21A244E9BF6AE20021A04CBF92"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/service-diagnostics.json",
+        "sha256":  "04C10DBC013D88F8C3251601FBA89EFAAB8BB4CAFA1F9E8854436F29080B2BC1"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/services.log",
+        "sha256":  "3FEC1F9734DA63732890160DAC4F6FBB2F52D10862E8117A749979D860DE19C3"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/services.log.json",
+        "sha256":  "9F56D6494BECBB2B0A872E7B04CDD7717F465F821F87BA0E28C070815878423D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3e46ffab953a/source.json",
+        "sha256":  "33C17513AE920EC850B66BF10B5B647E57E4B87B46E4DA5EC20835566799C078"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/api.log",
+        "sha256":  "E3BF7DFDBB85CE5533210C6DD6C35DF5FDE7392C4232150438E4B013E7FD1079"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/api.log.json",
+        "sha256":  "CF3FB782552BE371A74C4BC40950AFBCC2ED2706D884EA5D27FA9DF202770FE5"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/assessment.json",
+        "sha256":  "086CDF1770B166F3B677AB6BEEF61460EE7CB7AF7F3EA82844449EFB5F555EB8"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/compose-start.log",
+        "sha256":  "C24773E470E79B3496168961614DFF18B549179B31E01D1E6167927D2D3EDC3D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/compose-start.log.json",
+        "sha256":  "F3DD25E96E0D91B48CAA14F502D623280A776203CD248A37C3321EE7855B244A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/compose-stop.log",
+        "sha256":  "4A2EB413699E9211F73A85EE7DD0CCE55526082022C387C7775CB267B4082F72"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/compose-stop.log.json",
+        "sha256":  "5D1F0C3B2ECB599630463D03A93481F4158E42BAF2600A9A7CA342A214A7A857"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/compose-version.log",
+        "sha256":  "10CB8E13C86D9F2DD6802C6B2A62282261D35ECA63E17E092F081D57FC5527AE"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/compose-version.log.json",
+        "sha256":  "9E475BE9CAF9B0B6F4196E64D634953C7E5F6E6B7A4EEDF138CF3ED766348E1C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/docker-version.log",
+        "sha256":  "DB753CE36825583B373A583F79724CACA1DBA3B764F1B5A8715E9A31F8BC755C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/docker-version.log.json",
+        "sha256":  "955414ED0AB137104D6608197E7ADE89D5274E4AF749CD945E1D5A07DE0F100E"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/environment.json",
+        "sha256":  "A176CE22D41F58FE9B03588088751AF2EF49B450A8477B15585A56629797C78B"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/gateway.log",
+        "sha256":  "57A88DB9A9C8AD8B8E0FA5FDFFD5BB43AD673BAB2D31E1F13D96C5457D01AF1E"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/gateway.log.json",
+        "sha256":  "991A4B89F36EE81D069C366B18B77851FD86E3881D6D608DE495A4C64C4BEF87"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/input-hashes.json",
+        "sha256":  "0EC57FDF94AD605444597C6ABB9D0A4B4959E8C3417792451905F8C3036D261D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/isolation.json",
+        "sha256":  "C3332306A4405631B0EB521FEEF2F2CA75D76244C5E29C97290D77ADA84B3194"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/m3.json",
+        "sha256":  "2F4FA081A7C5CDE4063D9F715DEBB5D013E3DA54B84C509EA3C2A24AF7A3BA3B"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/postgres.log",
+        "sha256":  "4DC860B92A799E57D5B3E293FFBD1D3B0ADFB9A50C66CC1761FBD0CC551C59EE"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/postgres.log.json",
+        "sha256":  "B00CB5AD2EF3EA90675A18C26582D7AD1CA087CAA2C0052D1E91E0411C3F5702"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/readiness.json",
+        "sha256":  "46E1BD38BAEA01691565E84EC02A2A5DB79AB01D31290C739DCB9A189358E07E"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/service-diagnostics.json",
+        "sha256":  "6A326833EFDCAD699A81F93DF0023817E4AEEA6AD4978718CF4D77442C90CD46"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/services.log",
+        "sha256":  "198F2A00C5CB0713F6474EBBA86240FA65F0D4E056DFCDCC20676ED88FE7EC5A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/services.log.json",
+        "sha256":  "155058640F87D37801FA2ACC708A58E7ECA318CB16C19C8C57198E141B910260"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-3f8f7a0b9378/source.json",
+        "sha256":  "C752C4C60C2F8E9259FC8EA05EA791413A5CFD8BFEC060E07C7579F75EBD3443"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/api.log",
+        "sha256":  "1B8F64605CFCBFA192BEE65A7E5792C1734327ED7D0E6818D10C2B6C936BB7CE"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/api.log.json",
+        "sha256":  "E1B5FBB1D9B6D33EF15A23DA641A19B179CAA7770A1FFF2F1FD9C37B5FC8F944"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/assessment.json",
+        "sha256":  "4883F7CB24E2F582BFAF0CAA9B7006F51A03BFF061296DCD8F5A87B7829E5772"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/compose-start.log",
+        "sha256":  "4FBF200A8FB2E7B8348C839312D6F7E7498830925026A2BE924326538E62AF8D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/compose-start.log.json",
+        "sha256":  "7C1626880A195676003DFB100045E3AD885B7FFD599284A9215EA240FAFEF120"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/compose-stop.log",
+        "sha256":  "97EEC5A9BC1FF1151460E38452E9DD199FD77D946BFB4B75F81A1A0E95BDD5B6"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/compose-stop.log.json",
+        "sha256":  "6F45F0AC36B2DE30CA8AB199BBB9452B46E3595E22F9A4A53138D204AA4D7D15"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/compose-version.log",
+        "sha256":  "10CB8E13C86D9F2DD6802C6B2A62282261D35ECA63E17E092F081D57FC5527AE"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/compose-version.log.json",
+        "sha256":  "CC7C7D5E1EC4221F0D2933CFDEC2C9513DACAC8BA5B206008ECBF6CA4950C90F"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/docker-version.log",
+        "sha256":  "DB753CE36825583B373A583F79724CACA1DBA3B764F1B5A8715E9A31F8BC755C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/docker-version.log.json",
+        "sha256":  "91FE65DEF10CB6B61FAFEFC14DD9165389365136CF394A7710B32AD8DA8CAD4A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/driver-error.log",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/driver-out.log",
+        "sha256":  "32A538E57B233290A495B12A3DE0B24AD70227D2DD970C5F306E844FEC692E26"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/edge-driver-install.json",
+        "sha256":  "1A2E0E15006D7AD68639D4C8AD868AB775FB77C3E1B11DFB440011576A523214"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/edge-runtime.json",
+        "sha256":  "9421FA358EFAA4B96D461D8A6C9C5FE77C8AA3A4D1726D5A4DB8DEAC347B2039"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/edge-tooling.json",
+        "sha256":  "B566A8771613AB27D074323C0BBFC794D0A028770BD6698321C33F797CBF5F2A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/edge-webdriver-preflight.json",
+        "sha256":  "D978D66058D047C8CDB332228323E01004EBE61112BC84C11FD3D27172A1BBC8"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/edgedriver-version.log",
+        "sha256":  "002129470509C89EAF36DA082E6B1384A48536260EFE39CC86FE41D46672634B"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/edgedriver-version.log.json",
+        "sha256":  "CAF41B8A27220628F8A5B72F7AEEA93669C38EB7AC849B269972A8353EAF3494"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/environment.json",
+        "sha256":  "40487EE0260D8B3CD450C3A8B5B598E35AB055DE1D9A999FF9CF1252416F77A4"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/evidence-verification.json",
+        "sha256":  "5B006FF24B92DAA7C58CDDBBB23ED74BB9FDC97A5F23CC376BFFF13BEC5F9680"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/flutter-pub-get.log",
+        "sha256":  "917D449B61F63814FFDEC3BAA9389604AB07EB0118B96D12D983D781BBD71F8A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/flutter-pub-get.log.json",
+        "sha256":  "B81C869601EBEC8C16167E3B81354EC4AD176A0C495ACB741B738FDB045AAD99"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/flutter-version.log",
+        "sha256":  "CC91B272DAD5901C1DB810CEBE8BA7BF759F294C59B5EDD8E23BBAF4B1C92F45"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/flutter-version.log.json",
+        "sha256":  "3BF2DE1A234D191DA3F158BD889FC9DC0C9F226ECE31D5182D780BCC49B771EF"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_01_tp01.log",
+        "sha256":  "E9A8FCE0B3E3FBC16CEDB155909AB587FA20E9C4FF0A0753ED58632FC9394819"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_01_tp01.log.json",
+        "sha256":  "7C62A5ABA294A67AA24E431E4B05D9E270C2985FC80FD8A04380FF5D78D4EFE2"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_01_tp02.log",
+        "sha256":  "4EC9ABB3928C292C4646E7743F298099463B16F6AF11BDD5EC362899A5A4A67C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_01_tp02.log.json",
+        "sha256":  "97DE4FB9F29AF418F4DF039694015F3EA1459F6BD3FF17AF83F1F4730D1FC0C8"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_02_tp01.log",
+        "sha256":  "3F21076BE6401EBAE0DBA813EBBF82251D304E6FC7017962EB0BC6732B7719BC"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_02_tp01.log.json",
+        "sha256":  "39818E8478D2060C956653352995954E2499D36E376F0EA110615372AE3EB798"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_02_tp02.log",
+        "sha256":  "2A743386D14217B15387E5D54CEB17783FA1FF98AF905AFB18AA85EDB5A76A49"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_02_tp02.log.json",
+        "sha256":  "C6B0CED2003C8F9DA1301DD73C74D40BC53A3437F3BC0A3684E7A5E28929B702"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_03_tp01.log",
+        "sha256":  "0A36D39279FAA39EE23CBC7D90D6F798B8976546332A6289B0816D52ED51836A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_03_tp01.log.json",
+        "sha256":  "E6AD75C25DB3D1C7DEDE6850E6F6E7C651362A4E21F265475EB579B4D17B0A0F"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_03_tp02.log",
+        "sha256":  "3DEE77A903A19221EC6D38532F68326B952316B6422D7892E5B32B205F4A09EA"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/fs_03_tp02.log.json",
+        "sha256":  "DF3135A401A0C20E5B39C30ACD37579ADFC33EDC3B13AE2ADF59325537300A60"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/gateway.log",
+        "sha256":  "031835ABF137A63898C86E07E29D467CE511C0FB8F1C156F203F95A094E83718"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/gateway.log.json",
+        "sha256":  "1E82044DF8A9ED0EC75DDE0CBE07BAC93BB91FE411A90C3475DF51CFCD09809F"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/input-hashes.json",
+        "sha256":  "4FB2A3A9FC4B40535C04B14AAA4161AB6A70A4BA5CD29BB00042BEE9FAC4725D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/isolation.json",
+        "sha256":  "201CB0CF00E2EAFA7E850C74349CC509377571DD3B4B7D3F314FE245C145EF54"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/m1.json",
+        "sha256":  "EB0112A3BF592F6ECB5B5EADAE4F10DE11E2FD4A85FEDA0F69589A0CC4DB7B9C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/postgres.log",
+        "sha256":  "C24D6E9616B6EF707A80736D1CE2CB7CE03CB3768BE82265F4E5EFD6A546E522"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/postgres.log.json",
+        "sha256":  "AE7D2BD730F1DCF747D1113858B8E4E81B50B6EBB334398A520BFC6A80E59D08"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/preflight-driver-error.log",
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/preflight-driver-out.log",
+        "sha256":  "32A538E57B233290A495B12A3DE0B24AD70227D2DD970C5F306E844FEC692E26"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/readiness.json",
+        "sha256":  "468263522EB5AC9497647CD7D85C69B41E113B56CB1F99F024D9A51A228256A7"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/run-manifest.json",
+        "sha256":  "3D3FA46DD63092E9BA440635FE1E566B6F6FBD16EBA2C64893B57568E901A963"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/service-diagnostics.json",
+        "sha256":  "FE04EB93D1852F73D3CF4C44E0DE3AE16C70506880EB58808B97FF554410B374"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/services.log",
+        "sha256":  "A19C9F1F26B647A288696E579884CBF34C2D06AFC419EC7CF96F325A949B56B8"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/services.log.json",
+        "sha256":  "01E54F5E581C7CF72753F8749F6BFE7F63B95DA7A03F7634748BBE938436A6BA"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-57137106807b/source.json",
+        "sha256":  "27B0D4FFCB40A9A1A6E1FF84A889B505E5A2FF52EAB1FDFFB995D1F7805E8197"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/api.log",
+        "sha256":  "579ECA6E742F305C5DED25F89EB19007C89ACAC967812E98CE532A11A1527D28"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/api.log.json",
+        "sha256":  "A6187D11647E4B59BD9DF09666E4FF679A6A50573FAB5610BEB3D9C7B51762E2"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/assessment.json",
+        "sha256":  "98700E0EA4E918FB8A3D0B318D43B5A14769F87746F7155A94B1D2103D2609FB"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/compose-start.log",
+        "sha256":  "0F9D22F3E60BD779DD87BED6274F528E932D63AB9CEFA6D46955CE05070A59D3"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/compose-start.log.json",
+        "sha256":  "D578514AAB27EBF2489C17A8B9D951B3A71BD28E67FC011AFD8F3DBAA6FFA5CB"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/compose-stop.log",
+        "sha256":  "ACB3483DBB7F3B3BEB40FE428C866A92DE0A6729FC1F4A1BBD84D6D995CDA4A3"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/compose-stop.log.json",
+        "sha256":  "4606A2B41F016326E2244BFBEA9916B1071AA9E9783D23F57BA9DAA022C5FD3F"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/compose-version.log",
+        "sha256":  "10CB8E13C86D9F2DD6802C6B2A62282261D35ECA63E17E092F081D57FC5527AE"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/compose-version.log.json",
+        "sha256":  "5A8003511C02C8912DC621F4908DAE308517A61A64AA6D06C14104A797B14713"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/docker-version.log",
+        "sha256":  "DB753CE36825583B373A583F79724CACA1DBA3B764F1B5A8715E9A31F8BC755C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/docker-version.log.json",
+        "sha256":  "08DF907DB123AD3444EC4C419CACB879074FEF2C2E8999B649FC3B7B764BA62C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/environment.json",
+        "sha256":  "0F9B33652831AF76AB5141F7ED3566278B83BDDC780AEC0F5BA7F51A2340209E"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/gateway.log",
+        "sha256":  "5B0C6655EFEB26ACB54E7CBADA73CA97B8B555671F21B17CE9B78611A7C0EE60"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/gateway.log.json",
+        "sha256":  "5AE2F9DCF72D207ABE6807123C3DA6AAD82C3EE064F8DCCDA2CCDFDF6BF86322"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/input-hashes.json",
+        "sha256":  "0EC57FDF94AD605444597C6ABB9D0A4B4959E8C3417792451905F8C3036D261D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/isolation.json",
+        "sha256":  "0BF8988A9D5CBE140ADAF28FA8F204F3441731D14FFD132EA36F6F8B0966EB7B"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/m4.json",
+        "sha256":  "D542A05A4B4B5239F68CDCB459ECDB45E469B85EEEF943C81E65029275FAC827"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/postgres.log",
+        "sha256":  "6018F855443E63C6CCB1B72A1DF97A44AFE1368B5CAA167043F933185E4E2EE7"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/postgres.log.json",
+        "sha256":  "EAF36C5A4C727680DEA41B62A95BCD5BB89473C72ADE25CE366E348ECDA5FE2B"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/readiness.json",
+        "sha256":  "5658501D69BCB449B805AC0FB1728211E39C5E1F368852639FAC7EC3368B69F3"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/service-diagnostics.json",
+        "sha256":  "3F57493DB2BD754CAC4F328EAD5DE87982D8B0C1CA89DAB72551E20FB6892F8F"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/services.log",
+        "sha256":  "52165FDC052E4ED2AC7D10980EABCE8CAA292F2F1501E999DEEF5D680C1827DE"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/services.log.json",
+        "sha256":  "1778E20BC6434D16FE54C68C0262077BDEBD9D89593986F04E7775D5A3BA209D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-7cf16d8b2567/source.json",
+        "sha256":  "68095CFBD928A2113BDB5B20A3DDE851A22D5FCD6C4BFC8093B34B0392546A73"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/api.log",
+        "sha256":  "AB8E86B928AB51D6BE9E8A95C61B1FFB26178A3148C37C0699314DC7A10096BD"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/api.log.json",
+        "sha256":  "A3B537CD696F4F7A0B0125D0FBB619FDB86D9235B8F6EE4275081090DBDAFA24"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/assessment.json",
+        "sha256":  "14C534D1EEB3F6FCEDEC842385C19CEB42A20B267B8A8C53728683936B8D988D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/compose-start.log",
+        "sha256":  "92614540591100F9FF8692644AFBD67C75FD09606D0B939A8CE188A38C765901"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/compose-start.log.json",
+        "sha256":  "4DFB04DA4B46E95C05A49CA0CC058E410BB31D42FE2E1C551649C988C4946948"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/compose-stop.log",
+        "sha256":  "35CE58DF7806CC447304D8C58FBCEDCA4E243A539AE422F900F1EC2EFAC86AED"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/compose-stop.log.json",
+        "sha256":  "E147697BE9D05777046053F310B91BE1B724804E7DB1BE325071B437A666D66D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/compose-version.log",
+        "sha256":  "10CB8E13C86D9F2DD6802C6B2A62282261D35ECA63E17E092F081D57FC5527AE"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/compose-version.log.json",
+        "sha256":  "C8D265E0DFC5467BD9F3F91C22F9EB30EDAD16BA6469BF270AA8F0A599568F1F"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/docker-version.log",
+        "sha256":  "DB753CE36825583B373A583F79724CACA1DBA3B764F1B5A8715E9A31F8BC755C"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/docker-version.log.json",
+        "sha256":  "EE10D6CE413EE22DC0FA3C22811F2D068D6664C5382690E6A8996FBC9DB18713"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/environment.json",
+        "sha256":  "6F8C6D0D61A443DA4641EE42A3B4D0C22382AB23478F5C6FFAE708B4CB49B7FA"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/gateway.log",
+        "sha256":  "5D046AAB405C2735A9433FE5146B7644149CE5A5EB0C98B8293DC8467E6DDC88"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/gateway.log.json",
+        "sha256":  "85A9DC42E32E6C4C8480C874F4ABA1C58724828ED4C7689AA1DE481D1D4F3D75"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/input-hashes.json",
+        "sha256":  "0EC57FDF94AD605444597C6ABB9D0A4B4959E8C3417792451905F8C3036D261D"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/isolation.json",
+        "sha256":  "7C95C8F09C111E2EFA8FF164706365F5DAC4CDB7A2BD83A6E23C160AFCF4C5F0"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/k6-create.log",
+        "sha256":  "1B27F417EE47AB89AFE6924F38E1E83184CA2FCF6CFA36A8144FDD1C869866F2"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/k6-create.log.json",
+        "sha256":  "9579A91E29CC192565517F37D64E353ADE4B99A9F9BC1D78483146EA9A069C22"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/k6-samples.json",
+        "sha256":  "DE5F03643F8CB606698B74EBBDB8D51DEDE4C0C24B7E8083B060353C81ABF395"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/k6-summary.json",
+        "sha256":  "98FA0307A172AAC523B6F8490574FAE279F60B3F33E36BF71D46095099BC9385"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/k6-version.log",
+        "sha256":  "AB73B5F76D9794116641CEF582F717EE64BED83B9EE04BFAB9BF0D22AEE51F46"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/k6-version.log.json",
+        "sha256":  "FC7E2B5CF75E0BA2D3382B454FC9D20F42289C86A1CBC0009DF52BB22915CD23"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/k6.log",
+        "sha256":  "3AA295FD8FB875DC90BED3D34054BC264B9FC4469C235B3CF1B62380CB467276"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/k6.log.json",
+        "sha256":  "E722109749F8A751A0B5009FC4A5DB4DF231E2E3E055D74F3BF4498679A7CE19"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/m5.json",
+        "sha256":  "490715AF7413F292EBDC3C6ACDC697FE0C9C28830223E80D373BA40C34AF0DE2"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/postgres.log",
+        "sha256":  "8C46C11DC7C0F097C95061E1D3AC8A2868711E1B58016118BA4E11474D7837E4"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/postgres.log.json",
+        "sha256":  "81B90158D92A89E749A4E7E37A4AB25AC14C0E328DF44269D723536B34B1668A"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/readiness.json",
+        "sha256":  "BE330751E23D60DCDA687A1E8AE5A77AAC7938580F882D4E423D0601684B8569"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/service-diagnostics.json",
+        "sha256":  "784C433013C276901E28FC64B8EE078A4FFD091192A4AAF5913C46B54F790689"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/services.log",
+        "sha256":  "D1267234E81342696A3D09F357AABD9210D7ACFDF7088B093CEAE2A8BA78A314"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/services.log.json",
+        "sha256":  "64256363D9D284DD85750F5616AA7AD57C4DF4DC4E03B822850A34C012808363"
+    },
+    {
+        "file":  "docs-ZK/naloga-8/dokazila/htmzk8-dd0682c81f44/source.json",
+        "sha256":  "57C7452CCCBFEC954ACEAA9D480252B02AD57DF51DD940BA88C631A5A9177A45"
+    }
+]

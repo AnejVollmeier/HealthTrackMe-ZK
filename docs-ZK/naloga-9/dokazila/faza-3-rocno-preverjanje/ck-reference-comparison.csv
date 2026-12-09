@@ -1,0 +1,5 @@
+﻿"metric","recommendation","total","below","equal","above","not_below","risk_levels","interpretation"
+"wmc","<15","112","68","3","41","44","N/A","Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+"cbo","<10","112","86","0","26","26","N/A","Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+"rfc","<10","112","21","11","80","91","N/A","Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+"dit","<5","112","112","0","0","0","N/A","Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"

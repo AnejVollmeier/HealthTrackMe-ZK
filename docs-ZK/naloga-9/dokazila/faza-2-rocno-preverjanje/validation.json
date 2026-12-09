@@ -1,0 +1,338 @@
+﻿[
+    {
+        "test":  "All source files exported by detekt adapter",
+        "expected":  71,
+        "actual":  71,
+        "passed":  true
+    },
+    {
+        "test":  "All input JVM classes exported by CKJM",
+        "expected":  126,
+        "actual":  126,
+        "passed":  true
+    },
+    {
+        "test":  "All input JVM methods exported by CKJM",
+        "expected":  1780,
+        "actual":  1780,
+        "passed":  true
+    },
+    {
+        "test":  "All bytecode class versions are JVM 23 (major 67)",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "All CKJM signatures map uniquely to JVM metadata",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "WMC equals the JVM declared-method count for every class",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Every included application JVM class has a unique production source file",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Every raw class has an explicit scope decision",
+        "expected":  126,
+        "actual":  126,
+        "passed":  true
+    },
+    {
+        "test":  "Application-only CKJM run contains exactly the selected classes",
+        "expected":  112,
+        "actual":  112,
+        "passed":  true
+    },
+    {
+        "test":  "Application-only run excludes all generated-class targets",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Every production Kotlin file is represented in JVM output",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Every production Kotlin file is represented in application-only JVM targets",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Official loc: adapter sum equals stock CLI total",
+        "expected":  5982,
+        "actual":  5982,
+        "passed":  true
+    },
+    {
+        "test":  "Official sloc: adapter sum equals stock CLI total",
+        "expected":  4816,
+        "actual":  4816,
+        "passed":  true
+    },
+    {
+        "test":  "Official lloc: adapter sum equals stock CLI total",
+        "expected":  3772,
+        "actual":  3772,
+        "passed":  true
+    },
+    {
+        "test":  "All stock CLI MCC findings have a matching official API value",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Manual source review: MedicineService.getMedicineById",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "Manual source review: ExportUtil.exportHealthEntriesToCsv",
+        "expected":  6,
+        "actual":  "6",
+        "passed":  true
+    },
+    {
+        "test":  "Manual source review: ExportUtil.exportSportActivitiesToCsv",
+        "expected":  7,
+        "actual":  "7",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Base: row count",
+        "expected":  1,
+        "actual":  1,
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Base: wmc",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Base: cbo",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Base: dit",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Base: rfc",
+        "expected":  3,
+        "actual":  "3",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Worker: row count",
+        "expected":  1,
+        "actual":  1,
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Worker: wmc",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Worker: cbo",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Worker: dit",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Worker: rfc",
+        "expected":  4,
+        "actual":  "4",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Caller: row count",
+        "expected":  1,
+        "actual":  1,
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Caller: wmc",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Caller: cbo",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Caller: dit",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Caller: rfc",
+        "expected":  5,
+        "actual":  "5",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Payload: row count",
+        "expected":  1,
+        "actual":  1,
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Payload: wmc",
+        "expected":  8,
+        "actual":  "8",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Payload: cbo",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Payload: dit",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "metricsprobe.Payload: rfc",
+        "expected":  11,
+        "actual":  "11",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt ping",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt choose",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt call",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt ext",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt scoped",
+        "expected":  3,
+        "actual":  "3",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt nested",
+        "expected":  3,
+        "actual":  "3",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt inner",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt branch",
+        "expected":  0,
+        "actual":  "0",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt lambda",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture detekt linear",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "Fixture anonymous method flagged unsupported (raw zero is not valid CC)",
+        "expected":  "anonymous_object_not_supported_by_detekt",
+        "actual":  "anonymous_object_not_supported_by_detekt",
+        "passed":  true
+    },
+    {
+        "test":  "Stock rule omits the local inner function",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "Stock rule omits anonymous-object branch function",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    },
+    {
+        "test":  "SizeProbe physical LOC includes final empty line",
+        "expected":  5,
+        "actual":  "5",
+        "passed":  true
+    },
+    {
+        "test":  "SizeProbe SLOC excludes blank/comment lines, includes package",
+        "expected":  2,
+        "actual":  "2",
+        "passed":  true
+    },
+    {
+        "test":  "SizeProbe LLOC excludes package/comment",
+        "expected":  1,
+        "actual":  "1",
+        "passed":  true
+    },
+    {
+        "test":  "Production source hashes unchanged during verification",
+        "expected":  0,
+        "actual":  0,
+        "passed":  true
+    }
+]

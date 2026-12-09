@@ -1,0 +1,57 @@
+
+NALOGA 9 – KAZALO DOKAZIL FAZE 3
+
+VELJAVNI PRVOTNI ZAGON
+
+Meritve: faza-2-20261209-195448/
+Analiza GQM: faza-3-20261209-201555/
+
+Glavno poročilo:
+faza-3-20261209-201555/ANALIZA-GQM.txt
+
+Pravila:
+faza-3-20261209-201555/rules.json
+
+Strojni povzetek:
+faza-3-20261209-201555/summary.json
+
+Preverjanje:
+faza-3-20261209-201555/validation.json
+Rezultat: 28 uspešnih preverjanj.
+
+
+SAMOSTOJNO PONOVLJENO PREVERJANJE
+
+Ponovljene meritve:
+faza-2-rocno-preverjanje/
+
+Ponovljena analiza GQM:
+faza-3-rocno-preverjanje/
+
+Tehnična preverjanja: 56/56 uspešnih.
+Preverjanja GQM: 28/28 uspešnih.
+
+Primerjava prvotnih in ponovljenih rezultatov:
+- 4/4 izvozov meritev: ENAKO.
+- 5/5 analiznih tabel: ENAKO.
+
+Ponovljeni rezultati potrjujejo ponovljivost meritev in
+izračunov na nespremenjeni produkcijski kodi.
+
+
+PONOVITEV ANALIZE
+
+Za ponovno izvedbo meritev:
+
+  & .\docs-ZK\naloga-9\dokazila\verify-tools.ps1
+
+Za ponovno izvedbo GQM-analize z izbiro merilnega zagona:
+
+  & .\docs-ZK\naloga-9\dokazila\analyze-phase3.ps1 `
+      -InputName "faza-2-rocno-preverjanje"
+
+Skripti ustvarita novi mapi in ne prepisujeta
+obstoječih rezultatov.
+
+Končno poročilo Naloge 9 je v:
+docs-ZK/naloga-9/README.md

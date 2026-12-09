@@ -1,0 +1,20 @@
+﻿{
+    "source_files":  71,
+    "jvm_classes":  126,
+    "jvm_methods":  1780,
+    "application_jvm_classes":  112,
+    "excluded_generated_classes":  14,
+    "named_source_functions":  238,
+    "stock_cli_function_rows":  237,
+    "implemented_named_functions":  197,
+    "valid_detekt_function_values":  196,
+    "declaration_only":  41,
+    "unsupported_anonymous_methods":  1,
+    "source_accessor_declarations":  1,
+    "synthetic_jvm_methods":  92,
+    "loc":  5982,
+    "sloc":  4816,
+    "lloc":  3772,
+    "all_checks_passed":  true,
+    "final_assessment_performed":  false
+}

@@ -1,0 +1,47 @@
+﻿{
+    "schema_version":  1,
+    "date":  "2026-12-09",
+    "source_run":  "faza-2-20261209-195448",
+    "quality_characteristic":  "Zanesljivost",
+    "interpretation":  "Posredni kazalniki strukturnega tveganja za napake; ne obnovljivost M2",
+    "rules_source":  "Navodilo uporabnika za FAZO 3; profesorjev PDF ni dostopen in ni bil neodvisno preverjen",
+    "professor_pdf":  "40_ZK_MetrikeGQM objava1.pdf",
+    "pdf_available":  false,
+    "mcc":  [
+                {
+                    "min":  1,
+                    "risk":  "nizko",
+                    "max":  10
+                },
+                {
+                    "min":  11,
+                    "risk":  "zmerno",
+                    "max":  20
+                },
+                {
+                    "min":  21,
+                    "risk":  "visoko",
+                    "max":  50
+                },
+                {
+                    "min":  51,
+                    "risk":  "zelo visoko",
+                    "max":  null
+                }
+            ],
+    "mcc_applicability":  "Orientacijski prenos McCabejevih meja na detekt 1.23.8; samo status measured in has_body=true",
+    "ck_strict_upper_bounds":  {
+                                   "wmc":  15,
+                                   "cbo":  10,
+                                   "dit":  5,
+                                   "rfc":  10
+                               },
+    "ck_application":  "Le primerjava z orientacijami iz uporabnikovega prepisa strani 60; brez štiristopenjske ravni tveganja in brez potrjene ekvivalence definicij",
+    "equality_rule":  "Vrednost enaka zgornji meji ne izpolnjuje priporočila s strogim operatorjem \u003c; ni nujno večja od meje",
+    "lcom":  "Uporabnik navaja \u003c3; ni vključena v ta GQM in ni na novo klasificirana",
+    "class_sloc":  "N/A: FAZA 2 vsebuje SLOC datoteke, ne razreda. file_sloc je samo kontekst in se ne sešteva po razredih.",
+    "class_mcc_sum":  "Vsota samo veljavnih MCC neposredno povezanih imenovanih funkcij; ni CKJM WMC in nima svoje lestvice tveganja",
+    "missing":  "JSON null / CSV prazno; prikaz N/A. Surove ničle in vrednosti deklaracij brez telesa se ne razvrščajo.",
+    "excluded":  "Testi, Flutter, zunanje knjižnice kot merilni cilji in 14 generiranih JVM-razredov",
+    "timing":  "Meje podane pred tem razvrščanjem obstoječih meritev; niso bile izbrane ali spremenjene po porazdelitvi."
+}

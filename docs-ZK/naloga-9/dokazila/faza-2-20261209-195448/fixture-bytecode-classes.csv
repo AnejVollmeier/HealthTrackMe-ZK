@@ -1,0 +1,11 @@
+class,source_file,major,synthetic,interface,enum,method_count
+"metricsprobe.Base","MetricProbe.kt","67","false","false","false","2"
+"metricsprobe.Caller","MetricProbe.kt","67","false","false","false","2"
+"metricsprobe.Holder$Companion","MetricProbe.kt","67","false","false","false","3"
+"metricsprobe.Holder","MetricProbe.kt","67","false","false","false","3"
+"metricsprobe.MetricProbeKt$anonymous$1","MetricProbe.kt","67","false","false","false","2"
+"metricsprobe.MetricProbeKt","MetricProbe.kt","67","false","false","false","6"
+"metricsprobe.Payload","MetricProbe.kt","67","false","false","false","8"
+"metricsprobe.Singleton","MetricProbe.kt","67","false","false","false","3"
+"metricsprobe.SizeProbeKt","SizeProbe.kt","67","false","false","false","1"
+"metricsprobe.Worker","MetricProbe.kt","67","false","false","false","2"

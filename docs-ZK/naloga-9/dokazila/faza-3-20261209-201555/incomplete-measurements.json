@@ -1,0 +1,1202 @@
+﻿[
+    {
+        "file":  "com/healthwithme/api/config/JwtAuthFilter.kt",
+        "owner":  "JwtAuthFilter",
+        "name":  "JwtAuthFilter",
+        "line":  19,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/config/SecurityConfig.kt",
+        "owner":  "SecurityConfig.\u003clocal:webMvcConfigurer\u003e.\u003canonymous\u003e",
+        "name":  "addCorsMappings",
+        "line":  39,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Detekt ne podpira MCC te metode v anonimnem objektu"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/AuthController.kt",
+        "owner":  "AuthController",
+        "name":  "AuthController",
+        "line":  24,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/DetectiveController.kt",
+        "owner":  "DetectiveController",
+        "name":  "DetectiveController",
+        "line":  13,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/ExportController.kt",
+        "owner":  "ExportController",
+        "name":  "ExportController",
+        "line":  19,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/FriendshipController.kt",
+        "owner":  "FriendshipController",
+        "name":  "FriendshipController",
+        "line":  18,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/HealthAlertController.kt",
+        "owner":  "HealthAlertController",
+        "name":  "HealthAlertController",
+        "line":  12,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/HealthEntryController.kt",
+        "owner":  "HealthEntryController",
+        "name":  "HealthEntryController",
+        "line":  14,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/HealthShieldController.kt",
+        "owner":  "HealthShieldController",
+        "name":  "HealthShieldController",
+        "line":  11,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/MedicineController.kt",
+        "owner":  "MedicineController",
+        "name":  "MedicineController",
+        "line":  17,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/SportActivityController.kt",
+        "owner":  "SportActivityController",
+        "name":  "SportActivityController",
+        "line":  13,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/UserController.kt",
+        "owner":  "UserController",
+        "name":  "UserController",
+        "line":  18,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/WearableDeviceController.kt",
+        "owner":  "WearableDeviceController",
+        "name":  "WearableDeviceController",
+        "line":  13,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AdherenceResponse.kt",
+        "owner":  "AdherenceDailyPoint",
+        "name":  "AdherenceDailyPoint",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AdherenceResponse.kt",
+        "owner":  "AdherenceResponse",
+        "name":  "AdherenceResponse",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AlertAndActivityDto.kt",
+        "owner":  "HealthAlertDto",
+        "name":  "HealthAlertDto",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AlertAndActivityDto.kt",
+        "owner":  "SportActivityDto",
+        "name":  "SportActivityDto",
+        "line":  15,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AlertAndActivityDto.kt",
+        "owner":  "CreateSportActivityRequest",
+        "name":  "CreateSportActivityRequest",
+        "line":  29,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AlertAndActivityDto.kt",
+        "owner":  "ApiResponse",
+        "name":  "ApiResponse",
+        "line":  41,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AlertAndActivityDto.kt",
+        "owner":  "PagedResponse",
+        "name":  "PagedResponse",
+        "line":  48,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/DetectiveInsightDto.kt",
+        "owner":  "DetectiveInsightDto",
+        "name":  "DetectiveInsightDto",
+        "line":  5,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/DetectiveInsightDto.kt",
+        "owner":  "DetectiveInsightRequest",
+        "name":  "DetectiveInsightRequest",
+        "line":  17,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/DetectiveInsightDto.kt",
+        "owner":  "HealthCorrelation",
+        "name":  "HealthCorrelation",
+        "line":  22,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/DetectiveInsightDto.kt",
+        "owner":  "HealthPattern",
+        "name":  "HealthPattern",
+        "line":  30,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/DoseRequest.kt",
+        "owner":  "DoseRequest",
+        "name":  "DoseRequest",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/FriendDtos.kt",
+        "owner":  "SendFriendRequestDto",
+        "name":  "SendFriendRequestDto",
+        "line":  4,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/FriendDtos.kt",
+        "owner":  "FriendDto",
+        "name":  "FriendDto",
+        "line":  12,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/FriendDtos.kt",
+        "owner":  "LeaderboardEntryDto",
+        "name":  "LeaderboardEntryDto",
+        "line":  23,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthEntryDto.kt",
+        "owner":  "HealthEntryDto",
+        "name":  "HealthEntryDto",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthEntryDto.kt",
+        "owner":  "CreateHealthEntryRequest",
+        "name":  "CreateHealthEntryRequest",
+        "line":  34,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthEntryDto.kt",
+        "owner":  "UpdateHealthEntryRequest",
+        "name":  "UpdateHealthEntryRequest",
+        "line":  62,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthEntryDto.kt",
+        "owner":  "HealthEntryFilterRequest",
+        "name":  "HealthEntryFilterRequest",
+        "line":  89,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthEntryDto.kt",
+        "owner":  "SyncVitalsRequest",
+        "name":  "SyncVitalsRequest",
+        "line":  100,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthShieldDto.kt",
+        "owner":  "HealthShieldResponseDto",
+        "name":  "HealthShieldResponseDto",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthShieldDto.kt",
+        "owner":  "HealthShieldDailyBreakdownDto",
+        "name":  "HealthShieldDailyBreakdownDto",
+        "line":  18,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/MedicineDto.kt",
+        "owner":  "MedicineDto",
+        "name":  "MedicineDto",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/MedicineDto.kt",
+        "owner":  "CreateMedicineRequest",
+        "name":  "CreateMedicineRequest",
+        "line":  17,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/MedicineDto.kt",
+        "owner":  "UpdateMedicineRequest",
+        "name":  "UpdateMedicineRequest",
+        "line":  28,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/UserDto.kt",
+        "owner":  "UserDto",
+        "name":  "UserDto",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/UserDto.kt",
+        "owner":  "CreateUserRequest",
+        "name":  "CreateUserRequest",
+        "line":  31,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/UserDto.kt",
+        "owner":  "LoginRequest",
+        "name":  "LoginRequest",
+        "line":  42,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/UserDto.kt",
+        "owner":  "GoogleLoginRequest",
+        "name":  "GoogleLoginRequest",
+        "line":  47,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/UserDto.kt",
+        "owner":  "AuthResponse",
+        "name":  "AuthResponse",
+        "line":  52,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/UserDto.kt",
+        "owner":  "UpdateUserRequest",
+        "name":  "UpdateUserRequest",
+        "line":  57,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/UserDto.kt",
+        "owner":  "ChangePasswordRequest",
+        "name":  "ChangePasswordRequest",
+        "line":  84,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/VitalPointDto.kt",
+        "owner":  "VitalPointDto",
+        "name":  "VitalPointDto",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/WearableDeviceDto.kt",
+        "owner":  "WearableDeviceDto",
+        "name":  "WearableDeviceDto",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/WearableDeviceDto.kt",
+        "owner":  "CreateWearableDeviceRequest",
+        "name":  "CreateWearableDeviceRequest",
+        "line":  14,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/WearableDeviceDto.kt",
+        "owner":  "UpdateWearableDeviceRequest",
+        "name":  "UpdateWearableDeviceRequest",
+        "line":  20,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/WearableDeviceDto.kt",
+        "owner":  "SyncWearableDataRequest",
+        "name":  "SyncWearableDataRequest",
+        "line":  25,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/ActivityLog.kt",
+        "owner":  "ActivityLog",
+        "name":  "ActivityLog",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/DetectiveInsight.kt",
+        "owner":  "DetectiveInsight",
+        "name":  "DetectiveInsight",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/DoseLog.kt",
+        "owner":  "DoseLog",
+        "name":  "DoseLog",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/Friendship.kt",
+        "owner":  "Friendship",
+        "name":  "Friendship",
+        "line":  14,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/HealthAlert.kt",
+        "owner":  "HealthAlert",
+        "name":  "HealthAlert",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/HealthEntry.kt",
+        "owner":  "HealthEntry",
+        "name":  "HealthEntry",
+        "line":  12,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/HealthShieldDailyPoints.kt",
+        "owner":  "HealthShieldDailyPoints",
+        "name":  "HealthShieldDailyPoints",
+        "line":  12,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/HealthShieldStatus.kt",
+        "owner":  "HealthShieldStatus",
+        "name":  "HealthShieldStatus",
+        "line":  9,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/Medicine.kt",
+        "owner":  "Medicine",
+        "name":  "Medicine",
+        "line":  9,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/SleepRecord.kt",
+        "owner":  "SleepRecord",
+        "name":  "SleepRecord",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/SportActivity.kt",
+        "owner":  "SportActivity",
+        "name":  "SportActivity",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/User.kt",
+        "owner":  "User",
+        "name":  "User",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/model/WearableDevice.kt",
+        "owner":  "WearableDevice",
+        "name":  "WearableDevice",
+        "line":  8,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/ActivityLogRepository.kt",
+        "owner":  "ActivityLogRepository",
+        "name":  "findByUserIdOrderByActivityDateDesc",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/ActivityLogRepository.kt",
+        "owner":  "ActivityLogRepository",
+        "name":  "findByUserIdAndActivityDate",
+        "line":  11,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DetectiveInsightRepository.kt",
+        "owner":  "DetectiveInsightRepository",
+        "name":  "findByUserIdOrderByGeneratedAtDesc",
+        "line":  11,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DetectiveInsightRepository.kt",
+        "owner":  "DetectiveInsightRepository",
+        "name":  "findByUserIdAndTimeRangeOrderByGeneratedAtDesc",
+        "line":  12,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DetectiveInsightRepository.kt",
+        "owner":  "DetectiveInsightRepository",
+        "name":  "findFirstByUserIdAndTimeRangeOrderByGeneratedAtDesc",
+        "line":  13,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DetectiveInsightRepository.kt",
+        "owner":  "DetectiveInsightRepository",
+        "name":  "findByUserIdAndGeneratedAtAfterOrderByGeneratedAtDesc",
+        "line":  14,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DoseLogRepository.kt",
+        "owner":  "DoseLogRepository",
+        "name":  "findByMedicineIdOrderByScheduledTimeDesc",
+        "line":  13,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DoseLogRepository.kt",
+        "owner":  "DoseLogRepository",
+        "name":  "findByMedicineId",
+        "line":  14,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DoseLogRepository.kt",
+        "owner":  "DoseLogRepository",
+        "name":  "findByMedicineIdAndStatusBetween",
+        "line":  21,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/FriendshipRepository.kt",
+        "owner":  "FriendshipRepository",
+        "name":  "findByRequesterIdAndAddresseeId",
+        "line":  12,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/FriendshipRepository.kt",
+        "owner":  "FriendshipRepository",
+        "name":  "findByAddresseeIdAndStatus",
+        "line":  14,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/FriendshipRepository.kt",
+        "owner":  "FriendshipRepository",
+        "name":  "findByRequesterIdAndStatus",
+        "line":  16,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/FriendshipRepository.kt",
+        "owner":  "FriendshipRepository",
+        "name":  "findForUserWithStatus",
+        "line":  26,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/FriendshipRepository.kt",
+        "owner":  "FriendshipRepository",
+        "name":  "deleteAllForUser",
+        "line":  38,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthAlertRepository.kt",
+        "owner":  "HealthAlertRepository",
+        "name":  "findByUserId",
+        "line":  9,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthAlertRepository.kt",
+        "owner":  "HealthAlertRepository",
+        "name":  "findByUserIdOrderByCreatedAtDesc",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthAlertRepository.kt",
+        "owner":  "HealthAlertRepository",
+        "name":  "findByUserIdAndIsRead",
+        "line":  11,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthEntryRepository.kt",
+        "owner":  "HealthEntryRepository",
+        "name":  "findByUserId",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthEntryRepository.kt",
+        "owner":  "HealthEntryRepository",
+        "name":  "findByUserIdOrderByEntryDateDesc",
+        "line":  11,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthEntryRepository.kt",
+        "owner":  "HealthEntryRepository",
+        "name":  "findByUserIdAndEntryDate",
+        "line":  12,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthEntryRepository.kt",
+        "owner":  "HealthEntryRepository",
+        "name":  "findByUserIdAndEntryDateOrderByCreatedAtDesc",
+        "line":  13,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthEntryRepository.kt",
+        "owner":  "HealthEntryRepository",
+        "name":  "findByUserIdAndEntryDateBetween",
+        "line":  14,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthShieldDailyPointsRepository.kt",
+        "owner":  "HealthShieldDailyPointsRepository",
+        "name":  "findByUserIdAndCalculationDate",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthShieldStatusRepository.kt",
+        "owner":  "HealthShieldStatusRepository",
+        "name":  "findByUserId",
+        "line":  9,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/MedicineRepository.kt",
+        "owner":  "MedicineRepository",
+        "name":  "findByUserId",
+        "line":  9,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/MedicineRepository.kt",
+        "owner":  "MedicineRepository",
+        "name":  "findByUserIdAndIsActive",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/SleepRecordRepository.kt",
+        "owner":  "SleepRecordRepository",
+        "name":  "findByUserIdOrderBySleepDateDesc",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/SleepRecordRepository.kt",
+        "owner":  "SleepRecordRepository",
+        "name":  "findByUserIdAndSleepDate",
+        "line":  11,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/SportActivityRepository.kt",
+        "owner":  "SportActivityRepository",
+        "name":  "findByUserId",
+        "line":  9,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/SportActivityRepository.kt",
+        "owner":  "SportActivityRepository",
+        "name":  "findByUserIdOrderByActivityDateDesc",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/SportActivityRepository.kt",
+        "owner":  "SportActivityRepository",
+        "name":  "findByUserIdAndActivityDateBetween",
+        "line":  11,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/SportActivityRepository.kt",
+        "owner":  "SportActivityRepository",
+        "name":  "findByUserIdAndActivityTypeAndActivityDate",
+        "line":  14,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/UserRepository.kt",
+        "owner":  "UserRepository",
+        "name":  "findByEmail",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/UserRepository.kt",
+        "owner":  "UserRepository",
+        "name":  "findByGoogleSub",
+        "line":  11,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/UserRepository.kt",
+        "owner":  "UserRepository",
+        "name":  "existsByEmail",
+        "line":  12,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/UserRepository.kt",
+        "owner":  "UserRepository",
+        "name":  "findAllByIsActiveTrue",
+        "line":  13,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/UserRepository.kt",
+        "owner":  "UserRepository",
+        "name":  "findByWeeklyReportEnabledTrueAndIsActiveTrue",
+        "line":  14,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/WearableDeviceRepository.kt",
+        "owner":  "WearableDeviceRepository",
+        "name":  "findByUserId",
+        "line":  9,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/WearableDeviceRepository.kt",
+        "owner":  "WearableDeviceRepository",
+        "name":  "findByUserIdAndIsActive",
+        "line":  10,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/WearableDeviceRepository.kt",
+        "owner":  "WearableDeviceRepository",
+        "name":  "findByDeviceId",
+        "line":  11,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/service/EmailService.kt",
+        "owner":  "EmailService",
+        "name":  "EmailService",
+        "line":  26,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/EmailService.kt",
+        "owner":  "EmailService",
+        "name":  "isConfigured (getter)",
+        "line":  50,
+        "kind":  "accessor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/FriendshipService.kt",
+        "owner":  "FriendshipService",
+        "name":  "FriendshipService",
+        "line":  20,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/GoogleIdTokenVerifierService.kt",
+        "owner":  "GoogleIdTokenVerifierService",
+        "name":  "GoogleIdTokenVerifierService",
+        "line":  12,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/GoogleTokenVerifier.kt",
+        "owner":  "GoogleUserInfo",
+        "name":  "GoogleUserInfo",
+        "line":  3,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/GoogleTokenVerifier.kt",
+        "owner":  "GoogleTokenVerifier",
+        "name":  "verify",
+        "line":  13,
+        "kind":  "named_function",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Deklaracija brez telesa; MCC izvedbe N/A"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthAlertService.kt",
+        "owner":  "HealthAlertService",
+        "name":  "HealthAlertService",
+        "line":  13,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthAnalysisService.kt",
+        "owner":  "HealthAnalysisService",
+        "name":  "HealthAnalysisService",
+        "line":  9,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthDetectiveService.kt",
+        "owner":  "HealthDetectiveService",
+        "name":  "HealthDetectiveService",
+        "line":  22,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthEntryService.kt",
+        "owner":  "HealthEntryService",
+        "name":  "HealthEntryService",
+        "line":  17,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthShieldService.kt",
+        "owner":  "HealthShieldService",
+        "name":  "HealthShieldService",
+        "line":  14,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/JwtService.kt",
+        "owner":  "JwtService",
+        "name":  "JwtService",
+        "line":  16,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/MedicineService.kt",
+        "owner":  "MedicineService",
+        "name":  "MedicineService",
+        "line":  18,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/SportActivityService.kt",
+        "owner":  "SportActivityService",
+        "name":  "SportActivityService",
+        "line":  12,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/UserService.kt",
+        "owner":  "UserService",
+        "name":  "UserService",
+        "line":  20,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/WearableDeviceService.kt",
+        "owner":  "WearableDeviceService",
+        "name":  "WearableDeviceService",
+        "line":  14,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    },
+    {
+        "file":  "com/healthwithme/api/service/WeeklyReportService.kt",
+        "owner":  "WeeklyReportService",
+        "name":  "WeeklyReportService",
+        "line":  15,
+        "kind":  "constructor",
+        "mcc":  null,
+        "risk":  "N/A",
+        "reason":  "Ni pokrito z izvozom MCC imenovanih funkcij; CKJM JVM-CC ni enakovreden nadomestek"
+    }
+]

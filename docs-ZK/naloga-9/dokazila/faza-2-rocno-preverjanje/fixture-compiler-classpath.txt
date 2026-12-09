@@ -1,0 +1,9 @@
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\annotations\13.0\annotations-13.0.jar
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\annotations\23.0.0\annotations-23.0.0.jar
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\intellij\deps\trove4j\1.0.20200330\trove4j-1.0.20200330.jar
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\kotlin\kotlin-compiler\2.1.21\kotlin-compiler-2.1.21.jar
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\kotlin\kotlin-reflect\1.6.10\kotlin-reflect-1.6.10.jar
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\kotlin\kotlin-reflect\2.1.21\kotlin-reflect-2.1.21.jar
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\kotlin\kotlin-script-runtime\2.1.21\kotlin-script-runtime-2.1.21.jar
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\kotlin\kotlin-stdlib\2.1.21\kotlin-stdlib-2.1.21.jar
+C:\Anej\FERI\3.letnik\1.semester\ZK\HealthTrackMe-ZK\HealthTrackMe-ZK\docs-ZK\naloga-9\dokazila\_tools\m2-repository\org\jetbrains\kotlinx\kotlinx-coroutines-core-jvm\1.8.0\kotlinx-coroutines-core-jvm-1.8.0.jar

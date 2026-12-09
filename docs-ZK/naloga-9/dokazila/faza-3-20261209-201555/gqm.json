@@ -1,0 +1,52 @@
+﻿{
+    "characteristic":  "Zanesljivost",
+    "goal":  {
+                 "predmet":  "Produkcijska Kotlin koda Spring Boot API-ja HealthTrackMe-ZK",
+                 "tezava":  "Zahtevnost kode in tveganje napak ob spremembah",
+                 "zorni_kot":  "Razvijalec in presojevalec kakovosti",
+                 "namen":  "Oceniti strukturne dejavnike tveganja za napake"
+             },
+    "questions":  [
+                      {
+                          "validity":  "Da, za 196 veljavnih vrednosti imenovanih funkcij s telesom",
+                          "limitations":  "Anonimna metoda, accessor in konstruktorji niso v celoti pokriti; deklaracije brez telesa N/A",
+                          "metrics":  [
+                                          "MCC_detekt"
+                                      ],
+                          "id":  "V1",
+                          "question":  "Katere metode imajo največjo ciklomatično kompleksnost?"
+                      },
+                      {
+                          "validity":  "Delno: SLOC je na voljo po datotekah, WMC šteje JVM-metode, MCC agregacija pokriva le veljavne neposredno preslikane funkcije",
+                          "limitations":  "Natančen class_SLOC manjka; generirane metode povečajo WMC; vrstnih redov obsega in zahtevnosti ne enačimo",
+                          "metrics":  [
+                                          "file_SLOC",
+                                          "WMC_CKJM",
+                                          "sum_valid_mcc",
+                                          "max_valid_mcc"
+                                      ],
+                          "id":  "V2",
+                          "question":  "Kateri razredi imajo največji obseg in največjo zahtevnost metod?"
+                      },
+                      {
+                          "validity":  "CBO neposredno opisuje izbrano različico sklopljenosti; RFC dopolni sliko z odzivnim naborom, ni čista metrika sklopljenosti",
+                          "limitations":  "JVM generiranje, knjižnične reference, izbrani vhodni obseg, neposredni klici brez tranzitivnosti",
+                          "metrics":  [
+                                          "CBO_CKJM",
+                                          "RFC_CKJM"
+                                      ],
+                          "id":  "V3",
+                          "question":  "Kateri razredi so najbolj sklopljeni z drugimi razredi?"
+                      },
+                      {
+                          "validity":  "Da, za JVM verigo nadrazredov z zunanjimi nadrazredi",
+                          "limitations":  "Ne meri globine hierarhije vmesnikov, proxyjev ali verjetnosti napak; enum ima privzeto verigo do Enum/Object",
+                          "metrics":  [
+                                          "DIT_CKJM"
+                                      ],
+                          "id":  "V4",
+                          "question":  "Kateri razredi imajo najglobljo hierarhijo dedovanja?"
+                      }
+                  ],
+    "scope_note":  "112 aplikacijskih JVM-razredov ni število izvornih Kotlin razredov; podatkovni razredi se interpretirajo ločeno."
+}

@@ -1,0 +1,26 @@
+﻿[
+    {
+        "risk":  "nizko",
+        "count":  187,
+        "denominator":  196,
+        "percent":  95.4082
+    },
+    {
+        "risk":  "zmerno",
+        "count":  5,
+        "denominator":  196,
+        "percent":  2.551
+    },
+    {
+        "risk":  "visoko",
+        "count":  4,
+        "denominator":  196,
+        "percent":  2.0408
+    },
+    {
+        "risk":  "zelo visoko",
+        "count":  0,
+        "denominator":  196,
+        "percent":  0
+    }
+]

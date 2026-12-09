@@ -1,0 +1,16 @@
+# Acquisition configuration, NOT quality/risk thresholds.
+# threshold=0 requests every function visited by the stock rule, including MCC=0.
+# Risk thresholds must be specified separately before the final assessment.
+build:
+  maxIssues: 1000000
+config:
+  validation: true
+complexity:
+  active: true
+  CyclomaticComplexMethod:
+    active: true
+    threshold: 0
+    ignoreSingleWhenExpression: false
+    ignoreSimpleWhenEntries: false
+    ignoreNestingFunctions: false
+    nestingFunctions: ['also', 'apply', 'forEach', 'isNotNull', 'ifNull', 'let', 'run', 'use', 'with']

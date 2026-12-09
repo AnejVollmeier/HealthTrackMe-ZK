@@ -1,0 +1,11 @@
+file,kind,owner,name,line
+"MetricProbe.kt","class_or_object","","Base","3"
+"MetricProbe.kt","class_or_object","","Worker","7"
+"MetricProbe.kt","class_or_object","","Caller","13"
+"MetricProbe.kt","class_or_object","","Payload","17"
+"MetricProbe.kt","constructor","Payload","Payload","17"
+"MetricProbe.kt","class_or_object","","Singleton","19"
+"MetricProbe.kt","class_or_object","","Holder","23"
+"MetricProbe.kt","class_or_object","Holder","Companion","24"
+"MetricProbe.kt","accessor","Holder","","28"
+"MetricProbe.kt","class_or_object","<local:anonymous>","null","40"

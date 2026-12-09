@@ -1,0 +1,92 @@
+﻿[
+    {
+        "file":  "com/healthwithme/api/service/HealthDetectiveService.kt",
+        "loc":  843,
+        "sloc":  645,
+        "lloc":  537,
+        "named_functions":  23,
+        "valid_mcc":  23,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/service/UserService.kt",
+        "loc":  322,
+        "sloc":  284,
+        "lloc":  232,
+        "named_functions":  15,
+        "valid_mcc":  15,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthEntryService.kt",
+        "loc":  261,
+        "sloc":  223,
+        "lloc":  190,
+        "named_functions":  9,
+        "valid_mcc":  9,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthShieldService.kt",
+        "loc":  267,
+        "sloc":  220,
+        "lloc":  175,
+        "named_functions":  7,
+        "valid_mcc":  7,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/service/MedicineService.kt",
+        "loc":  208,
+        "sloc":  168,
+        "lloc":  134,
+        "named_functions":  10,
+        "valid_mcc":  10,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/service/FriendshipService.kt",
+        "loc":  182,
+        "sloc":  154,
+        "lloc":  118,
+        "named_functions":  11,
+        "valid_mcc":  11,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/controller/MedicineController.kt",
+        "loc":  172,
+        "sloc":  151,
+        "lloc":  113,
+        "named_functions":  9,
+        "valid_mcc":  9,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/controller/UserController.kt",
+        "loc":  156,
+        "sloc":  143,
+        "lloc":  101,
+        "named_functions":  9,
+        "valid_mcc":  9,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/service/SportActivityService.kt",
+        "loc":  168,
+        "sloc":  127,
+        "lloc":  100,
+        "named_functions":  10,
+        "valid_mcc":  10,
+        "na_named_functions":  0
+    },
+    {
+        "file":  "com/healthwithme/api/controller/ExportController.kt",
+        "loc":  155,
+        "sloc":  126,
+        "lloc":  93,
+        "named_functions":  5,
+        "valid_mcc":  5,
+        "na_named_functions":  0
+    }
+]

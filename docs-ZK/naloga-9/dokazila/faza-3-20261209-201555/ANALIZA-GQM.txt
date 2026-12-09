@@ -1,0 +1,303 @@
+NALOGA 9 – FAZA 3: GQM IN ANALIZA OBSTOJEČIH REZULTATOV
+Datum: 9. 12. 2026 (Europe/Ljubljana)
+Status: analiza Faze 3; ni končni README Naloge 9.
+
+1. IZVOR, OBSEG IN PREVERJANJE
+
+Edini merilni vir je ../faza-2-20261209-195448/:
+CKJM-extended 2.11 in detekt 1.23.8, revizija
+5b6545165794572b9171e65cb33c4611c2c77d98.
+Definicije in tehnične omejitve so povzete po ../TEHNICNO-PREVERJANJE.txt.
+Nova statična analiza, prevajanje ali izvajanje aplikacije ni bilo izvedeno.
+
+Obseg: 71 lastnih produkcijskih Kotlin datotek v apps/api/src/main/kotlin.
+Izključeni so testi, Flutter, generirane izvorne datoteke in zunanje knjižnice
+kot merilni cilji. Knjižnice so pri CKJM uporabljene za razreševanje odvisnosti.
+Za to analizo so uporabljeni ckjm-own-classes.csv in pripadajoči izpisi,
+ne diagnostični rezultati vseh 126 prevedenih razredov.
+Po izključitvi 14 generiranih JVM-razredov ostane 112 aplikacijskih JVM-razredov
+in 1751 JVM-metod. Generirane metode znotraj teh razredov ostanejo vključene.
+112 ni število izvornih Kotlin razredov; vključeni so tudi vmesniki, enum,
+anonimni objekti, companion object in JVM-razred vrhnje funkcije.
+
+analyze-phase3.ps1 agregira obstoječe podatke in jih razvrsti po pravilih
+rules.json. Ne implementira nove definicije programske metrike.
+28 preverjanj potrjuje mejne primere razvrščanja, ohranitev števil in vrednosti,
+preslikave ter nespremenjenost izvornih dokazil in produkcijske kode.
+Manifest protected-input-manifest.csv/json zajema izvorna dokazila Faze 2,
+tehnično poročilo in datoteke Naloge 7 in Naloge 8.
+
+2. KONČNI GQM
+
+Karakteristika iz Naloge 7: Zanesljivost.
+Namen: oceniti strukturne dejavnike tveganja za napake.
+Težava: zahtevnost kode in tveganje napak ob spremembah.
+Predmet: produkcijska Kotlin koda Spring Boot API-ja HealthTrackMe-ZK.
+Zorni kot: razvijalec in presojevalec kakovosti.
+
+Cilj: analizirati produkcijsko Kotlin kodo Spring Boot API-ja HealthTrackMe-ZK
+z namenom ocene strukturnih dejavnikov tveganja za napake, povezanih z
+zahtevnostjo kode in njenim spreminjanjem, z vidika razvijalca in presojevalca
+kakovosti. To je posredna presoja dejavnikov zanesljivosti, ne meritev obnovljivosti.
+
+V1: Katere metode imajo največjo ciklomatično kompleksnost?
+Metrika: MCC po detektu. Metrika neposredno omogoča razvrstitev podprtih metod
+po tej različici kompleksnosti. Odgovor velja za 196 veljavnih vrednosti.
+Ne pokriva vseh konstruktorjev, accessorjev ali metode v anonimnem objektu.
+
+V2: Kateri razredi imajo največji obseg in največjo zahtevnost metod?
+Metrike: SLOC, CKJM WMC in dodatna vsota/maksimum veljavnih MCC po razredu.
+Veljavnost odgovora je delna: izmerjen je SLOC datoteke, ne razreda.
+CKJM WMC šteje deklarirane JVM-metode z utežjo 1 in ni vsota MCC.
+Agregacija MCC opisuje izrecno napisane, podprte in neposredno preslikane
+imenovane funkcije; ne vključuje accessorjev, konstruktorjev, drugih razredov
+ali generiranih metod. Ni popolna zahtevnost razreda ali klicnega grafa.
+Višji obseg in več metod sama po sebi ne pomenita slabe zasnove ali napake.
+
+V3: Kateri razredi so najbolj sklopljeni z drugimi razredi?
+Metriki: CKJM CBO in RFC. CBO neposredno odgovarja na vprašanje o njegovi
+izbrani različici sklopljenosti. RFC dopolni sliko z odzivnim naborom metod;
+ni čista metrika sklopljenosti, saj vključuje tudi lastne metode.
+Omejitve: prevajalsko dodane povezave, izbris generičnih tipov, knjižnične
+reference, omejen nabor vhodnih povezav in neposredni klici brez tranzitivnosti.
+
+V4: Kateri razredi imajo najglobljo hierarhijo dedovanja?
+Metrika: CKJM DIT. Neposredno odgovori za verigo JVM-nadrazredov,
+vključno z zunanjimi nadrazredi. Ne meri hierarhije vmesnikov, runtime
+proxyjev ali vseh oblik ponovne uporabe kode. Plitvo dedovanje ni dokaz zanesljivosti.
+
+3. DEFINICIJE IN PRAVILA RAZVRŠČANJA
+
+Uporabljene definicije ostanejo enake kot v Fazi 2:
+- WMC_CKJM = število deklariranih JVM-metod, vsaka z utežjo 1;
+  vključuje konstruktorje, getterje/setterje in Kotlinove generirane metode.
+- CBO_CKJM = velikost unije zaznanih vhodnih in izhodnih povezav do drugih
+  razredov, vključno z dedovanjem; privzeti filter izloči določene JDK pakete,
+  ne pa Kotlin, Jakarta in drugih knjižnic. Ni CBO_app iz osnutka Faze 1.
+- RFC_CKJM = velikost unije lastnih in neposredno zaznanih klicanih metod;
+  identiteta vključuje lastnika, ime in tipe argumentov, ne povratnega tipa.
+  Gre za neposredni, ne tranzitivni odzivni nabor.
+- DIT_CKJM = število nadrazredov do Object; neposredni potomec ima DIT 1.
+- LOC_detekt = število LF + 1 v datoteki; vključuje prazne in komentarne vrstice.
+- SLOC_detekt = število nepraznih obrezanih vrstic, ki se ne začnejo z
+  //, /*, */ ali *. To je hevristika, občutljiva na komentarje in večvrstične nize.
+- MCC_detekt uporablja nespremenjeni algoritem 1.23.8: osnovni prispevek
+  imenovane funkcije ter prispevke if, zank, break/continue, catch, &&, ||,
+  ?:, vej when (tudi else) in izbranih funkcij s priloženo lambdo.
+  Lambda telesa so obiskana, safe call ?. sam ne prispeva točke.
+- LLOC ostaja dopolnilni detektov podatek, ne osnova presoje tveganja.
+
+MCC: 1–10 nizko; 11–20 zmerno; 21–50 visoko; nad 50 zelo visoko.
+Te meje so podane v uporabnikovem navodilu za Fazo 3 kot profesorjeve
+orientacije. Na detektovo različico MCC so prenesene orientacijsko.
+Ne predstavljajo Kotlin-specifične, empirično potrjene verjetnosti napake.
+
+Profesorjev 40_ZK_MetrikeGQM objava1.pdf v repozitoriju in razpoložljivih
+priponkah ni dostopen. Navedb s strani 57–61 nisem neodvisno preveril.
+Orientacije s strani 60 so uporabljene iz uporabnikovega prepisa:
+WMC/WMPC <15, CBO <10, RFC <10, DIT <5; naveden je tudi LCOM <3.
+LCOM ni del tega GQM in ni na novo klasificiran.
+Številčne tabele s strani 61 ne rekonstruiram.
+
+Za CK so prikazane vrednosti ter primerjava s strogim priporočilom <.
+Pri WMC=15 ali RFC=10 priporočilo ni izpolnjeno, čeprav vrednost ni večja
+od same mejne številke. Izvozi zato ločujejo below, equal, above in not_below.
+Neizpolnjevanje orientacije ni potrjena neustreznost ali raven tveganja.
+Štiristopenjska klasifikacija CK, SLOC in agregirane vsote MCC ni določena.
+Vsote MCC=124 zato ne uvrstimo med zelo visoko tvegane metode: ni metoda.
+
+4. REZULTATI OBSEGA
+
+Datoteke: 71. LOC: 5982. SLOC: 4816. LLOC: 3772.
+Seštevanje je izvedeno enkrat po izvornih datotekah, ne po JVM-razredih.
+
+Največje datoteke po SLOC:
+  HealthDetectiveService.kt: 645 (LOC 843)
+  UserService.kt:            284 (LOC 322)
+  HealthEntryService.kt:     223 (LOC 261)
+  HealthShieldService.kt:    220 (LOC 267)
+  MedicineService.kt:        168 (LOC 208)
+  FriendshipService.kt:      154 (LOC 182)
+  MedicineController.kt:     151 (LOC 172)
+
+To so SLOC celotnih datotek z njihovimi deklaracijami in importi. Datoteka
+lahko vsebuje več razredov, enum ali companion object. classes.csv/json
+zato vsebuje file_sloc kot kontekst, class_sloc pa null/N/A.
+Ponavljajočih file_sloc v tabeli razredov se ne sme seštevati.
+
+5. ODGOVOR V1 – METODE IN TVEGANJE
+
+Med 196 veljavno ocenjenimi funkcijami:
+  Nizko (1–10):       187 / 196 = 95,41 %
+  Zmerno (11–20):       5 / 196 =  2,55 %
+  Visoko (21–50):       4 / 196 =  2,04 %
+  Zelo visoko (>50):    0 / 196 =  0,00 %
+Minimum 1, maksimum 35, mediana 2, povprečje 3,7092.
+Vsota 727 opisuje samo teh 196 veljavnih vrednosti. Ni enaka detektovemu
+projektnemu MCC, ki ima drugačen obseg obiskovanja/deklaracij.
+
+Vse metode z zmernim ali visokim tveganjem:
+  HealthDetectiveService.generateInsightWithRules  35  visoko  vrstica 192
+  UserService.updateUser                          32  visoko  vrstica 130
+  HealthEntryService.updateHealthEntry             28  visoko  vrstica 132
+  HealthShieldService.buildDailyPoints             21  visoko  vrstica 65
+  ExportUtil.generateHealthSummary                 17  zmerno  vrstica 43
+  HealthEntryService.upsertSyncedVitals             15  zmerno  vrstica 67
+  HealthEntryService.getVitalsHistory               15  zmerno  vrstica 225
+  MedicineService.updateMedicine                   12  zmerno  vrstica 66
+  MedicineController.undoDoseToday                 11  zmerno  vrstica 130
+
+generateInsightWithRules združuje zdravstvena pravila, pogoje in jezikovne
+različice izhodov. Smiseln je pregled ločitve odločanja od oblikovanja besedila
+in preverjanja mej pravil. updateUser in updateHealthEntry vsebujeta več
+opcijskih polj; Elvis operatorji in podobni Kotlinovi idiomi prispevajo MCC.
+Pri njiju je smiselno pregledati razliko med manjkajočim, praznim in ničelnim
+podatkom ter preverjanje pretvorb. buildDailyPoints združuje več točkovalnih
+sklopov, zanke in pogoje; prednost ima pregled mejnih scenarijev po sklopih.
+To so priporočila za pregled, ne ugotovljene napake ali že izvedeno preoblikovanje.
+
+Ni zelo visoko tveganih metod med podprtimi vrednostmi. Iz tega ne sklepamo,
+da so vse izvedljive deklaracije aplikacije izmerjene ali da aplikacija nima napak.
+
+6. ODGOVOR V2 – OBSEG, WMC IN ZAHTEVNOST
+
+Najvišji WMC: User 96, HealthEntry 66, HealthEntryDto 63,
+CreateHealthEntryRequest 57, UserDto 56, UpdateHealthEntryRequest 55.
+Gre za podatkovne razrede; WMC odraža tudi getterje, copy/componentN,
+equals/hashCode/toString in konstruktorje. Ne predstavlja 96 ročno napisanih
+metod razreda User ali 96 enot njegove izvorne MCC.
+
+Med 112 aplikacijskimi JVM-razredi jih 51 izvira iz data class.
+36 teh razredov ne izpolnjuje orientacije WMC <15. V celotnem naboru je
+takih razredov 44, zato 36 od 44 zadetkov WMC prihaja iz podatkovnih razredov.
+Zanje predlagamo ločen pregled podatkovnega modela in odgovornosti, ne
+samodejne zahteve po razbitju razreda zaradi samega WMC.
+
+Razredi z največjo agregacijo veljavnih MCC neposredno povezanih funkcij:
+  HealthDetectiveService: 23 funkcij, vsota 124, maksimum 35; WMC 33.
+  HealthEntryService:      9 funkcij, vsota  69, maksimum 28; WMC 18.
+  UserService:            15 funkcij, vsota  69, maksimum 32; WMC 25.
+  MedicineController:      9 funkcij, vsota  54, maksimum 11; WMC 10.
+  HealthShieldService:     7 funkcij, vsota  45, maksimum 21; WMC 9.
+  FriendshipService:     11 funkcij, vsota  39, maksimum  8; WMC 17.
+  MedicineService:       10 funkcij, vsota  38, maksimum 12; WMC 19.
+
+HealthDetectiveService izstopa hkrati po obsegu datoteke, agregaciji MCC
+in povezavah iz V3. To utemeljuje prednostni pregled njegovih odgovornosti,
+ne dokazuje programskega hrošča. Agregacija companion object je ločena.
+Pri razredu brez veljavnih izvornih funkcij je agregacija N/A, ne izmišljena 0.
+Za natančen vrstni red razredov po class_SLOC sedanji izvoz ne zadošča.
+V2 ima zato utemeljen, vendar izrecno omejen odgovor: WMC in MCC po razredu,
+obseg pa po pripadajoči izvorni datoteki.
+
+7. ODGOVOR V3 – SKLOPLJENOST IN ODZIVNI NABOR
+
+Izbrani razredi (WMC, CBO, DIT, RFC):
+  HealthDetectiveService  33, 44, 1, 193
+  User                   96, 28, 1, 111
+  FriendshipService      17, 27, 1,  93
+  HealthShieldService     9, 27, 1,  79
+  UserService            25, 26, 1, 148
+  HealthEntryService     18, 17, 1, 155
+  MedicineService        19, 19, 1, 106
+  HealthEntry            66, 11, 1,  80
+  HealthEntryDto         63,  5, 1,  71
+
+HealthDetectiveService ima največji CBO=44 in RFC=193. Največji naslednji
+RFC imata HealthEntryService=155 in UserService=148. CBO=28 pri User je
+treba interpretirati tudi skozi njegovo vlogo podatkovnega modela in vhodne
+uporabe iz drugih razredov, ne samo kot njegove zunanje odvisnosti.
+
+Višji CBO pomeni več različnih strukturnih povezav po definiciji CKJM;
+pri spremembah je več potencialnih mest vpliva. Višji RFC pomeni večji
+neposredni odzivni nabor, kar otežuje pregled potencialnih interakcij.
+Priporočamo pregled meja odgovornosti HealthDetectiveService, razmerja med
+analizo, pravili, oblikovanjem odgovorov in dostopom do zunanjih storitev.
+HealthEntryService in UserService sta smiselna naslednja kandidata zaradi
+velikega odzivnega nabora in kompleksnih metod iz V1.
+Številke niso verjetnosti odpovedi in ne dokazujejo dejanskega širjenja napake.
+
+8. ODGOVOR V4 – DEDOVANJE
+
+Največji DIT ima JwtAuthFilter: 3.
+Veriga je JwtAuthFilter -> OncePerRequestFilter -> GenericFilterBean -> Object.
+Pri pregledu je smiselno upoštevati pogodbe Spring filtra in njegove povratne klice.
+To je ogrodna hierarhija in sama ne kaže pretirano globoke domenske zasnove.
+
+DIT=2 ima 11 razredov: deset enum razredov in anonimni TypeReference v
+AuthController$authPayload$map$1. Pri enum gre za verigo do Enum in Object.
+Preostalih 100 razredov ima DIT=1. Vseh 112 izpolnjuje orientacijo DIT <5.
+To ni ocena 'nizko tveganje' za celoten razred ali dokaz njegove zanesljivosti.
+
+9. PRIMERJAVA Z ORIENTACIJAMI CK
+
+Metrika  Priporočilo  Pod mejo  Enako meji  Nad mejo  Ne izpolnjuje <
+WMC      <15         68        3           41        44 /112
+CBO      <10         86        0           26        26 /112
+RFC      <10         21       11           80        91 /112
+DIT      <5         112        0            0         0 /112
+
+To je aritmetična primerjava s posredovanimi orientacijami, ne potrditev,
+da so te meje kalibrirane za CKJM, Kotlin in ta projekt. Posebej RFC vsebuje
+lastne in generirane metode ter knjižnične klice. Veliko zadetkov zato ne
+utemeljuje izjave, da je 91 razredov visoko tveganih ali dejansko neustreznih.
+
+10. NEPOPOLNE MERITVE
+
+V methods.csv/json je vseh 238 imenovanih funkcij. Za razvrščanje je veljavnih
+196 MCC. 41 deklaracij brez telesa ima MCC izvedbe N/A in ni uvrščenih med
+nizko tvegane. SecurityConfig.addCorsMappings je prav tako N/A; izvorna
+surova detektova 0 je ohranjena le v raw_detekt_mcc za sledljivost.
+Izrecni getter EmailService.isConfigured in 77 evidentiranih deklaracij
+konstruktorjev nimajo standardnega izvornega MCC v tem izvozu. To ni število
+vseh JVM-konstruktorjev, saj Kotlin generira dodatne različice.
+incomplete-measurements.csv/json vsebuje 120 evidentiranih nepokritih
+oziroma neizvedljivih deklaracij za presojo MCC (42 + 1 + 77).
+
+SourceFile in debug vrstične tabele ne zagotavljajo preslikave JVM-metode na
+eno ročno napisano funkcijo. Sintetična zastavica ne označuje vseh generiranih
+data class metod. Za podatkovne razrede ne izračunavamo navideznega
+'popravljenega WMC' z odštevanjem domnevnega števila generiranih metod.
+Za vse razrede manjka natančen class_SLOC. Detektov SLOC je hevrističen.
+
+11. PRIMERJAVA Z NALOGO 7
+
+Ohranjena: M2 kot ločeno neposredno dokazilo obnovljivosti (čas obnove,
+ohranitev potrjenih podatkov, podvojitve). V tej fazi ni ponovno merjena.
+Nove metrike ne odgovarjajo na vprašanje, ali se sistem po odpovedi obnovi.
+
+Dodane: LOC/SLOC (LLOC kot dopolnilo), MCC_detekt, WMC/CBO/RFC/DIT_CKJM
+in jasno poimenovana dodatna agregacija veljavnih MCC po razredu.
+Povezujejo GQM z notranjimi strukturnimi dejavniki tveganja za napake.
+
+Izločene iz tega GQM: M1, M3, M4, M5. Ostanejo v modelu Naloge 7 in rezultatih
+Naloge 8; izvirnega modela ali izmerjenih ocen nismo spreminjali.
+
+12. DOKAZILA IN NADALJEVANJE
+
+rules.json: izvor pravil, meje, strogi operatorji, manjkajoče vrednosti.
+gqm.json: štirje elementi cilja, štiri vprašanja, metrike, veljavnost in omejitve.
+source-files.* in top-source-files.*: pregled obsega vseh 71 datotek.
+methods.* in top-methods.*: vse imenovane funkcije in izbor najvišjih MCC.
+method-risk-distribution.*: štiristopenjska razvrstitev z imenovalcem 196.
+classes.*: vseh 112 aplikacijskih JVM-razredov z nespremenjenimi CK-vrednostmi,
+vrsto deklaracije, orientacijami, kontekstom SLOC datoteke in agregacijami MCC.
+top-classes-*.csv/json: izbor po posamezni metriki, brez sestavljene ocene tveganja.
+ck-reference-comparison.*: primerjava CK-orientacij, vključno z enakostjo meji.
+class-kinds.*: ločena predstavitev podatkovnih razredov in drugih vrst.
+incomplete-measurements.*: N/A in razlogi.
+comparison-task7.*: ohranjene, dodane in izločene metrike.
+summary.json: skupni rezultati; validation.json: 28 uspešnih preverjanj.
+protected-input-manifest.*: kontrolne vsote zaščitenih vhodov.
+analyze-phase3.ps1: ponovljiv postopek agregacije, brez ponovnih meritev.
+
+Za zaključek Naloge 9 še manjka končni README in uredniška konsolidacija
+poročila z dokazili. Profesorjev izvirni PDF ostaja manjkajoči primarni vir;
+do njegovega pregleda so navedbe njegovih mej izrecno pripisane uporabnikovemu
+prepisu. Za popoln odgovor o obsegu posameznega razreda bi bil potreben
+izvoz class_SLOC; sedanja omejitev je razkrita. Če se zahteva popolni izvorni
+MCC, ostanejo accessorji, konstruktorji in anonimna metoda nepokriti.
+
+V Fazi 3 niso bili spremenjeni produkcijska koda, Naloga 7, Naloga 8,
+definicije metrik ali izvorna dokazila Faze 2. Git add/commit/push niso izvedeni.
+Končni README ni ustvarjen. Delo se po Fazi 3 ustavi.

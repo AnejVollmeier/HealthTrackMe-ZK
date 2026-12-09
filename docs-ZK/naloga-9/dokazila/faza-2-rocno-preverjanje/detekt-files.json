@@ -1,0 +1,428 @@
+﻿[
+    {
+        "file":  "com/healthwithme/api/config/CorsConfig.kt",
+        "loc":  "19",
+        "sloc":  "16",
+        "lloc":  "10"
+    },
+    {
+        "file":  "com/healthwithme/api/config/FilterConfig.kt",
+        "loc":  "28",
+        "sloc":  "19",
+        "lloc":  "11"
+    },
+    {
+        "file":  "com/healthwithme/api/config/FlywayConfig.kt",
+        "loc":  "19",
+        "sloc":  "14",
+        "lloc":  "6"
+    },
+    {
+        "file":  "com/healthwithme/api/config/JwtAuthFilter.kt",
+        "loc":  "90",
+        "sloc":  "65",
+        "lloc":  "46"
+    },
+    {
+        "file":  "com/healthwithme/api/config/SecurityConfig.kt",
+        "loc":  "52",
+        "sloc":  "44",
+        "lloc":  "26"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/AuthController.kt",
+        "loc":  "102",
+        "sloc":  "89",
+        "lloc":  "55"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/DetectiveController.kt",
+        "loc":  "144",
+        "sloc":  "118",
+        "lloc":  "85"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/ExportController.kt",
+        "loc":  "155",
+        "sloc":  "126",
+        "lloc":  "93"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/FriendshipController.kt",
+        "loc":  "86",
+        "sloc":  "68",
+        "lloc":  "58"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/HealthAlertController.kt",
+        "loc":  "65",
+        "sloc":  "56",
+        "lloc":  "38"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/HealthEntryController.kt",
+        "loc":  "72",
+        "sloc":  "63",
+        "lloc":  "41"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/HealthShieldController.kt",
+        "loc":  "27",
+        "sloc":  "23",
+        "lloc":  "15"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/MedicineController.kt",
+        "loc":  "172",
+        "sloc":  "151",
+        "lloc":  "113"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/SportActivityController.kt",
+        "loc":  "83",
+        "sloc":  "72",
+        "lloc":  "50"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/UserController.kt",
+        "loc":  "156",
+        "sloc":  "143",
+        "lloc":  "101"
+    },
+    {
+        "file":  "com/healthwithme/api/controller/WearableDeviceController.kt",
+        "loc":  "70",
+        "sloc":  "60",
+        "lloc":  "40"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AdherenceResponse.kt",
+        "loc":  "15",
+        "sloc":  "11",
+        "lloc":  "8"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/AlertAndActivityDto.kt",
+        "loc":  "58",
+        "sloc":  "51",
+        "lloc":  "45"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/DetectiveInsightDto.kt",
+        "loc":  "36",
+        "sloc":  "30",
+        "lloc":  "24"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/DoseRequest.kt",
+        "loc":  "9",
+        "sloc":  "6",
+        "lloc":  "4"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/FriendDtos.kt",
+        "loc":  "34",
+        "sloc":  "24",
+        "lloc":  "20"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthEntryDto.kt",
+        "loc":  "115",
+        "sloc":  "103",
+        "lloc":  "97"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/HealthShieldDto.kt",
+        "loc":  "28",
+        "sloc":  "25",
+        "lloc":  "22"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/MedicineDto.kt",
+        "loc":  "40",
+        "sloc":  "34",
+        "lloc":  "30"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/UserDto.kt",
+        "loc":  "90",
+        "sloc":  "80",
+        "lloc":  "72"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/VitalPointDto.kt",
+        "loc":  "9",
+        "sloc":  "6",
+        "lloc":  "4"
+    },
+    {
+        "file":  "com/healthwithme/api/dto/WearableDeviceDto.kt",
+        "loc":  "32",
+        "sloc":  "26",
+        "lloc":  "21"
+    },
+    {
+        "file":  "com/healthwithme/api/exception/GlobalExceptionHandler.kt",
+        "loc":  "60",
+        "sloc":  "53",
+        "lloc":  "35"
+    },
+    {
+        "file":  "com/healthwithme/api/HealthTrackMeApiApplication.kt",
+        "loc":  "13",
+        "sloc":  "10",
+        "lloc":  "5"
+    },
+    {
+        "file":  "com/healthwithme/api/model/ActivityLog.kt",
+        "loc":  "31",
+        "sloc":  "23",
+        "lloc":  "19"
+    },
+    {
+        "file":  "com/healthwithme/api/model/DetectiveInsight.kt",
+        "loc":  "51",
+        "sloc":  "37",
+        "lloc":  "32"
+    },
+    {
+        "file":  "com/healthwithme/api/model/DoseLog.kt",
+        "loc":  "36",
+        "sloc":  "28",
+        "lloc":  "23"
+    },
+    {
+        "file":  "com/healthwithme/api/model/Friendship.kt",
+        "loc":  "43",
+        "sloc":  "28",
+        "lloc":  "23"
+    },
+    {
+        "file":  "com/healthwithme/api/model/HealthAlert.kt",
+        "loc":  "63",
+        "sloc":  "47",
+        "lloc":  "41"
+    },
+    {
+        "file":  "com/healthwithme/api/model/HealthEntry.kt",
+        "loc":  "113",
+        "sloc":  "75",
+        "lloc":  "67"
+    },
+    {
+        "file":  "com/healthwithme/api/model/HealthShieldDailyPoints.kt",
+        "loc":  "57",
+        "sloc":  "41",
+        "lloc":  "35"
+    },
+    {
+        "file":  "com/healthwithme/api/model/HealthShieldStatus.kt",
+        "loc":  "36",
+        "sloc":  "26",
+        "lloc":  "21"
+    },
+    {
+        "file":  "com/healthwithme/api/model/Medicine.kt",
+        "loc":  "69",
+        "sloc":  "48",
+        "lloc":  "42"
+    },
+    {
+        "file":  "com/healthwithme/api/model/SleepRecord.kt",
+        "loc":  "28",
+        "sloc":  "21",
+        "lloc":  "17"
+    },
+    {
+        "file":  "com/healthwithme/api/model/SportActivity.kt",
+        "loc":  "51",
+        "sloc":  "35",
+        "lloc":  "31"
+    },
+    {
+        "file":  "com/healthwithme/api/model/User.kt",
+        "loc":  "164",
+        "sloc":  "114",
+        "lloc":  "107"
+    },
+    {
+        "file":  "com/healthwithme/api/model/WearableDevice.kt",
+        "loc":  "61",
+        "sloc":  "46",
+        "lloc":  "41"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/ActivityLogRepository.kt",
+        "loc":  "12",
+        "sloc":  "10",
+        "lloc":  "4"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DetectiveInsightRepository.kt",
+        "loc":  "16",
+        "sloc":  "13",
+        "lloc":  "6"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/DoseLogRepository.kt",
+        "loc":  "27",
+        "sloc":  "23",
+        "lloc":  "13"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/FriendshipRepository.kt",
+        "loc":  "40",
+        "sloc":  "31",
+        "lloc":  "21"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthAlertRepository.kt",
+        "loc":  "14",
+        "sloc":  "10",
+        "lloc":  "5"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthEntryRepository.kt",
+        "loc":  "17",
+        "sloc":  "13",
+        "lloc":  "7"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthShieldDailyPointsRepository.kt",
+        "loc":  "12",
+        "sloc":  "9",
+        "lloc":  "3"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/HealthShieldStatusRepository.kt",
+        "loc":  "11",
+        "sloc":  "8",
+        "lloc":  "3"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/MedicineRepository.kt",
+        "loc":  "13",
+        "sloc":  "9",
+        "lloc":  "4"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/SleepRecordRepository.kt",
+        "loc":  "12",
+        "sloc":  "10",
+        "lloc":  "4"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/SportActivityRepository.kt",
+        "loc":  "21",
+        "sloc":  "15",
+        "lloc":  "10"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/UserRepository.kt",
+        "loc":  "17",
+        "sloc":  "13",
+        "lloc":  "7"
+    },
+    {
+        "file":  "com/healthwithme/api/repository/WearableDeviceRepository.kt",
+        "loc":  "14",
+        "sloc":  "10",
+        "lloc":  "5"
+    },
+    {
+        "file":  "com/healthwithme/api/service/EmailService.kt",
+        "loc":  "139",
+        "sloc":  "107",
+        "lloc":  "83"
+    },
+    {
+        "file":  "com/healthwithme/api/service/FriendshipService.kt",
+        "loc":  "182",
+        "sloc":  "154",
+        "lloc":  "118"
+    },
+    {
+        "file":  "com/healthwithme/api/service/GoogleIdTokenVerifierService.kt",
+        "loc":  "108",
+        "sloc":  "94",
+        "lloc":  "77"
+    },
+    {
+        "file":  "com/healthwithme/api/service/GoogleTokenVerifier.kt",
+        "loc":  "15",
+        "sloc":  "12",
+        "lloc":  "9"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthAlertService.kt",
+        "loc":  "96",
+        "sloc":  "78",
+        "lloc":  "58"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthAnalysisService.kt",
+        "loc":  "153",
+        "sloc":  "117",
+        "lloc":  "89"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthDetectiveService.kt",
+        "loc":  "843",
+        "sloc":  "645",
+        "lloc":  "537"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthEntryService.kt",
+        "loc":  "261",
+        "sloc":  "223",
+        "lloc":  "190"
+    },
+    {
+        "file":  "com/healthwithme/api/service/HealthShieldService.kt",
+        "loc":  "267",
+        "sloc":  "220",
+        "lloc":  "175"
+    },
+    {
+        "file":  "com/healthwithme/api/service/JwtService.kt",
+        "loc":  "50",
+        "sloc":  "40",
+        "lloc":  "27"
+    },
+    {
+        "file":  "com/healthwithme/api/service/MedicineService.kt",
+        "loc":  "208",
+        "sloc":  "168",
+        "lloc":  "134"
+    },
+    {
+        "file":  "com/healthwithme/api/service/SportActivityService.kt",
+        "loc":  "168",
+        "sloc":  "127",
+        "lloc":  "100"
+    },
+    {
+        "file":  "com/healthwithme/api/service/UserService.kt",
+        "loc":  "322",
+        "sloc":  "284",
+        "lloc":  "232"
+    },
+    {
+        "file":  "com/healthwithme/api/service/WearableDeviceService.kt",
+        "loc":  "114",
+        "sloc":  "92",
+        "lloc":  "68"
+    },
+    {
+        "file":  "com/healthwithme/api/service/WeeklyReportService.kt",
+        "loc":  "50",
+        "sloc":  "38",
+        "lloc":  "27"
+    },
+    {
+        "file":  "com/healthwithme/api/util/ExportUtil.kt",
+        "loc":  "98",
+        "sloc":  "88",
+        "lloc":  "82"
+    }
+]

@@ -1,0 +1,160 @@
+﻿{
+    "source_run":  "faza-2-20261209-195448",
+    "source_revision":  "5b6545165794572b9171e65cb33c4611c2c77d98",
+    "source_files":  71,
+    "loc":  5982,
+    "sloc":  4816,
+    "lloc":  3772,
+    "application_jvm_classes":  112,
+    "application_jvm_methods":  1751,
+    "source_named_functions":  238,
+    "valid_mcc":  196,
+    "mcc_sum":  727,
+    "mcc_min":  1,
+    "mcc_max":  35,
+    "mcc_mean":  3.7091836734693877,
+    "mcc_median":  2,
+    "method_risk_distribution":  [
+                                     {
+                                         "risk":  "nizko",
+                                         "count":  187,
+                                         "denominator":  196,
+                                         "percent":  95.4082
+                                     },
+                                     {
+                                         "risk":  "zmerno",
+                                         "count":  5,
+                                         "denominator":  196,
+                                         "percent":  2.551
+                                     },
+                                     {
+                                         "risk":  "visoko",
+                                         "count":  4,
+                                         "denominator":  196,
+                                         "percent":  2.0408
+                                     },
+                                     {
+                                         "risk":  "zelo visoko",
+                                         "count":  0,
+                                         "denominator":  196,
+                                         "percent":  0
+                                     }
+                                 ],
+    "ck_reference_comparison":  [
+                                    {
+                                        "metric":  "wmc",
+                                        "recommendation":  "\u003c15",
+                                        "total":  112,
+                                        "below":  68,
+                                        "equal":  3,
+                                        "above":  41,
+                                        "not_below":  44,
+                                        "risk_levels":  "N/A",
+                                        "interpretation":  "Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+                                    },
+                                    {
+                                        "metric":  "cbo",
+                                        "recommendation":  "\u003c10",
+                                        "total":  112,
+                                        "below":  86,
+                                        "equal":  0,
+                                        "above":  26,
+                                        "not_below":  26,
+                                        "risk_levels":  "N/A",
+                                        "interpretation":  "Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+                                    },
+                                    {
+                                        "metric":  "rfc",
+                                        "recommendation":  "\u003c10",
+                                        "total":  112,
+                                        "below":  21,
+                                        "equal":  11,
+                                        "above":  80,
+                                        "not_below":  91,
+                                        "risk_levels":  "N/A",
+                                        "interpretation":  "Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+                                    },
+                                    {
+                                        "metric":  "dit",
+                                        "recommendation":  "\u003c5",
+                                        "total":  112,
+                                        "below":  112,
+                                        "equal":  0,
+                                        "above":  0,
+                                        "not_below":  0,
+                                        "risk_levels":  "N/A",
+                                        "interpretation":  "Orientacijska primerjava definicijsko občutljivih JVM-metrik; ne ocena napake"
+                                    }
+                                ],
+    "class_kinds":  [
+                        {
+                            "kind":  "anonymous_object",
+                            "classes":  2,
+                            "min_wmc":  1,
+                            "max_wmc":  2,
+                            "wmc_ge_15":  0,
+                            "note":  "Opis skupine; ni samostojna raven tveganja"
+                        },
+                        {
+                            "kind":  "class",
+                            "classes":  32,
+                            "min_wmc":  1,
+                            "max_wmc":  33,
+                            "wmc_ge_15":  8,
+                            "note":  "Opis skupine; ni samostojna raven tveganja"
+                        },
+                        {
+                            "kind":  "companion_object",
+                            "classes":  1,
+                            "min_wmc":  2,
+                            "max_wmc":  2,
+                            "wmc_ge_15":  0,
+                            "note":  "Opis skupine; ni samostojna raven tveganja"
+                        },
+                        {
+                            "kind":  "data_class",
+                            "classes":  51,
+                            "min_wmc":  8,
+                            "max_wmc":  96,
+                            "wmc_ge_15":  36,
+                            "note":  "Opis skupine; ni samostojna raven tveganja"
+                        },
+                        {
+                            "kind":  "enum",
+                            "classes":  10,
+                            "min_wmc":  6,
+                            "max_wmc":  6,
+                            "wmc_ge_15":  0,
+                            "note":  "Opis skupine; ni samostojna raven tveganja"
+                        },
+                        {
+                            "kind":  "file_facade",
+                            "classes":  1,
+                            "min_wmc":  1,
+                            "max_wmc":  1,
+                            "wmc_ge_15":  0,
+                            "note":  "Opis skupine; ni samostojna raven tveganja"
+                        },
+                        {
+                            "kind":  "interface",
+                            "classes":  14,
+                            "min_wmc":  1,
+                            "max_wmc":  5,
+                            "wmc_ge_15":  0,
+                            "note":  "Opis skupine; ni samostojna raven tveganja"
+                        },
+                        {
+                            "kind":  "object",
+                            "classes":  1,
+                            "min_wmc":  7,
+                            "max_wmc":  7,
+                            "wmc_ge_15":  0,
+                            "note":  "Opis skupine; ni samostojna raven tveganja"
+                        }
+                    ],
+    "source_named_functions_without_valid_mcc":  42,
+    "uncovered_accessors":  1,
+    "uncovered_constructor_declarations":  77,
+    "no_final_readme_created":  true,
+    "no_new_measurements_performed":  true
+}
